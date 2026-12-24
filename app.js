@@ -71,6 +71,12 @@ function limitar() {
 }
 const pantalla = (x, y) => { const [w, h] = tam(); return [(x - cam.x) * cam.k + w / 2, (y - cam.y) * cam.k + h / 2]; };
 const linea = (P) => 'M' + P.map((p) => pantalla(...p).map((n) => n.toFixed(1)).join(' ')).join('L');
+// The drawn names cannot take keyboard focus, so the same places are kept as links that show up when focused.
+let espera = 0;
+function enlaces() {
+  const n = $('#enmapa');
+  if (!n.contains(document.activeElement)) n.innerHTML = tocables.map((t) => `<a href="#lugar/${t.id}">${esc(D.lugares[t.id].n)}</a>`).join('');
+}
 function pintar() {
   limitar();
   const [w, h] = tam(), hoy = epoca === 'hoy';
@@ -132,8 +138,9 @@ function pintar() {
     for (const id of extras) { const p = D.lugares[id]; if (!dichos.has(p.n)) rot(p.x, p.y, p.n, { z: 17, w: 700, c: '#1B2F3A' }); }
     if (ruta && !ruta.recta) for (const [n, x, y] of D.pueblos) if (!dichos.has(n) && n !== 'Siquem') rot(x, y, n, { z: 17, w: 700, c: '#1B2F3A' });
   }
-  for (const [n, lo, la] of (lejos ? ZONAS_LEJOS : ZONAS)[epoca]) if (!dichos.has(n) && cam.k < 6) { const mar = n.startsWith('Mar'); rot(...xy(lo, la), n, { z: 15, w: 700, zona: 1, c: mar ? '#fff' : hoy ? '#4B5B63' : '#6B4C14', halo: mar ? (hoy ? '#2C6A82' : '#17485F') : null }); }
+  for (const [n, lo, la] of (lejos ? ZONAS_LEJOS : ZONAS)[epoca]) if (!dichos.has(n) && cam.k < 6) { const mar = n.startsWith('Mar'); rot(...xy(lo, la), n, { z: 17, w: 700, zona: 1, c: mar ? '#fff' : hoy ? '#4B5B63' : '#6B4C14', halo: mar ? (hoy ? '#2C6A82' : '#17485F') : null }); }
   $('#rotulos').innerHTML = fin.reverse().join('');
+  clearTimeout(espera); espera = setTimeout(enlaces, 400);
 }
 function volar(x, y, k) {
   cancelAnimationFrame(anim);
@@ -213,26 +220,28 @@ let reloj = 0;
 function mostrar(html, clase, titulo) {
   cancelAnimationFrame(reloj);
   document.body.className = clase || '';
-  panel.innerHTML = html; panel.scrollTop = 0;
+  panel.innerHTML = html;
+  if (!clase) (panel.querySelector('.acciones') || panel).insertAdjacentHTML('beforeend', '<a href="#">Ir al inicio</a>');
+  panel.scrollTop = 0;
   document.title = titulo ? `${titulo} · Mapa de los Evangelios` : 'Mapa de los Evangelios';
 }
 function hoyISO(d = new Date()) { return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; }
-const ICONO = {libro: 'M12 6c-2-1.5-5-2-8.5-2v14c3.5 0 6.5 .5 8.5 2 2-1.5 5-2 8.5-2V4c-3.5 0-6.5 .5-8.5 2zM12 6v14', pin: 'M12 21.5s-7-6.5-7-12a7 7 0 0114 0c0 5.5-7 12-7 12zM12 12a2.5 2.5 0 100-5 2.5 2.5 0 000 5z', camino: 'M6 19h8.5a3.5 3.5 0 000-7h-5a3.5 3.5 0 010-7H18M4 21a2 2 0 100-4 2 2 0 000 4zM20 7a2 2 0 100-4 2 2 0 000 4z', regla: 'M3 12h18M7 8l-4 4 4 4M17 8l4 4-4 4', cuatro: 'M3.5 4.5h3v15h-3zM8.200 4.5h3v15h-3zM12.900 4.5h3v15h-3zM17.600 4.5h3v15h-3z'};
+const ICONO = {libro: 'M12 6c-2-1.5-5-2-8.5-2v14c3.5 0 6.5 .5 8.5 2 2-1.5 5-2 8.5-2V4c-3.5 0-6.5 .5-8.5 2zM12 6v14', pin: 'M12 21.5s-7-6.5-7-12a7 7 0 0114 0c0 5.5-7 12-7 12zM12 12a2.5 2.5 0 100-5 2.5 2.5 0 000 5z', camino: 'M6 19h8.5a3.5 3.5 0 000-7h-5a3.5 3.5 0 010-7H18M4 21a2 2 0 100-4 2 2 0 000 4zM20 7a2 2 0 100-4 2 2 0 000 4z'};
 const icono = (n) => `<svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><path d="${ICONO[n]}"/></svg>`;
 function inicio() {
   const f = new Date(), iso = hoyISO(f), ref = D.lecturas[iso], ult = leer('ultimo');
   const fecha = f.toLocaleDateString('es-AR', { weekday: 'long', day: 'numeric', month: 'long' }), u = ult && ult.match(/^(\w+)\.(\d+)\.(\d+)$/);
   const seguir = u && NOMBRE[u[1]] ? `<a class="b" href="#leer/${ult}">Seguir en ${NOMBRE[u[1]]} ${u[2]}, ${u[3]}</a>` : '';
-  const pie = `<div class="dos"><a class="b m" href="#buscar">${icono('libro')}<span>Buscar versículo</span></a><a class="b m" href="#lugares">${icono('pin')}<span>Buscar lugar</span></a><a class="b m" href="#viajes">${icono('camino')}<span>Ver viajes</span></a><a class="b m" href="#distancia">${icono('regla')}<span>Medir distancia</span></a></div><a class="b m guarda" href="#mis"><svg aria-hidden="true" viewBox="0 0 24 24"><polygon points="${estrella(12, 12.6, 10.5)}"/></svg>Mis lugares</a><a class="b m" href="#comparar">${icono('cuatro')}<span>Comparar los Evangelios</span></a><p class="s">También podés tocar un lugar en el mapa.</p>${seguir}<div class="acciones"><a href="${TEXTO}" target="_blank" rel="noopener">Leer la Biblia en vatican.va</a><a href="#acerca">Acerca de este mapa</a></div>`;
+  const pie = `<div class="dos"><a class="b m" href="#buscar">${icono('libro')}<span>Buscar versículo</span></a><a class="b m" href="#lugares">${icono('pin')}<span>Buscar lugar</span></a><a class="b m" href="#viajes">${icono('camino')}<span>Ver viajes</span></a><a class="b m guarda" href="#mis"><svg aria-hidden="true" viewBox="0 0 24 24"><polygon points="${estrella(12, 12.6, 10.5)}"/></svg><span>Mis lugares</span></a></div><p class="s">También podés tocar un lugar en el mapa.</p><div class="acciones"><a href="#comparar">Comparar los Evangelios</a><a href="#distancia">Medir distancia</a><a href="${TEXTO}" target="_blank" rel="noopener">Leer la Biblia en vatican.va</a><a href="#acerca">Acerca de este mapa</a></div>`;
   if (!ref) {
-    mostrar(`<h1 tabindex="-1">¿Qué estás leyendo?</h1><p>No tengo la lectura de hoy. Buscá el pasaje en tu Biblia y te muestro dónde pasa.</p>${pie}`, 'inicio');
+    mostrar(`<h1 tabindex="-1">¿Qué estás leyendo?</h1><p>No tengo la lectura de hoy. Buscá el pasaje en tu Biblia y te muestro dónde pasa.</p>${seguir}${pie}`, 'inicio');
     return enfocar('');
   }
   const p = deRef(ref), e = escenaDe(p.b, p.c, p.v), otras = D.propias[iso.slice(5)] || [];
   mostrar(`<p class="s">Evangelio de hoy, ${fecha}</p><h1 tabindex="-1">${esc(larga(ref))}</h1><p>${esc(e.t)}</p>
 <a class="b r" href="${enlace(p)}">Ver dónde pasa</a>
 ${otras.map(([n, r]) => `<a class="b" href="${enlace(deRef(r))}">${esc(n)}: ${esc(larga(r))}</a>`).join('')}
-${pie}<p class="s">La lectura puede cambiar por una fiesta local.</p>`, 'inicio');
+${seguir}${pie}<p class="s">La lectura puede cambiar por una fiesta local.</p>`, 'inicio');
   enfocar(e.l);
 }
 function buscar(b, c) {
@@ -294,7 +303,7 @@ function listaLugares({ titulo, texto, volver, ir, sin, conPunto }) {
     r.push(...cerca.map((i) => [i]));
     $('#lista').innerHTML = r.slice(0, x ? 60 : 2000).map(([i]) => { const l = D.lugares[i]; return `<a class="fila" href="${ir(i)}"><span><strong>${esc(l.n)}</strong><span class="s">${esc(l.o.length && x ? `${l.o.join(', ')}. ${l.hoy}` : l.hoy)}</span></span></a>`; }).join('') + (!x && !todos ? `<button class="b" id="todos">Ver todos los lugares (${LISTA.length})</button>` : '');
     if ($('#todos')) $('#todos').onclick = () => { todos = true; pone(); };
-    $('#nada').textContent = cerca.length ? 'No encuentro ese nombre exacto. Quizás sea uno de estos:' : r.length ? '' : 'No encuentro ese lugar. Probá con otro nombre o con menos letras.';
+    $('#nada').textContent = cerca.length ? 'No encuentro ese nombre exacto. Quizás sea uno de estos:' : r.length ? x ? r.length === 1 ? 'Encontré 1 lugar.' : r.length > 60 ? `Encontré ${r.length} lugares. Estos son los primeros 60.` : `Encontré ${r.length} lugares.` : todos ? '' : `Estos son los ${r.length} más conocidos. Para buscar entre los ${LISTA.length}, escribí el nombre.` : 'No encuentro ese lugar. Probá con otro nombre o con menos letras.';
   };
   q.oninput = pone;
   q.onkeydown = (e) => { if (e.key === 'Enter' && q.value.trim()) { const a = $('#lista a'); if (a) location.hash = a.getAttribute('href'); } };
@@ -314,14 +323,14 @@ function lugar(id) {
   // Passages that name the place but happen elsewhere.
   const nom = es.length ? [] : Object.keys(D.menciones).filter((k) => D.menciones[k].some((n) => nombres.includes(plano(n)))).map((k) => { const m = k.match(/(\w+) (\d+):(\d+)/); return { b: m[1], c: +m[2], v: +m[3] }; }).sort((a, b) => orden(a.b, a.c, a.v) - orden(b.b, b.c, b.v));
   const fila = (e) => `<a class="fila" href="${enlace(e)}"><span><strong>${esc(e.t || escenaDe(e.b, e.c, e.v).t)}</strong><span class="s">${NOMBRE[e.b]} ${e.c}, ${e.v}</span></span></a>`;
-  const filas = es.length ? es : nom, resto = filas.slice(4);
+  const filas = es.length ? es : nom, corte = filas.length === 5 ? 5 : 4, resto = filas.slice(corte);
   mostrar(`<h1 tabindex="-1">${esc(L.n)}</h1>${L.o.length ? `<p class="s">También: ${esc(L.o.join(', '))}</p>` : ''}
 <p>${esc(L.txt)}</p><p><b>Hoy:</b> ${esc(L.hoy)}.</p>
 ${L.s === 's' ? '' : `<div class="cert d"><i></i><span>${L.ll ? SEG[L.s] : 'No lo marco en el mapa porque no se sabe dónde quedaba.'}</span></div>`}${L.nota ? `<p class="s">${esc(L.nota)}</p>` : ''}
 <div class="dos"><button class="b guarda" id="fav"></button>${L.ll ? `<a class="b" href="#distancia/${id}">Medir distancia</a>` : '<a class="b" href="#lugares">Buscar otro</a>'}</div>
 <p class="s" id="favdice" role="status"></p>
-${filas.length ? `<h2>${es.length ? 'Qué pasa en este lugar, en los Evangelios' : 'Dónde lo nombran los Evangelios'}</h2><div>${filas.slice(0, 4).map(fila).join('')}${resto.length ? `<details><summary>Ver ${resto.length} más</summary>${resto.map(fila).join('')}</details>` : ''}</div>` : ''}
-${L.b ? `<h2>En otros libros de la Biblia</h2><div>${L.b.map(([r, t]) => `<div class="pasaje"><strong>${esc(t)}</strong><span class="s">${esc(r)}</span></div>`).join('')}</div>` : ''}
+${filas.length ? `<h2>${es.length ? 'Qué pasa en este lugar, en los Evangelios' : 'Dónde lo nombran los Evangelios'}</h2><div>${filas.slice(0, corte).map(fila).join('')}${resto.length ? `<details><summary>Ver ${resto.length} más</summary>${resto.map(fila).join('')}</details>` : ''}</div>` : ''}
+${L.b ? `<h2>En otros libros de la Biblia</h2><ul>${L.b.map(([r, t]) => `<li>${esc(t)} <span class="s">(${esc(r)})</span></li>`).join('')}</ul>` : ''}
 ${citas(L)}
 <div class="acciones"><a href="#lugares">Buscar otro lugar</a>${L.ll && L.t !== 'r' && L.s !== 'm' ? `<a href="https://www.google.com/maps/search/?api=1&query=${L.ll[1]},${L.ll[0]}" target="_blank" rel="noopener">Ver en Google Maps</a>` : ''}<button data-compartir="${esc(L.n)}">Compartir</button></div>`, '', L.n);
   const fav = $('#fav'), pone = (si) => { fav.setAttribute('aria-pressed', si); fav.innerHTML = `<svg aria-hidden="true" viewBox="0 0 24 24"><polygon points="${estrella(12, 12.6, 10.5)}"/></svg>${si ? 'Guardado' : 'Guardar'}`; };
@@ -335,7 +344,7 @@ ${citas(L)}
 }
 function mis() {
   const l = misLugares();
-  mostrar(`<h1 tabindex="-1">Mis lugares</h1>${l.length ? `<div>${l.map((i) => `<a class="fila" href="#lugar/${i}"><span><strong>${esc(D.lugares[i].n)}</strong><span class="s">${esc(D.lugares[i].hoy)}</span></span></a>`).join('')}</div>
+  mostrar(`${l.length ? '' : `<a class="volver" href="#">${flecha}Inicio</a>`}<h1 tabindex="-1">Mis lugares</h1>${l.length ? `<div>${l.map((i) => `<a class="fila" href="#lugar/${i}"><span><strong>${esc(D.lugares[i].n)}</strong><span class="s">${esc(D.lugares[i].hoy)}</span></span></a>`).join('')}</div>
 <p class="s">Para sacar un lugar, abrilo y tocá “Guardado”. La lista queda solo en este teléfono o computadora.</p>`
     : '<p>Todavía no guardaste ningún lugar.</p><p>Abrí un lugar y tocá “Guardar”. Después lo encontrás acá, y en el mapa aparece con una estrella.</p>'}
 <a class="b" href="#lugares">Buscar un lugar</a>`, l.length ? '' : 'sinmapa', 'Mis lugares');
@@ -484,9 +493,34 @@ document.addEventListener('click', async (e) => {
 // The browser would otherwise put back an old scroll position under a new screen.
 history.scrollRestoration = 'manual';
 let primera = true;
+// The map's arrow returns to the screen the person came from. Verses read one after another count as a single step.
+// Each history entry carries its position, so the phone's own back gesture and the arrow stay in agreement.
+let pasos = [], aqui = 0;
+try { pasos = JSON.parse(sessionStorage.getItem('pasos')) || []; } catch { /* sin memoria */ }
+function anotar() {
+  const q = $('#q');
+  if (!primera && pasos[aqui]) Object.assign(pasos[aqui], { y: panel.scrollTop, q: q ? q.value : '', t: !!q && !q.value && !$('#todos') });
+  const i = history.state && history.state.i, h = location.hash.slice(1), vuelve = i != null && pasos[i] && pasos[i].h === h;
+  if (i == null) { aqui = primera ? 0 : aqui + 1; pasos.length = aqui; history.replaceState({ i: aqui }, ''); } else aqui = i;
+  if (!vuelve) pasos[aqui] = { h };
+  try { sessionStorage.setItem('pasos', JSON.stringify(pasos)); } catch { /* sin memoria */ }
+  return vuelve ? pasos[aqui] : null;
+}
+$('#volver').addEventListener('click', (e) => {
+  const lee = (j) => pasos[j] && pasos[j].h.startsWith('leer/');
+  let j = aqui - 1;
+  if (lee(aqui)) while (lee(j)) j--;
+  if (pasos[j]) { e.preventDefault(); history.go(j - aqui); }
+});
 function ir() {
+  const antes = anotar();
   const [p, a, b] = location.hash.slice(1).split('/');
   ({ buscar: () => buscar(a, b), leer: () => lectura(a), viajes, viaje: () => viaje(a), comparar: () => comparar(a), lugares, lugar: () => lugar(a), mis, distancia: () => distancia(a, b), acerca }[p] || inicio)();
+  if (antes) {
+    const q = $('#q');
+    if (q && antes.q) { q.value = antes.q; q.oninput(); } else if (q && antes.t && $('#todos')) $('#todos').click();
+    panel.scrollTop = antes.y || 0;
+  }
   if (!primera) $('#panel h1').focus({ preventScroll: true });
   primera = false;
 }
