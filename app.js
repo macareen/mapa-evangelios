@@ -132,7 +132,7 @@ function pintar() {
     for (const id of extras) { const p = D.lugares[id]; if (!dichos.has(p.n)) rot(p.x, p.y, p.n, { z: 17, w: 700, c: '#1B2F3A' }); }
     if (ruta && !ruta.recta) for (const [n, x, y] of D.pueblos) if (!dichos.has(n) && n !== 'Siquem') rot(x, y, n, { z: 17, w: 700, c: '#1B2F3A' });
   }
-  for (const [n, lo, la] of (lejos ? ZONAS_LEJOS : ZONAS)[epoca]) if (!dichos.has(n) && cam.k < 6) { const mar = n.startsWith('Mar'); rot(...xy(lo, la), n, { z: 15, w: 700, zona: 1, c: mar ? '#fff' : hoy ? '#4B5B63' : '#6B4C14', halo: mar ? (hoy ? '#2C6A82' : '#17485F') : null }); }
+  for (const [n, lo, la] of (lejos ? ZONAS_LEJOS : ZONAS)[epoca]) if (!dichos.has(n) && cam.k < 6) { const mar = n.startsWith('Mar'); rot(...xy(lo, la), n, { z: 17, w: 700, zona: 1, c: mar ? '#fff' : hoy ? '#4B5B63' : '#6B4C14', halo: mar ? (hoy ? '#2C6A82' : '#17485F') : null }); }
   $('#rotulos').innerHTML = fin.reverse().join('');
 }
 function volar(x, y, k) {
@@ -209,21 +209,35 @@ new ResizeObserver(() => pintar()).observe(svg);
 const CERT = { D: 'El texto dice dónde pasa.', I: 'El texto no lo dice aquí; se deduce del relato.', T: 'El lugar viene de la tradición.' };
 const SEG = { s: 'Se sabe bien dónde queda.', d: 'El lugar exacto es discutido.', m: 'Nadie sabe con seguridad dónde quedaba.', r: 'Es una región, no un punto exacto.' };
 const flecha = '<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg>';
+// Text size is a choice inside the app because many phones do not apply their own setting to web pages.
+const LETRAS = [['100', 'Normal'], ['120', 'Grande'], ['140', 'Muy grande']];
+const letra = () => LETRAS.some((l) => l[0] === leer('letra')) ? leer('letra') : '100';
+function ponerLetra(n) { document.documentElement.style.fontSize = n === '100' ? '' : `${n}%`; }
+const eligeLetra = () => `<div id="letra" role="group" aria-labelledby="lt"><p id="lt">Tamaño de la letra</p><div class="par">${LETRAS.map(([n, t]) => `<button data-l="${n}" aria-pressed="${n === letra()}">${t}</button>`).join('')}</div></div>`;
+panel.addEventListener('click', (e) => {
+  const b = e.target.closest('[data-l]');
+  if (!b) return;
+  guardar('letra', b.dataset.l); ponerLetra(b.dataset.l);
+  document.querySelectorAll('[data-l]').forEach((x) => x.setAttribute('aria-pressed', x === b));
+  b.scrollIntoView({ block: 'nearest' }); pintar();
+});
 let reloj = 0;
 function mostrar(html, clase, titulo) {
   cancelAnimationFrame(reloj);
   document.body.className = clase || '';
   panel.innerHTML = html; panel.scrollTop = 0;
+  svg.setAttribute('aria-label', `Mapa. ${$('#panel h1').textContent}`);
   document.title = titulo ? `${titulo} · Mapa de los Evangelios` : 'Mapa de los Evangelios';
 }
 function hoyISO(d = new Date()) { return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; }
 const ICONO = {libro: 'M12 6c-2-1.5-5-2-8.5-2v14c3.5 0 6.5 .5 8.5 2 2-1.5 5-2 8.5-2V4c-3.5 0-6.5 .5-8.5 2zM12 6v14', pin: 'M12 21.5s-7-6.5-7-12a7 7 0 0114 0c0 5.5-7 12-7 12zM12 12a2.5 2.5 0 100-5 2.5 2.5 0 000 5z', camino: 'M6 19h8.5a3.5 3.5 0 000-7h-5a3.5 3.5 0 010-7H18M4 21a2 2 0 100-4 2 2 0 000 4zM20 7a2 2 0 100-4 2 2 0 000 4z', regla: 'M3 12h18M7 8l-4 4 4 4M17 8l4 4-4 4', cuatro: 'M3.5 4.5h3v15h-3zM8.200 4.5h3v15h-3zM12.900 4.5h3v15h-3zM17.600 4.5h3v15h-3z'};
 const icono = (n) => `<svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><path d="${ICONO[n]}"/></svg>`;
+const AUTORIA = '© 2026 macareen. Es gratis: podés usarlo y compartirlo.';
 function inicio() {
   const f = new Date(), iso = hoyISO(f), ref = D.lecturas[iso], ult = leer('ultimo');
   const fecha = f.toLocaleDateString('es-AR', { weekday: 'long', day: 'numeric', month: 'long' }), u = ult && ult.match(/^(\w+)\.(\d+)\.(\d+)$/);
   const seguir = u && NOMBRE[u[1]] ? `<a class="b" href="#leer/${ult}">Seguir en ${NOMBRE[u[1]]} ${u[2]}, ${u[3]}</a>` : '';
-  const pie = `<div class="dos"><a class="b m" href="#buscar">${icono('libro')}<span>Buscar versículo</span></a><a class="b m" href="#lugares">${icono('pin')}<span>Buscar lugar</span></a><a class="b m" href="#viajes">${icono('camino')}<span>Ver viajes</span></a><a class="b m" href="#distancia">${icono('regla')}<span>Medir distancia</span></a></div><a class="b m guarda" href="#mis"><svg aria-hidden="true" viewBox="0 0 24 24"><polygon points="${estrella(12, 12.6, 10.5)}"/></svg>Mis lugares</a><a class="b m" href="#comparar">${icono('cuatro')}<span>Comparar los Evangelios</span></a><p class="s">También podés tocar un lugar en el mapa.</p>${seguir}<div class="acciones"><a href="${TEXTO}" target="_blank" rel="noopener">Leer la Biblia en vatican.va</a><a href="#acerca">Acerca de este mapa</a></div>`;
+  const pie = `<div class="dos"><a class="b m" href="#buscar">${icono('libro')}<span>Buscar versículo</span></a><a class="b m" href="#lugares">${icono('pin')}<span>Buscar lugar</span></a><a class="b m" href="#viajes">${icono('camino')}<span>Ver viajes</span></a><a class="b m" href="#distancia">${icono('regla')}<span>Medir distancia</span></a></div><a class="b m guarda" href="#mis"><svg aria-hidden="true" viewBox="0 0 24 24"><polygon points="${estrella(12, 12.6, 10.5)}"/></svg>Mis lugares</a><a class="b m" href="#comparar">${icono('cuatro')}<span>Comparar los Evangelios</span></a><p class="s">También podés tocar un lugar en el mapa.</p>${seguir}<div class="acciones"><a href="${TEXTO}" target="_blank" rel="noopener">Leer la Biblia en vatican.va</a><a href="#acerca">Acerca de este mapa</a></div>${eligeLetra()}<p class="s">${AUTORIA}</p>`;
   if (!ref) {
     mostrar(`<h1 tabindex="-1">¿Qué estás leyendo?</h1><p>No tengo la lectura de hoy. Buscá el pasaje en tu Biblia y te muestro dónde pasa.</p>${pie}`, 'inicio');
     return enfocar('');
@@ -283,7 +297,7 @@ function listaLugares({ titulo, texto, volver, ir, sin, conPunto }) {
   let todos = false;
   mostrar(`<a class="volver" href="${volver[0]}">${flecha}${volver[1]}</a><h1 tabindex="-1">${titulo}</h1>
 <label class="busca">${texto}<input id="q" type="search" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"></label>
-<p id="nada" role="status"></p><div id="lista"></div>`, 'sinmapa', titulo);
+<p id="nada" role="status"></p><p id="cuantos" class="oculto" role="status"></p><div id="lista"></div>`, 'sinmapa', titulo);
   const q = $('#q'), pone = () => {
     const x = plano(q.value.trim()), r = LISTA.filter((i) => i !== sin).map((i) => {
       const l = D.lugares[i], n = CLAVES[i];
@@ -294,6 +308,7 @@ function listaLugares({ titulo, texto, volver, ir, sin, conPunto }) {
     r.push(...cerca.map((i) => [i]));
     $('#lista').innerHTML = r.slice(0, x ? 60 : 2000).map(([i]) => { const l = D.lugares[i]; return `<a class="fila" href="${ir(i)}"><span><strong>${esc(l.n)}</strong><span class="s">${esc(l.o.length && x ? `${l.o.join(', ')}. ${l.hoy}` : l.hoy)}</span></span></a>`; }).join('') + (!x && !todos ? `<button class="b" id="todos">Ver todos los lugares (${LISTA.length})</button>` : '');
     if ($('#todos')) $('#todos').onclick = () => { todos = true; pone(); };
+    $('#cuantos').textContent = x && r.length ? `${r.length} ${r.length === 1 ? 'lugar' : 'lugares'}` : '';
     $('#nada').textContent = cerca.length ? 'No encuentro ese nombre exacto. Quizás sea uno de estos:' : r.length ? '' : 'No encuentro ese lugar. Probá con otro nombre o con menos letras.';
   };
   q.oninput = pone;
@@ -335,7 +350,7 @@ ${citas(L)}
 }
 function mis() {
   const l = misLugares();
-  mostrar(`<h1 tabindex="-1">Mis lugares</h1>${l.length ? `<div>${l.map((i) => `<a class="fila" href="#lugar/${i}"><span><strong>${esc(D.lugares[i].n)}</strong><span class="s">${esc(D.lugares[i].hoy)}</span></span></a>`).join('')}</div>
+  mostrar(`${l.length ? '' : `<a class="volver" href="#">${flecha}Inicio</a>`}<h1 tabindex="-1">Mis lugares</h1>${l.length ? `<div>${l.map((i) => `<a class="fila" href="#lugar/${i}"><span><strong>${esc(D.lugares[i].n)}</strong><span class="s">${esc(D.lugares[i].hoy)}</span></span></a>`).join('')}</div>
 <p class="s">Para sacar un lugar, abrilo y tocá “Guardado”. La lista queda solo en este teléfono o computadora.</p>`
     : '<p>Todavía no guardaste ningún lugar.</p><p>Abrí un lugar y tocá “Guardar”. Después lo encontrás acá, y en el mapa aparece con una estrella.</p>'}
 <a class="b" href="#lugares">Buscar un lugar</a>`, l.length ? '' : 'sinmapa', 'Mis lugares');
@@ -470,6 +485,8 @@ function acerca() {
 <p>Los caminos siguen la red de rutas romanas. En algunos tramos el trazado es una suposición, y ningún Evangelio describe el camino exacto.</p>
 <p>Las distancias son aproximadas, sobre todo cuando no se sabe bien dónde quedaba un lugar. Los tiempos no cuentan descansos ni desvíos.</p>
 <p>El Evangelio del día sigue el calendario de Estados Unidos, así que puede variar en otros países. Está cargado hasta el ${+ult[2]}/${+ult[1]}/${ult[0]}.</p>
+${eligeLetra()}
+<p>${AUTORIA} Si lo mostrás en otro lado, contá quién lo hizo y poné el enlace.</p>
 <p class="s">Fuentes: lugares de OpenBible.info (CC BY 4.0), con datos de OpenStreetMap (ODbL). Caminos de Itiner-e (CC BY 4.0), simplificados. Costas de Natural Earth. Relieve de Terrain Tiles de Mapzen, con datos SRTM y otros. Lecturas de Catholic Readings API (MIT). Letra Alegreya Sans (OFL).</p>`, 'sinmapa', 'Acerca');
 }
 document.addEventListener('click', async (e) => {
@@ -483,15 +500,19 @@ document.addEventListener('click', async (e) => {
 });
 // The browser would otherwise put back an old scroll position under a new screen.
 history.scrollRestoration = 'manual';
-let primera = true;
+let primera = true, paso = 0;
+// Each screen remembers how many screens came before it, so the arrow goes back one and never leaves the app.
+$('#volver').addEventListener('click', (e) => { if (paso) { e.preventDefault(); history.back(); } });
 function ir() {
+  if (!history.state) history.replaceState({ paso: primera ? 0 : paso + 1 }, '');
+  paso = history.state.paso;
   const [p, a, b] = location.hash.slice(1).split('/');
   ({ buscar: () => buscar(a, b), leer: () => lectura(a), viajes, viaje: () => viaje(a), comparar: () => comparar(a), lugares, lugar: () => lugar(a), mis, distancia: () => distancia(a, b), acerca }[p] || inicio)();
   if (!primera) $('#panel h1').focus({ preventScroll: true });
   primera = false;
 }
 addEventListener('hashchange', ir);
-ponerEpoca('entonces'); ir();
+ponerLetra(letra()); ponerEpoca('entonces'); ir();
 // Phones keep an installed app open for days: loading it again after an hour away brings new versions and the new day's Gospel.
 let dia = hoyISO(), ido = Date.now();
 document.addEventListener('visibilitychange', () => {

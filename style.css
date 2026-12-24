@@ -23,11 +23,14 @@ h1:focus{outline:0}
 .par button{flex:1;min-height:2.9rem;border:0;padding:0 .9rem;background:none;font-weight:700}
 .par button[aria-pressed=true]{background:var(--ink);color:#fff}
 #epoca{position:absolute;right:.8rem;top:calc(.8rem + env(safe-area-inset-top))}
-#epoca [data-e=hoy]{font-size:1.0625rem;padding:0 .65rem}
+/* The map buttons stop growing at a size where they still fit side by side on a small phone. */
+#epoca button{font-size:min(1.1875rem,22px);min-height:min(2.9rem,52px);padding:0 min(.9rem,14px)}
+#epoca [data-e=hoy]{font-size:min(1.0625rem,20px);padding:0 min(.65rem,11px)}
+#volver,#zoom button{width:min(3rem,54px);height:min(3rem,54px)}
 #panel{flex:1;overflow-y:auto;padding:1rem 1.25rem calc(1.5rem + env(safe-area-inset-bottom));display:flex;flex-direction:column;gap:.8rem}
 #panel>*{margin:0;flex:none}
 h1,h2{font-weight:800}
-h1{font-size:2.1rem;line-height:1.08;text-wrap:balance}
+h1{font-size:min(2.1rem,10.5vw);overflow-wrap:break-word;line-height:1.08;text-wrap:balance}
 .s{color:var(--soft);font-size:1.0625rem}
 .pasaje{padding:.7rem 0;border-bottom:2px solid var(--line)}
 .pasaje strong,.pasaje .s{display:block}
@@ -75,3 +78,7 @@ noscript{padding:1rem}
 @media(min-width:800px){body{flex-direction:row}#franja{height:auto;align-self:stretch;width:50px;background:url(franja-v.svg) center/50px 240px}.sinmapa #franja{display:none}#mapa{flex:1}#panel{flex:0 0 26rem;padding:1.6rem}.sinmapa #panel{flex:0 1 44rem;margin:0 auto}}
 @media(max-height:480px) and (orientation:landscape){body{flex-direction:row}#franja{height:auto;align-self:stretch;width:50px;background:url(franja-v.svg) center/50px 240px}.sinmapa #franja{display:none}#mapa{flex:1}#panel{flex:0 0 52%}}
 .cita{padding:.4rem 0;border-bottom:1px solid var(--line)}
+.oculto{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+#letra{padding-top:.6rem}
+#letra p{margin:0 0 .4rem;font-weight:700}
+#letra .par button{padding:.2rem .3rem;line-height:1.1}
