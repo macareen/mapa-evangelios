@@ -35,7 +35,7 @@ def variantes(l):
     """The names as they can be printed: without the kind of place and without our own clarification."""
     o=[]
     for x in l:
-        for y in(x,re.sub(r' \(.*\)','',x)):
+        for y in(x,re.sub(r' \(.*\)|, .*','',x)):
             for z in(y,re.sub(TIPO,'',y)):
                 if z and z not in o: o.append(z)
     return o
@@ -54,7 +54,8 @@ if __name__=='__main__':
         t,l=L[k];low=l.lower()
         for x,p in PT[i]:
             for m in p.finditer(low):
-                if l[m.start()].isupper(): return x,t[m.start():m.end()]
+                # "la puerta de Efraím": the kind of place may be printed in lower case.
+                if l[m.start()].isupper() or ' ' in x and any(c.isupper() for c in l[m.start():m.end()]): return x,t[m.start():m.end()]
     def parecido(i,k):
         if k not in L: return
         w=re.findall(r'\w+',L[k][0]);best=(0,'','')

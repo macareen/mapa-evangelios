@@ -1,0 +1,116 @@
+# nombre actual en OpenBible | en castellano
+south of the Lisan|Al sur de la península de Lisán
+intersection of Kidron Valley and Valley of Hinnom|Donde se juntan los valles del Cedrón y de Hinón
+Cave of the Patriarchs|Tumba de los Patriarcas, en Hebrón
+near the mouth of the Jordan River|Cerca de la desembocadura del río Jordán
+Zin Desert|Desierto de Sin, en el Néguev
+road between the Dead Sea and the Gulf of Aqaba|Camino entre el Mar Muerto y el golfo de Áqaba
+road between Kadesh-barnea and Arad|Camino entre Cades y Arad
+between Aleppo and Carchemish|Entre Alepo y Carquemis
+western cliff of Wadi Makkuk|Barranco del Wadi Makkuk
+Pelusiac branch of the Nile|Brazo este del Nilo
+mouth of the Kishon River|Desembocadura del río Cisón
+Well of Harod|Fuente de Jarod
+between Gibeah and Ramah|Entre Guibeá y Ramá
+southwestern Arabia|Sudoeste de Arabia
+between the Dead Sea and Petra|Entre el Mar Muerto y Petra
+between Dedan and Kedar|Entre Dedán y Quedar
+Cape Mycale|Cabo Mícala, en la costa oeste de Turquía
+Cape Sideros|Cabo Sideros, en el este de Creta (Grecia)
+Adriatic and Ionian Seas|Mares Adriático y Jónico
+Aswan|Asuán
+Samothraki|Samotracia
+Sidra|Golfo de Sidra, en la costa de Libia
+Nile|Nilo
+Arabian Peninsula|Península arábiga
+Palmyra|Palmira
+Upper Egypt|Sur de Egipto
+Thebes|Luxor
+Heracleopolis Magna|Heracleópolis
+Thapsacus|Tapsaco
+Lydia|Lidia
+Scythia|Escitia, al norte del Mar Negro
+Hierapolis|Pamukkale
+Alexandria|Alejandría
+Seleucia Pieria|Puerto de Samandağ
+Amphipolis|Amfípoli
+Apollonia|Apolonia
+Areopagus|Colina junto a la Acrópolis, en Atenas
+Assos|Behramkale
+ancient theater at Mitylene|Mitilene, en la isla de Lesbos
+Chios|Isla de Quíos
+Samos|Isla de Samos
+Samothraki|Isla de Samotracia
+Kos|Isla de Cos
+Gavdos|Isla de Gavdos, al sur de Creta
+Finikas|Puerto del sur de Creta
+Kaloi Limenes|Puerto del sur de Creta
+Lasaea|Ruinas en la costa sur de Creta
+Kavala|Kavala, en la costa norte de Grecia
+Kechries|Kechries, cerca de Corinto (Grecia)
+Forum Appii|Sobre la vía Apia, al sur de Roma
+Three Taverns|Sobre la vía Apia, al sur de Roma
+# Regiones y casos especiales: el texto entero, por id del lugar
+=b-javan|Costa oeste de Turquía
+=b-lud-1|Oeste de Turquía
+=b-magog|Quizás el oeste de Turquía
+=b-tubal|Centro de Turquía
+=b-gomer|Centro de Turquía
+=b-meshech|Centro de Turquía
+=b-beth-togarmah|Este de Turquía
+=b-cappadocia|Centro de Turquía
+=b-pontus|Costa norte de Turquía
+=b-bithynia|Noroeste de Turquía
+=b-mysia|Noroeste de Turquía
+=b-pamphylia|Costa sur de Turquía
+=b-lycia|Costa sudoeste de Turquía
+=b-pisidia|Sudoeste de Turquía
+=b-lycaonia|Centro de Turquía
+=b-phrygia|Oeste de Turquía
+=b-kue|Costa sudeste de Turquía
+=b-dalmatia|Costa de Croacia
+=b-illyricum|Costa de Croacia, Bosnia, Montenegro y Albania
+=b-achaia|Sur de Grecia
+=b-greece|Grecia
+=b-italy|Italia
+=b-spain|España
+=b-libya|Costa de Libia
+=b-india|India y Pakistán
+=b-media|Noroeste de Irán
+=b-elam|Sudoeste de Irán
+=b-chaldea|Sur de Irak
+=b-mesopotamia|Entre los ríos Éufrates y Tigris, en Turquía, Siria e Irak
+=b-aram-naharaim|Entre los ríos Éufrates y Jabor, en Turquía y Siria
+=b-paddan-aram|Zona de Jarán, en el sur de Turquía
+=b-kedar|Norte de Arabia Saudita
+=b-pekod|Sur de Irak
+=b-ashkenaz|Al norte del Mar Negro
+=b-chilmad|Quizás Media, en Irán
+=b-adriatic-sea|Mares Adriático y Jónico, entre Italia y Grecia
+=b-thebes|Luxor, en Egipto
+=b-nile|Río Nilo, en Egipto
+=b-ellasar|No se sabe. Quizás en Asiria, en Irak
+=b-dedan|Al-Ula, en Arabia Saudita
+=b-ulai|Un canal cerca de Susa, en Irán
+=b-beyond-the-river|Siria, Líbano, Israel, Palestina y Jordania
+=b-paran|Desierto del Néguev y norte del Sinaí, en Israel y Egipto
+=b-east|Desiertos de Jordania, Siria y Arabia
+=b-sin|Sudoeste de la península del Sinaí, en Egipto
+=b-amalek|Norte del Sinaí y sur de Israel
+=b-wilderness-of-sinai|Sur de la península del Sinaí, en Egipto
+=b-arabah|Valle entre el Mar Muerto y el golfo de Áqaba, en Israel y Jordania
+=b-lebanon|Líbano
+=b-aram|Siria
+=b-shephelah|Colinas del centro de Israel, al oeste de Jerusalén
+=b-argob|Sudoeste de Siria
+=b-goshen-2|Zona al sur de Hebrón
+=b-mount-ephraim|Montañas del centro de Cisjordania (Palestina)
+=b-hauran|Sudoeste de Siria
+=b-uz|Quizás el sur de Jordania
+=b-moriah|Quizás el monte del Templo, en Jerusalén
+=b-chebar|Un canal cerca de Nipur, en Irak
+=b-nicopolis|Ruinas de Nicópolis, en la costa oeste de Grecia
+=b-patara|Ruinas de Pátara, en la costa sur de Turquía
+=b-adramyttium|Cerca de Burhaniye, en la costa oeste de Turquía
+=b-myra|Demre, en la costa sur de Turquía
+=b-cnidus|Ruinas de Cnido, en la punta sudoeste de Turquía

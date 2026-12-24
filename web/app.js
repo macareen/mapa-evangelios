@@ -265,7 +265,7 @@ ${si ? `<p class="s">Sigue: ${esc(si.t)} (${NOMBRE[si.b]} ${si.c}, ${si.v})</p>`
   enfocar(e.l);
 }
 const nombrado = (n) => idDe(n) ? `<a href="#lugar/${idDe(n)}">${esc(n)}</a>` : esc(n);
-const CLAVES = Object.fromEntries(LISTA.map((i) => [i, [D.lugares[i].n, ...D.lugares[i].o].map(plano)]));
+const CLAVES = Object.fromEntries(LISTA.map((i) => [i, [D.lugares[i].n, ...D.lugares[i].o, ...(D.lugares[i].k || [])].map(plano)]));
 // Bibles spell the same name in several ways (Jesbón, Hesbón, Heshbon): letters that sound alike count as one.
 const suena = (s) => s.replace(/[^a-z]/g, '').replace(/ch|sh/g, 's').replace(/qu|[kq]/g, 'c').replace(/c(?=[ei])|z/g, 's').replace(/^[hj]|h/g, '').replace(/j|g(?=[ei])/g, '').replace(/v/g, 'b').replace(/y/g, 'i').replace(/ph/g, 'f').replace(/(.)\1+/g, '$1');
 function difiere(a, b) {

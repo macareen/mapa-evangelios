@@ -76,7 +76,7 @@ berseba|Beerseba|Ciudad al borde del desierto, ligada a Abraham. No aparece en l
 ginea|Yenín|Pueblo entre Galilea y Samaría, en el camino de las sierras. Algunos ubican cerca la curación de los diez leprosos.
 nicop||Uno de los lugares posibles de Emaús, a unos 23 km de Jerusalén en línea recta.
 qubeiba||Uno de los lugares posibles de Emaús, a unos 11 km de Jerusalén en línea recta.
-filad|Ammán;Rabá|Ciudad de la Decápolis. En el Antiguo Testamento se llama Rabá y es la capital de los amonitas.
+filad|Ammán;Rabá;Rabat;Rabbá|Ciudad de la Decápolis. En el Antiguo Testamento se llama Rabá y es la capital de los amonitas.
 damasco||Ciudad muy antigua. Camino a Damasco se convierte san Pablo, según los Hechos. No aparece en los Evangelios.
 berito|Beirut|Ciudad romana de la costa fenicia. No aparece en los Evangelios.
 pelusio||Ciudad de entrada a Egipto por el camino de la costa.
@@ -84,7 +84,7 @@ rafia|Rafah|Pueblo en el camino de la costa entre Gaza y Egipto.
 rinoc|El Arish|Pueblo de la costa, en el camino a Egipto.
 heliop||Ciudad muy antigua de Egipto. La tradición recuerda ahí el paso de María, José y el Niño.
 hermon|Hermón|Es el monte más alto de la zona, de unos 2.800 m, con nieve en invierno. Algunos ubican ahí la Transfiguración.
-mmuerto||Lago tan salado que casi nada vive en él. Su orilla es el lugar en tierra más bajo del mundo, a más de 400 m bajo el nivel del mar.
+mmuerto|Mar de la Sal;Mar Salado;Mar de Arabá|Lago tan salado que casi nada vive en él. Su orilla es el lugar en tierra más bajo del mundo, a más de 400 m bajo el nivel del mar.
 mgrande|Mar Mediterráneo;Mediterráneo|Así llama varias veces la Biblia al Mediterráneo.
 haifa||Puerto moderno junto al monte Carmelo, el del profeta Elías. No aparece en los Evangelios.
 ramala||Ciudad moderna al norte de Jerusalén. No aparece en los Evangelios.

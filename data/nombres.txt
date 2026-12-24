@@ -63,7 +63,7 @@ Mamre|Mamré|Encinar de Mamré;Mambré|Lugar cerca de Hebrón donde vivió Abrah
 Mesopotamia|Mesopotamia|Aram Naharaim|Región entre los ríos Tigris y Éufrates.
 Nahor|Ciudad de Najor|Najor|Ciudad donde el servidor de Abraham encontró a Rebeca.
 East|Oriente|Hijos de Oriente|Tierras al este de Canaán, donde vivían pueblos nómadas.
-Havilah 2|Javilá de los ismaelitas||Región donde vivían los descendientes de Ismael.
+Havilah 2|Javilá de los ismaelitas|Javilá de Sur|Región donde vivían los descendientes de Ismael.
 Paddan-aram|Padán Aram|Padán;Campo de Arám|Región del norte de la Mesopotamia. Ahí Jacob vivió con Labán.
 Valley of Gerar|Valle de Guerar||Valle donde acampó Isaac y volvió a cavar los pozos de su padre.
 Esek|Pozo de Esec|Esec|Pozo por el que discutieron los pastores de Guerar con los de Isaac.
@@ -107,7 +107,7 @@ Succoth 2|Sucot de Egipto|Sucot|Primera parada de Israel al salir de Egipto.
 Etham|Etam del desierto|Etam|Parada de Israel al borde del desierto, después de salir de Egipto.
 Baal-zephon|Baal Sefón|Baal Safón|Lugar frente al cual acampó Israel antes de cruzar el mar.
 Migdol 1|Migdol|Migdal|Lugar cerca de donde Israel cruzó el mar.
-Pi-hahiroth|Pihajirot|Pihajirot;Hajirot|Lugar donde acampó Israel antes de cruzar el mar.
+Pi-hahiroth|Pihajirot|Pihajirot;Hajirot;Piajirot|Lugar donde acampó Israel antes de cruzar el mar.
 Philistia|=filistea||
 Marah|Mará|Mara|Lugar de aguas amargas que Moisés volvió dulces.
 Elim|Elim|Elim|Oasis con doce fuentes y setenta palmeras.
@@ -133,7 +133,7 @@ Valley of Eshcol|Valle de Escol|Escol;Torrente de Escol|Valle cerca de Hebrón d
 Way of the Red Sea|Camino del Mar Rojo|Camino del Mar de Suf|Camino que tomó Israel por el desierto.
 Hormah|Jormá|Sefat;Horma|Ciudad del Négueb donde los cananeos derrotaron a Israel.
 Meribah 1|=cades|Meribá de Cades|
-King’s Highway|Camino Real|Camino del Rey|Ruta que cruzaba Edóm y Moab de sur a norte.
+King’s Highway|Camino Real|Camino del Rey;Camino principal|Ruta que cruzaba Edóm y Moab de sur a norte.
 Mount Hor 1|Monte Hor|Hor|Monte donde murió Aarón.
 Arad 1|Arad||Ciudad cananea del Négueb.
 Atharim|Camino de Atarím|Atarím;Atarim|Camino por donde Israel entró al Négueb.
@@ -150,23 +150,23 @@ Bamoth|Bamot|Bamot Baal|Lugar de Moab desde donde Balaam vio a Israel.
 Nahaliel|Najaliel|Nahaliel|
 Jeshimon|Iesimón|Desierto de Iesimón;Jesimón|Desierto junto al Mar Muerto.
 Pisgah|=nebo|Pisgá;Cima del Pisgá|
-Jahaz|Iahás|Iahsá;Iahas;Jahás|Lugar donde Israel venció al rey Sijón.
+Jahaz|Iahás|Iahsá;Iahas;Jahás;Iasá;Iajsá|Lugar donde Israel venció al rey Sijón.
 Jazer|Iázer|Iaazer;Jazer|Ciudad al este del Jordán, con buenos campos de pastoreo.
 Dibon 1|Dibón|Dibón Gad;Dimón|Ciudad importante de Moab.
-Medeba|Medebá|Mádaba;Medaba|Ciudad de Moab. Hoy se visita por un mapa antiguo de Tierra Santa, hecho en mosaico.
+Medeba|Medebá|Mádaba;Medaba;Medbá|Ciudad de Moab. Hoy se visita por un mapa antiguo de Tierra Santa, hecho en mosaico.
 Nophah|Nofaj|Nofá|Lugar de Moab.
 Bashan|=basan||
 Edrei 1|Edrei|Edreí|Ciudad donde Israel venció a Og, rey de Basán.
 Jericho 1|=jerico||
 Moab 2|Llanuras de Moab|Estepas de Moab|Lugar frente a Jericó donde Israel acampó antes de cruzar el Jordán.
-Amaw|Tierra de Amau|Amau;Amavitas|País de donde llamaron a Balaam.
+Amaw|Tierra de Amau|Amau;Amavitas;Amav|País de donde llamaron a Balaam.
 Pethor|Petor|Petor|Ciudad de Balaam, junto al Éufrates.
 River 2|=eufrates|Gran Río|
 Ir-moab|>Ar||
 Kiriath-huzoth|Quiriat Jusot||Pueblo de Moab adonde Balac llevó a Balaam.
 Bamoth-baal|>Bamoth||
 Aram|Aram|Aram;Arameos|País de los arameos. Su ciudad principal era Damasco.
-Zophim|Campo de Sofím|Sofím;Campo de los Centinelas|Lugar en el Pisgá desde donde Balaam bendijo a Israel.
+Zophim|Campo de Sofím|Sofím;Campo de los Centinelas;Sufím|Lugar en el Pisgá desde donde Balaam bendijo a Israel.
 Peor|Monte Peor|Peor;Baal Peor|Monte de Moab. Ahí el pueblo adoró al dios Baal Peor.
 Asshur|=asiria|Asur|
 Kain|Caín|Quenitas|Pueblo de los quenitas, al sur de Hebrón.
@@ -181,12 +181,12 @@ Nimrah|>Beth-nimrah|Nimrá|
 Sibmah|Sibmá|Sebám;Sibma|Pueblo de Moab, famoso por sus viñedos.
 Aroer 1|Aroer||Ciudad sobre el río Arnón.
 Atroth-shophan|Atrot Sofán|Atarot Sofán|
-Jogbehah|Iogbohá|Iogbeá|
-Beth-haram|Bet Harán|Bet Harám|
-Beth-nimrah|Bet Nimrá|Nimrím;Aguas de Nimrím|
+Jogbehah|Iogbohá|Iogbeá;Iogboa|
+Beth-haram|Bet Harán|Bet Harám;Bet Jarán;Bet Jaram|
+Beth-nimrah|Bet Nimrá|Nimrím;Aguas de Nimrím;Bet Mimrá|
 Kiriathaim 1|Quiriataim|Quiriataím|Ciudad de Moab.
 Baal-meon|Baal Meón|Bet Baal Meón;Bet Meón|Ciudad de Moab.
-Havvoth-jair|Javot Iaír|Campamentos de Iaír;Poblados de Iaír|Grupo de aldeas al este del Jordán.
+Havvoth-jair|Javot Iaír|Campamentos de Iaír;Poblados de Iaír;Campamento de Iaír|Grupo de aldeas al este del Jordán.
 Kenath|Quenat|Nóbaj|Ciudad al este del Jordán, también llamada Nóbaj.
 Nobah 1|>Kenath|Nobá|
 Dophkah|Dofcá||
@@ -205,8 +205,8 @@ Mithkah|Mitcá||
 Hashmonah|Jasmoná||
 Moseroth|Moserot|Moserá|Lugar que el Deuteronomio nombra al contar la muerte de Aarón.
 Bene-jaakan|Bené Iaacán|Beerot Bené Iaacán;Pozos de Bené Iaacán|
-Hor-haggidgad|Jor Haguidgad|Gudgodá;Hor Haguidgad|
-Jotbathah|Iotbatá|Iotbá|
+Hor-haggidgad|Jor Haguidgad|Gudgodá;Hor Haguidgad;Hor Guidgad|
+Jotbathah|Iotbatá|Iotbá;Jotbá|
 Abronah|Abroná|Ebroná|
 Zalmonah|Salmoná||
 Punon|Punón|Finón|Lugar con minas de cobre, en Edóm.
@@ -221,11 +221,11 @@ Brook of Egypt|Torrente de Egipto|Arroyo de Egipto|Arroyo que marcaba el límite
 Mount Hor 2|Monte Hor del norte|Hor|Monte que marcaba el límite norte de la Tierra Prometida.
 Zedad|Sedad|Sedadá|Lugar del límite norte de la Tierra Prometida.
 Hazar-enan|Jasar Enán|Jasar Enón;Jaser Enán|Lugar del límite norte de la Tierra Prometida.
-Ziphron|Zifrón||Lugar del límite norte de la Tierra Prometida.
+Ziphron|Zifrón|Sifrón|Lugar del límite norte de la Tierra Prometida.
 Shepham|Sefam|Sefám|Lugar del límite este de la Tierra Prometida.
 Ain 1|Ain del límite|Ain;Ayín|Lugar del límite este de la Tierra Prometida.
 Riblah 2|Riblá del límite|Riblá;Harbel|Lugar del límite este de la Tierra Prometida.
-Arabah|Arabá|Araba;Mar de la Arabá|Valle largo y seco que va del Mar de Galilea al Mar Rojo.
+Arabah|Arabá|Araba;Mar de la Arabá;Haarabá|Valle largo y seco que va del Mar de Galilea al Mar Rojo.
 Dizahab|Dizahab|Dizahab|Lugar cercano a donde habló Moisés, en el Deuteronomio.
 Laban|>Libnah 2|Labán|
 Suph|Suf||Lugar cercano a donde habló Moisés, en el Deuteronomio.
@@ -274,14 +274,14 @@ Debir 1|Debir|Quiriat Séfer;Quiriat Saná|Ciudad que conquistó Otniel.
 Goshen 2|Región de Gosen|Gosen|Zona del sur de Judá. No es la Gosen de Egipto.
 Achshaph|Acsaf|Axaf|Ciudad cananea que conquistó Josué.
 Madon|Madón|Merón|Ciudad cananea que conquistó Josué.
-Shimron|Simrón|Simrón Merón|Ciudad cananea que conquistó Josué.
+Shimron|Simrón|Simrón Merón;Sirmón Meroón|Ciudad cananea que conquistó Josué.
 Naphoth-dor|>Dor|Nafot Dor|
 Mizpah 2|Mispá de Galaad|Galed;Iegar Sahadutá;Mispá;Ramat Mispé|Lugar del pacto de Jacob con Labán. Después vivió ahí Jefté.
 Waters of Merom|Aguas de Meróm|Meróm;Merón|Lugar donde Josué venció a los reyes del norte.
-Misrephoth-maim|Misrefot Maim|Misrefot|Lugar hasta donde Josué persiguió a los reyes del norte.
+Misrephoth-maim|Misrefot Maim|Misrefot;Misrefort Maim|Lugar hasta donde Josué persiguió a los reyes del norte.
 Valley of Mizpeh|Valle de Mispá|País de Mispá|Valle al pie del monte Hermón.
 Baal-gad|Baal Gad|Baal Hermón|Lugar al pie del monte Hermón.
-Mount Halak|Monte Jalac|Monte Pelado;Jalac|Monte que marcaba el límite sur de las conquistas de Josué.
+Mount Halak|Monte Jalac|Monte Pelado;Jalac;Montaña Desnuda|Monte que marcaba el límite sur de las conquistas de Josué.
 Valley of Lebanon|Valle del Líbano||Valle entre las montañas del Líbano.
 Anab|Anab||
 Geshur|Guesur|Guesuritas|Pequeño reino arameo. Ahí se escondió Absalón.
@@ -307,13 +307,13 @@ Mephaath|Mefaat|Mefaat|
 Zereth-shahar|Séret Ha Sájar|Séret Sajar|
 Aroer 2|Aroer de Amón|Aroer|Pueblo cerca de Rabá.
 Betonim|Betoním|Betonim|
-Debir 3|Lo Debar|Lidebir;Lodebar;Debir|Pueblo donde vivía Meribaal, el hijo de Jonatán, antes de que David lo llamara.
+Debir 3|Lo Debar|Lidebir;Lodebar;Debir;Lo Dabar|Pueblo donde vivía Meribaal, el hijo de Jonatán, antes de que David lo llamara.
 Ramath-mizpeh|>Mizpah 2|Ramat Hamispé|
 Zaphon 1|Safón|Safon|
 Addar|>Hazar-addar|Adar|
 Hezron|Jesrón|Jasor|
 Karka|Carcá|Carcaá|
-Beth-arabah|Bet Ha Arabá|Bet Arabá|
+Beth-arabah|Bet Ha Arabá|Bet Arabá;Be Ha Arabá|
 Beth-hoglah|Bet Joglá|Bet Hogla|
 Adummim|Cuesta de Adumím|Adumím;Adumim|Subida en el camino de Jericó a Jerusalén.
 Debir 2|Debir (frontera de Judá)|Debir|
@@ -325,14 +325,14 @@ Valley of Rephaim|Valle de Refaím|Refaím;Valle de los Refaím|Valle cerca de J
 Baalah 2|=quiriat|Baalá;Baalá de Judá|
 Mount Ephron|Monte Efrón|Efrón|Monte en el límite de Judá y Benjamín.
 Nephtoah|Fuente de Neftóaj|Neftóaj;Aguas de Neftóaj|Fuente en el límite de Judá y Benjamín.
-Chesalon|Quesalón|Cesalón|
+Chesalon|Quesalón|Cesalón;Quesalóm|
 Mount Jearim|Monte Iearím|Iearím|Monte en el límite de Judá.
 Mount Seir 2|Monte Seir de Judá|Seir|Monte en el límite de Judá.
 Timnah 1|Timná|Timna;Tamná|Pueblo de la primera mujer de Sansón.
 Jabneel 1|Iabné|Iabneel;Jamnia;Iamnia|Ciudad cerca de la costa. En Macabeos se llama Iamnia.
 Mount Baalah|Monte de Baalá|Monte Baalá|Monte en el límite de Judá.
 Shikkeron|Sicrón|Sicrona|
-Gulloth-mayim|Fuentes de Acsá|Gulot Maim;Gulot;Fuentes de Arriba;Fuentes de Abajo|Fuentes que Caleb le regaló a su hija Acsá.
+Gulloth-mayim|Fuentes de Acsá|Gulot Maim;Gulot;Fuentes de Arriba;Fuentes de Abajo;Manantial de Arriba;Manantial de Abajo|Fuentes que Caleb le regaló a su hija Acsá.
 Lower Gulloth|>Gulloth-mayim||
 Upper Gulloth|>Gulloth-mayim||
 Eder 2|Eder|Éder|
@@ -342,9 +342,9 @@ Adadah|Adadá|Aroer|
 Dimonah|Dimoná|Dibón de Judá|
 Kinah|Quiná|Cina|
 Hazor 2|Jasor del Négueb|Jasor|
-Ithnan|Itnán||
+Ithnan|Itnán|Itnam|
 Kedesh 2|=cades|Quedes|
-Bealoth 1|Bealot|Baalat Beer;Baalá|
+Bealoth 1|Bealot|Baalat Beer;Baalá;Ramot del Négueb|
 Telem|Télem|Telaím;Telam|Lugar donde Saúl juntó al ejército para pelear contra Amalec.
 Ziph 2|Zif del Négueb|Zif|
 Hazor 3|>Kerioth-hezron||
@@ -364,18 +364,18 @@ Ezem|Esem|Ésem|
 Iim|Iyim de Judá|Iyim;Iim|
 Chesil|Betul|Quesil;Betuel|
 Eltolad|Eltolad|Tolad|
-Madmannah|Madmaná|Bet Marcabot|
+Madmannah|Madmaná|Bet Marcabot;Bet Ha Marcabot|
 Sansannah|Sansaná|Jasar Susá|
 Ain 2|>Rimmon 2|Ain|
 Lebaoth|Bet Lebaot|Lebaot;Bet Birí|
 Rimmon 2|En Rimón|Rimón;Ain Rimón;Ain|
-Shilhim|Sarujén|Siljím;Saaraim|
+Shilhim|Sarujén|Siljím;Saaraim;Serujén;Silijím|
 Ashnah 1|Asna|Asena|
 Eshtaol|Estaol|Estaol|Pueblo cerca de donde creció Sansón.
 Zorah|Sorá|Sora|Pueblo de Sansón.
-En-gannim 1|En Ganím|En Gannim|
-Enam|Enam|Enam|
-Tappuah 2|Tapúaj de Judá|Tapúaj|
+En-gannim 1|En Ganím|En Gannim;En Ganín|
+Enam|Enam|Enam;Enán|
+Tappuah 2|Tapúaj de Judá|Tapúaj;Tupúaj|
 Zanoah 1|Zanóaj|Zanoaj|
 Socoh 1|Socó|Soco|Pueblo cerca de donde pelearon David y Goliat.
 Adithaim|Aditaim|Aditaím|
@@ -436,10 +436,10 @@ Beth-anoth|Bet Anot||
 Eltekon|Eltecón||
 Maarath|Maarat||
 Rabbah 2|Rabá de Judá|Rabá|
-Middin|Midín||
+Middin|Midín|Midím|
 Secacah|Secacá||
 City of Salt|Ciudad de la Sal|Ir Hamélaj|
-Nibshan|Nibsán||
+Nibshan|Nibsán|Nigsán|
 Waters of Jericho|Aguas de Jericó||Fuente junto a Jericó.
 Ataroth 2|Atarot de Efraím|Atarot|
 Lower Beth-horon|>Beth-horon|Bet Jorón de Abajo|
@@ -486,7 +486,7 @@ Baalath-beer|>Bealoth 1|Baalat Beer|
 Ramah 6|>Bealoth 1|Ramá del Négueb;Ramat Négueb|
 Sarid|Sarid||
 Dabbesheth|Dabéset|Dabeset|
-Mareal|Maralá|Marealá|
+Mareal|Maralá|Marealá;Maaralá|
 Chisloth-tabor|>Chesulloth|Quislot Tabor|
 Daberath|Daberat|Rabit|
 Japhia|Iafia|Jafía|
@@ -513,7 +513,7 @@ En-haddah|En Jadá||
 Remeth|Rémet|Ramot;Iarmut|
 Beth-shemesh 2|Bet Semes de Isacar|Bet Semes|
 Mount Tabor|=tabor||
-Shahazumah|Sajasima|Sajasimá|
+Shahazumah|Sajasima|Sajasimá;Sajasím|
 Beten|Beten|Beten|
 Hali|Jalí||
 Helkath|Jelcat|Jucoc|
@@ -526,20 +526,20 @@ Beth-emek|Bet Haémec|Bet Emec|
 Cabul 1|Cabul||
 Neiel|Neiel|Neiel|
 Ebron|>Abdon|Ebrón|
-Hammon 1|Jamón||
+Hammon 1|Jamón|Jammón|
 Kanah 2|Caná de Aser|Caná|Pueblo de Fenicia. No es la Caná de las bodas.
 Rehob 2|Rejob de Aser|Rejob|
 Achzib 2|Aczib de Aser|Aczib|
 Hosah|Josá||
 Mahalab|>Ahlab|Majaleb|
 Ramah 2|Ramá de Aser|Ramá|
-Aphek 1|Afec de Aser|Afec;Afic|
+Aphek 1|Afec de Aser|Afec;Afic;Afric|
 Rehob 3|Rejob de la costa|Rejob|
 Ummah|>Acco|Umá|
 Adami-nekeb|Adamí Ha Néqueb|Adamí Néqueb|
-Allon|Encina de Saananím|Elón de Saananím|Árbol cerca de donde murió Sísara.
+Allon|Encina de Saananím|Elón de Saananím;Elón Besaananím|Árbol cerca de donde murió Sísara.
 Heleph|Jélef|Jelef|
-Jabneel 2|Iabneel de Neftalí|Iabneel|
+Jabneel 2|Iabneel de Neftalí|Iabneel;Iabnel|
 Lakkum|Lacúm||
 Zaanannim|>Allon|Saananím|
 Aznoth-tabor|Aznot Tabor||
@@ -547,7 +547,7 @@ Hukkok|Jucoc|Jucocá|
 Hammath 1|Jamat de Neftalí|Jamat;Jamot Dor|
 Rakkath|Racat||
 Zer|>Madon|Ser|
-Ziddim|Sidím de Neftalí|Sidím|
+Ziddim|Sidím de Neftalí|Sidím;Siddím|
 Adamah|Adamá||
 Ramah 3|Ramá de Neftalí|Ramá|
 Edrei 2|Edrei de Neftalí|Edrei|
@@ -561,7 +561,7 @@ Yiron|Irón|Iirón|
 Ir-shemesh|=betsemes|Ir Semes|
 Aijalon 1|Aialón|Ayalón|Ciudad junto al valle donde Josué pidió que se detuviera la luna.
 Ithlah|Itlá||
-Shaalbim|Saalbím|Saalabín;Saalbón|
+Shaalbim|Saalbím|Saalabín;Saalbón;Salbím|
 Elon|Elón|Elón Bet Janán|
 Baalath 1|Baalat||
 Eltekeh|Eltequé|Eltequé|
@@ -570,7 +570,7 @@ Bene-berak|Bené Berac||
 Gath-rimmon 1|Gat Rimón||
 Jehud|Iehud|Jehud|
 Joppa|=jope|Iafo|
-Me-jarkon|Me Iarcón|Aguas del Iarcón|
+Me-jarkon|Me Iarcón|Aguas del Iarcón;Me Ha Iarcón|
 Rakkon|Racón||
 Timnath-heres|Timnat Séraj|Timnat Jeres;Timnat Sérah|Pueblo de Josué, donde también fue enterrado.
 Ain 3|>Rimmon 2||
@@ -582,7 +582,7 @@ Beeshterah|>Ashtaroth|Beesterá|
 Jarmuth 2|>Remeth||
 Abdon|Abdón||
 Hammoth-dor|>Hammath 1|Jamot Dor|
-Kartan|Cartán|Quiriataim|
+Kartan|Cartán|Quiriataim;Racat|
 Kartah|Cartá||
 Dimnah|>Rimmon 3|Dimná|
 Gaash|Monte Gaás|Gaás|Monte cerca de la tumba de Josué.
@@ -594,12 +594,12 @@ Zephath|>Hormah|Sefat|
 Luz 2|Luz de los hititas|Luz|Ciudad que fundó un hombre de Betel en el país de los hititas.
 Kitron|Quitrón|Catat|
 Acco|Tolemaida|Acco;Acó;Acre;San Juan de Acre|Puerto al norte del monte Carmelo. Pablo pasó un día ahí con los hermanos.
-Ahlab|Ajlab|Majaleb;Jelbá|
+Ahlab|Ajlab|Majaleb;Jelbá;Majleb|
 Aphik|>Aphek 1|Afic|
 Helbah|>Ahlab|Jelbá|
 Mount Heres|=betsemes|Har Jeres|
 Sela 1|>Sela 2|La Roca|
-Bochim|Boquím|Los que lloran|Lugar donde el pueblo lloró después de que le habló el Ángel del Señor.
+Bochim|Boquím|Los que lloran;Bojím|Lugar donde el pueblo lloró después de que le habló el Ángel del Señor.
 Mount Baal-hermon|=hermon|Monte Baal Hermón|
 Mount Lebanon|>Lebanon|Monte Líbano|
 Seirah|Seirá|Hasirá|Lugar adonde escapó el juez Ehúd.
@@ -636,7 +636,7 @@ Abel-keramim|Abel Queramím||Lugar hasta donde Jefté persiguió a los amonitas.
 Minnith|Minit||Lugar de los amonitas que conquistó Jefté.
 Bethlehem 3|>Bethlehem 2||
 Aijalon 2|Aialón de Zabulón|Aialón;Elón|Lugar donde enterraron al juez Elón.
-Pirathon|Piratón|Faratón|Pueblo del juez Abdón.
+Pirathon|Piratón|Faratón;Pireatón|Pueblo del juez Abdón.
 Mahaneh-dan 1|Campamento de Dan|Majané Dan|Lugar donde el espíritu del Señor empezó a actuar en Sansón.
 Etam 1|Roca de Etam|Etam|Roca donde se escondió Sansón.
 Lehi|Lejí|Lejí;Ramat Lejí|Lugar donde Sansón peleó con una mandíbula de burro.
@@ -666,7 +666,7 @@ Tabor 3|Encina de Tabor|Encina del Tabor|Árbol donde Saúl encontró a tres hom
 Gibeath-elohim|=guibea|Guibeá de Dios|
 Bezek 2|>Bezek 1||
 Michmash|Micmás|Micmas|Lugar donde Jonatán, el hijo de Saúl, sorprendió a los filisteos.
-Shual|Tierra de Sual|Sual;Saalím|Región por donde pasó Saúl.
+Shual|Tierra de Sual|Sual;Saalím;Saalém|Región por donde pasó Saúl.
 Valley of Zeboim|Valle de las Hienas|Valle de Seboím|Valle que mira al desierto, al este de Micmás.
 Migron 1|Migrón||Lugar donde estaba Saúl antes de la batalla de Micmás.
 Bozez|Peñasco Bosés|Bosés|Uno de los dos peñascos del paso de Micmás.
@@ -676,19 +676,19 @@ Havilah 3|>Havilah 2||
 Ephes-dammim|Efes Damím|Pas Damím|Lugar donde acamparon los filisteos antes de la pelea de David y Goliat.
 Naioth|Naiot|Naiot|Lugar en Ramá donde David se quedó con Samuel.
 Secu|Secú|Sécu|Lugar con un pozo donde Saúl preguntó por David.
-Ezel|Piedra de Ézel|Ézel|Piedra donde David esperó la señal de Jonatán.
+Ezel|Piedra de Ézel|Ézel;Montón de piedras|Piedra donde David esperó la señal de Jonatán.
 Nob|Nob||Ciudad de los sacerdotes. Ajimélec le dio a David el pan consagrado.
 Mizpeh 3|Mispé de Moab|Mispé|Lugar donde David dejó a sus padres con el rey de Moab.
-Hereth|Bosque de Jéret|Jéret|Bosque donde se escondió David.
+Hereth|Bosque de Jéret|Jéret;Járet|Bosque donde se escondió David.
 Ramah 8|=guibea||
 Wilderness of Ziph|>Ziph 1|Desierto de Zif|
 Horesh|Jorsa|Jores;Joresa|Lugar donde Jonatán fue a darle ánimo a David.
 Hachilah|Colina de Jaquilá|Jaquilá|Colina donde se escondió David.
 Wilderness of Maon|>Maon|Desierto de Maón|
 Rock of Escape|Roca de la Separación|Sela Hamajlecot|Roca donde Saúl tuvo que dejar de perseguir a David.
-Wildgoats’ Rocks|Rocas de las Cabras Salvajes|Rocas de las Gamuzas|Lugar cerca de Engadí donde Saúl buscó a David.
+Wildgoats’ Rocks|Rocas de las Cabras Salvajes|Rocas de las Gamuzas;Peñas de las Cabras salvajes|Lugar cerca de Engadí donde Saúl buscó a David.
 Jezreel 3|>Jezreel 1||
-Gallim|Galím||
+Gallim|Galím||Pueblo del hombre al que Saúl le dio por esposa a su hija Mical.
 Besor|Torrente Besor|Besor|Arroyo donde se quedaron doscientos hombres de David, cansados.
 Bethel 2|>Chesil|Betel del Négueb|
 Ramoth 2|>Bealoth 1||
@@ -698,14 +698,14 @@ Racal|>Carmel 1|Racal|
 Athach|>Ether 1|Atac|
 Bor-ashan|>Ashan||
 Helkath-hazzurim|Campo de los Costados|Jelcat Hasurím;Campo de las Rocas|Campo junto al estanque de Gabaón donde pelearon doce hombres de cada lado.
-Ammah|Colina de Amá|Guibeat Amá;Amá|Colina donde terminó la persecución de Joab.
+Ammah|Colina de Amá|Guibeat Amá;Amá;Ammá|Colina donde terminó la persecución de Joab.
 Giah|Guíaj|Guiaj|Lugar cerca de la colina de Amá.
 Bahurim|Bajurím|Bajurim|Pueblo cerca de Jerusalén. Ahí Simei insultó a David.
 Sirah|Pozo de Sirá|Sirá;Cisterna de Sirá|Lugar desde donde Joab hizo volver a Abner.
-Gittaim|Guitaim|Guitaím|
+Gittaim|Guitaim|Guitaím|Pueblo donde se refugiaron los habitantes de Beerot.
 City of David|=jer|Ciudad de David|
 Millo|Miló|Milo;Terraplén|Obra de defensa de la Ciudad de David, en Jerusalén.
-Baal-perazim|Baal Perasím|Monte Perasím;Perasím|Lugar donde David venció a los filisteos.
+Baal-perazim|Baal Perasím|Monte Perasím;Perasím;Parasím|Lugar donde David venció a los filisteos.
 Geba 2|=gabaon||
 Baale-judah|=quiriat|Baalá de Judá|
 Perez-uzzah|Peres Uzá|Peres Uzzá|Lugar donde murió Uzá por tocar el Arca.
@@ -716,7 +716,7 @@ Tibhath|Tébaj|Betaj;Tibjat|Ciudad de la que David trajo mucho bronce.
 Hamath 1|Jamat|Hamat;Emat;Jamat la Grande|Ciudad importante de Siria, sobre el río Orontes.
 Valley of Salt|Valle de la Sal||Valle donde fueron vencidos los edomitas.
 Lo-debar|>Debir 3||
-Helam|Jelam|Jelám|Lugar donde David venció a los arameos.
+Helam|Jelam|Jelám;Helam|Lugar donde David venció a los arameos.
 Baal-hazor|Baal Jasor|Baal Hasor|Lugar donde Absalón hizo matar a su hermano Amnón.
 Ephraim 1|=efr||
 Horonaim 2|>Beth-horon|Joronaim|
@@ -725,7 +725,7 @@ Ephraim 3|Bosque de Efraím||Bosque donde murió Absalón.
 Ethiopia|=etiopia||
 Abel-beth-maacah|Abel Bet Maacá|Abel;Abel Maim|Ciudad del norte. Una mujer sabia la salvó del ataque de Joab.
 Gob|Gob|Gob|Lugar de peleas contra los filisteos.
-Hushah|Jusá||
+Hushah|Jusá||Pueblo de Sibecai, un guerrero de David que mató a un gigante.
 Harod 2|Jarod||Pueblo de dos de los valientes de David.
 Netophah|Netofá|Netofa|
 Shaalbon|>Shaalbim||
@@ -738,7 +738,7 @@ Socoh 3|Socó de Manasés|Socó|
 Jokmeam 1|Iocmeam|Quibsaim|
 Ramoth-gilead|>Ramoth 3||
 Bealoth 2|Alot|Bealot|
-Tiphsah 1|Tífsaj|Tifsaj;Tapsaco|Ciudad sobre el Éufrates, en el límite del reino de Salomón.
+Tiphsah 1|Tífsaj|Tifsaj;Tapsaco;Tifsá|Ciudad sobre el Éufrates, en el límite del reino de Salomón.
 Most Holy Place 2|=templo||
 House of the Forest of Lebanon|Casa del Bosque del Líbano|Bosque del Líbano|Parte del palacio de Salomón en Jerusalén.
 Hall of Pillars|Vestíbulo de las Columnas|Pórtico de las Columnas|Parte del palacio de Salomón en Jerusalén.
@@ -753,12 +753,12 @@ Arabia 1|Arabia|Árabes|Gran región de desiertos. Pablo pasó un tiempo ahí de
 Tarshish 2|=tarsis||
 Kue|Cilicia|Coá;Qué;Cué|Región donde quedaba Tarso, la ciudad de Pablo. Salomón compraba caballos ahí.
 Zeredah 1|Seredá|Seredá|Pueblo de Jeroboám, el primer rey del reino del norte.
-Ijon|Iyón|Iión|
+Ijon|Iyón|Iión|Pueblo del norte de Israel que conquistaron los sirios y después los asirios.
 Tishbe|=tisbe||
 Cherith|Torrente Querit|Querit;Carit|Arroyo donde los cuervos le llevaban comida a Elías.
 Aphek 3|Afec de Arám|Afec|Ciudad donde Israel venció a los arameos.
 Gilgal 2|Guilgal de Eliseo|Guilgal|Lugar desde donde salieron Elías y Eliseo antes de que Elías fuera llevado al cielo.
-Kir-hareseth|Quir Jaréset|Quir Jeres;Quir Moab|Ciudad fortificada de Moab.
+Kir-hareseth|Quir Jaréset|Quir Jeres;Quir Moab;Quir de Moab|Ciudad fortificada de Moab.
 Baal-shalishah|Baal Salisá||Pueblo del hombre que le llevó panes a Eliseo.
 Abana|Río Abaná|Abaná;Amaná|Río de Damasco que nombró Naamán.
 Pharpar|Río Parpar|Parpar|Río de Damasco que nombró Naamán.
@@ -773,7 +773,7 @@ Sela 2|Sela|La Roca;Iocteel|Ciudad de Edóm que conquistó el rey Amasías.
 Corner Gate|Puerta del Ángulo||Puerta de la muralla de Jerusalén.
 Ephraim Gate|Puerta de Efraím||Puerta de la muralla de Jerusalén.
 Tiphsah 2|>Tappuah 1|Tífsaj|
-Janoah 2|Ianóaj de Neftalí|Ianóaj|
+Janoah 2|Ianóaj de Neftalí|Ianóaj|Pueblo del norte de Israel que conquistó el rey de Asiria.
 Kir 1|Quir|Quir|Lugar de donde venían los arameos y adonde fueron deportados.
 Gozan|Gozán||Ciudad adonde fueron deportados los israelitas.
 Habor|Río Jabor|Jabor|Río junto al que vivieron los israelitas deportados.
@@ -793,7 +793,7 @@ Rezeph|Résef|Resef|Ciudad vencida por Asiria.
 Telassar|Telasar|Tel Basar|Ciudad vencida por Asiria.
 Mount Zion|=jer|Monte Sión;Sión|
 Uzza|Jardín de Uzá||Jardín donde enterraron a los reyes Manasés y Amón.
-Jotbah|Iotbá||Pueblo de la abuela del rey Josías.
+Jotbah|Iotbá|Jotbá|Pueblo de la abuela del rey Josías.
 Second Quarter|Barrio Nuevo|Segundo Barrio;Barrio Segundo;Misné|Barrio de Jerusalén donde vivía la profetisa Juldá.
 Geba 3|>Geba 1||
 Topheth|=hinnom|Tófet|
@@ -867,7 +867,7 @@ Etam 3|Etam||Pueblo cerca de Belén que fortificó el rey Roboám.
 Adoraim|Adoraim|Adoraím;Adorá|Ciudad que fortificó el rey Roboám.
 Mount Zemaraim|Monte Semaraim|Semaraim;Semaraím|Monte donde habló el rey Abías.
 Ephron 2|>Ophrah 1|Efrón|
-Jeshanah|Iesaná|Sen;Iesana|
+Jeshanah|Iesaná|Sen;Iesana;El Diente|Pueblo que el rey Abías de Judá le quitó a Israel.
 Valley of Zephathah|Valle de Sefatá|Sefatá|Valle donde el rey Asá venció a los cusitas.
 Hazazon-tamar 2|=engadi|Jasasón Tamar|
 Jeruel|Desierto de Ieruel|Ieruel|Desierto donde el rey Josafat venció sin pelear.
@@ -955,7 +955,7 @@ Calneh 2|Calnó|Calné|Ciudad del norte de Siria vencida por Asiria.
 Aiath|=ai|Aiat|
 Migron 2|>Migron 1||
 Laishah|Laisa|Laisá|Pueblo cerca de Jerusalén, en el camino del ejército asirio.
-Gebim|Guebím||Pueblo cerca de Jerusalén, en el camino del ejército asirio.
+Gebim|Guebím|Guebín|Pueblo cerca de Jerusalén, en el camino del ejército asirio.
 Madmenah|Madmená||Pueblo cerca de Jerusalén, en el camino del ejército asirio.
 Pathros|Patrós|Alto Egipto|Región del sur de Egipto.
 Sea of Egypt|=marrojo|Mar de Egipto|
@@ -972,8 +972,8 @@ Sela 3|>Sela 2||
 City of Destruction|=heliop|Ciudad del Sol;Ciudad de la Destrucción|
 Dumah 2|=edom|Dumá|
 Dedan|Dedán|Dedanitas|Oasis de Arabia por donde pasaban las caravanas.
-Lower Pool|Estanque Inferior||Estanque de Jerusalén.
-Old Pool|Estanque Viejo|Estanque Antiguo;Piscina Vieja|Estanque de Jerusalén.
+Lower Pool|Estanque Inferior|Cisterna inferior|Estanque de Jerusalén.
+Old Pool|Estanque Viejo|Estanque Antiguo;Piscina Vieja;Cisterna antigua|Estanque de Jerusalén.
 Cyprus|=chipre||
 Shihor 2|>Shihor 1||
 Mount Perazim|>Baal-perazim|Monte Perasím|
@@ -1016,7 +1016,7 @@ Beth-meon|>Baal-meon|Bet Meón|
 Bozrah 2|>Bezer|Bosrá de Moab|
 Kerioth|Queriot|Quiriot|Ciudad de Moab.
 Sea of Jazer|>Jazer|Mar de Iazer|
-Ai 2|Ai de Amón|Ai|
+Ai 2|Ai de Amón|Ai|Ciudad de los amonitas, nombrada en una profecía de Jeremías.
 Teman|Temán|Temanitas|Región de Edóm. De ahí era Elifaz, el amigo de Job.
 Hazor 5|Jasor de Arabia|Jasor;Reinos de Jasor|Región de Arabia.
 Merathaim|=babilonia|Merataim|

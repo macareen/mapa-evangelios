@@ -15,6 +15,8 @@ def places(anc):
         o.append(dict(id=i,n=n,t=t,ll=ll,s=s,hoy=hoy,nota='',o=[x for x in otros.split(';') if x],txt=txt,at=1))
     assert len({p['id'] for p in o})==len(o)
     return o
+# OSIS code of every book in El Libro del Pueblo de Dios, with its name there.
+LIBROS=[l.split('=') for l in """Gen=Génesis;Exod=Éxodo;Lev=Levítico;Num=Números;Deut=Deuteronomio;Josh=Josué;Judg=Jueces;1Sam=1 Samuel;2Sam=2 Samuel;1Kgs=1 Reyes;2Kgs=2 Reyes;Isa=Isaías;Jer=Jeremías;Ezek=Ezequiel;Hos=Oseas;Joel=Joel;Amos=Amós;Obad=Abdías;Jonah=Jonás;Mic=Miqueas;Nah=Nahúm;Hab=Habacuc;Zeph=Sofonías;Hag=Ageo;Zech=Zacarías;Mal=Malaquías;Ps=Salmos;Job=Job;Prov=Proverbios;Ruth=Rut;Song=Cantar de los Cantares;Eccl=Eclesiastés;Lam=Lamentaciones;Esth=Ester;Dan=Daniel;Ezra=Esdras;Neh=Nehemías;1Chr=1 Crónicas;2Chr=2 Crónicas;Jdt=Judit;Tob=Tobías;1Macc=1 Macabeos;2Macc=2 Macabeos;Wis=Sabiduría;Sir=Eclesiástico;Bar=Baruc;Matt=Mateo;Mark=Marcos;Luke=Lucas;John=Juan;Acts=Hechos;Rom=Romanos;1Cor=1 Corintios;2Cor=2 Corintios;Gal=Gálatas;Eph=Efesios;Phil=Filipenses;Col=Colosenses;1Thess=1 Tesalonicenses;2Thess=2 Tesalonicenses;1Tim=1 Timoteo;2Tim=2 Timoteo;Titus=Tito;Phlm=Filemón;Heb=Hebreos;Jas=Santiago;1Pet=1 Pedro;2Pet=2 Pedro;1John=1 Juan;2John=2 Juan;3John=3 Juan;Jude=Judas;Rev=Apocalipsis""".split(';')]
 def clave(k):
     """Stable id of a place that comes from nombres.txt: saved places on people's phones depend on it."""
     return 'b-'+''.join(c if c.isalnum() else '-' for c in k.lower().replace('’','')).strip('-')
