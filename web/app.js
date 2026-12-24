@@ -35,6 +35,10 @@ const LUGAR = {}; // any name shown on the map or in a passage -> place id
 for (const id in D.lugares) if (id !== 'cam') for (const n of [D.lugares[id].n, ...D.lugares[id].o]) LUGAR[plano(n)] ||= id;
 const idDe = (n) => LUGAR[plano(n)];
 const LISTA = Object.keys(D.lugares).filter((i) => i !== 'cam').sort((a, b) => D.lugares[a].n.localeCompare(D.lugares[b].n, 'es'));
+// Saved places live only in this browser; ids that no longer exist are ignored.
+const misLugares = () => { try { const l = JSON.parse(leer('mis-lugares')); return Array.isArray(l) ? l.filter((i) => LISTA.includes(i)) : []; } catch { return []; } };
+const cambiarGuardado = (id) => { const l = misLugares(), n = l.includes(id) ? l.filter((i) => i !== id) : [id, ...l]; guardar('mis-lugares', JSON.stringify(n)); return misLugares().includes(id); };
+const estrella = (x, y, r) => Array.from({ length: 10 }, (_, i) => { const a = Math.PI * (i / 5 - .5), q = i % 2 ? r * .45 : r; return `${(x + q * Math.cos(a)).toFixed(1)},${(y + q * Math.sin(a)).toFixed(1)}`; }).join(' ');
 const afuera = (l) => l.x < 0 || l.y < 0 || l.x > D.w || l.y > D.h;
 // A region or a sea has no single point, so its distance is taken from the middle.
 const extenso = (id) => D.lugares[id].t === 'r' || ['lago', 'mmuerto', 'marrojo', 'eufrates', 'tigris'].includes(id);
@@ -81,25 +85,29 @@ function pintar() {
   tocables = [];
   const usados = [], fin = [], lejos = cam.k < .3, halo = hoy ? '#F1F3F2' : '#EBCF93';
   const rem = parseFloat(getComputedStyle(document.documentElement).fontSize) / 16;
+  const marca = (a, b) => `<polygon points="${estrella(a, b, 11)}" fill="#F2B705" stroke="#5B3A00" stroke-width="1.6" stroke-linejoin="round"/>`;
   const rot = (x, y, t, o) => {
     const [a, b] = pantalla(x, y), z = o.z * rem, an = t.length * z * .5;
     if (a < -40 || a > w + 40 || b < -20 || b > h + 20) return;
     const q = Math.max(11, (o.area || 0) + 5);
     // A minor town whose dot would sit under another label is left out until the map is closer.
-    if (!o.fijo && !o.zona && t !== 'Jerusalén' && usados.some((u) => a > u[0] - 3 && a < u[2] + 3 && b > u[1] - 3 && b < u[3] + 3)) return;
+    if (!o.fijo && !o.zona && !o.fav && t !== 'Jerusalén' && usados.some((u) => a > u[0] - 3 && a < u[2] + 3 && b > u[1] - 3 && b < u[3] + 3)) return;
     const pos = o.zona ? [[a - an / 2, b + z / 3]] : [[a + q, b + z / 3], [a - q - an, b + z / 3], [a - an / 2, b - q - 2], [a - an / 2, b + q + 2 + z * .8]];
     const caja = (p) => [p[0] - 3, p[1] - z * .85, p[0] + an + 3, p[1] + z * .3];
     const choca = (c) => usados.some((u) => c[0] < u[2] && c[2] > u[0] && c[1] < u[3] && c[3] > u[1]);
     const fuera = (c) => c[0] < 2 || c[2] > w - 2 || c[1] < 2 || c[3] > h - 2;
     let p = pos.find((c) => !choca(caja(c)) && !fuera(caja(c)));
+    if (!p && o.fav) { fin.push(marca(a, b)); tocables.push({ id: o.id, a, b, c: [a - 9, b - 9, a + 9, b + 9] }); usados.push([a - 9, b - 9, a + 9, b + 9]); return; }
     if (!p) { if (!o.fijo) return; p = pos.find((c) => !fuera(caja(c))) || pos[0]; }
     usados.push(caja(p));
-    if (idDe(t)) tocables.push({ id: idDe(t), a, b, zona: o.zona, c: caja(p) });
+    const id = o.id || idDe(t);
+    if (id) tocables.push({ id, a, b, zona: o.zona, c: caja(p) });
     // In the wide view dots are dense: extra room at the sides keeps a name from reading as its neighbour's.
     const m = lejos ? 20 : 6;
     if (!o.zona) usados.push([a - m, b - 6, a + m, b + 6]);
     let s = '';
-    if (o.area) s += `<circle cx="${a}" cy="${b}" r="${o.area}" fill="#A81E3C" fill-opacity=".2" stroke="#A81E3C" stroke-width="2" stroke-dasharray="4 5"/>`;
+    if (o.fav) s += marca(a, b);
+    else if (o.area) s += `<circle cx="${a}" cy="${b}" r="${o.area}" fill="#A81E3C" fill-opacity=".2" stroke="#A81E3C" stroke-width="2" stroke-dasharray="4 5"/>`;
     else if (!o.zona) s += `<circle cx="${a}" cy="${b}" r="${o.fijo ? 7 : 4}" fill="${o.c}" stroke="#fff" stroke-width="2"/>`;
     fin.push(s + `<text x="${p[0].toFixed(1)}" y="${p[1].toFixed(1)}" font-size="${z}" font-weight="${o.w}" ${o.zona ? 'font-style="italic" ' : ''}fill="${o.c}" stroke="${o.halo || halo}" stroke-width="4" stroke-linejoin="round" paint-order="stroke">${esc(t)}</text>`);
   };
@@ -110,6 +118,7 @@ function pintar() {
   if (foco && foco.n !== 'Jerusalén') { const [a, b] = pantalla(...JER); usados.push([a - 7, b - 7, a + 7, b + 7]); }
   if (foco) { dichos.add(foco.n); rot(foco.x, foco.y, foco.n, { z: 20, w: 800, c: '#A81E3C', fijo: 1, area: foco.t === 'r' ? 46 : foco.s === 'm' ? 34 : foco.s === 'd' ? 22 : 0 }); }
   if (ruta) for (const [n, x, y] of ruta.paradas) { dichos.add(n); rot(x, y, n, { z: 18, w: 800, c: '#A81E3C', fijo: 1 }); }
+  for (const id of misLugares()) { const p = D.lugares[id]; if (!dichos.has(p.n)) { dichos.add(p.n); rot(p.x, p.y, p.n, { z: 16, w: 700, c: '#5B3A00', fav: 1, id }); } }
   if (!hoy && cam.k > 1.2) extras = foco && foco.at || cam.k > 2.4 ? [...EXTRAS, ...ANTES] : EXTRAS;
   if (hoy) for (const [n, lo, la, p] of [...HOY].sort((a, b) => b[3] - a[3])) { if (!dichos.has(n) && cam.k > [9, 1.5, .9, 0, 0][p]) rot(...xy(lo, la), n, { z: 16, w: 500, c: '#33454D' }); }
   else {
@@ -211,7 +220,7 @@ function inicio() {
   const f = new Date(), iso = hoyISO(f), ref = D.lecturas[iso], ult = leer('ultimo');
   const fecha = f.toLocaleDateString('es-AR', { weekday: 'long', day: 'numeric', month: 'long' }), u = ult && ult.match(/^(\w+)\.(\d+)\.(\d+)$/);
   const seguir = u && NOMBRE[u[1]] ? `<a class="b" href="#leer/${ult}">Seguir en ${NOMBRE[u[1]]} ${u[2]}, ${u[3]}</a>` : '';
-  const pie = `<div class="dos"><a class="b" href="#buscar">Buscar versículo</a><a class="b" href="#lugares">Buscar lugar</a><a class="b" href="#viajes">Ver viajes</a><a class="b" href="#distancia">Medir distancia</a></div><a class="b" href="#comparar">Comparar los Evangelios</a><p class="s">También podés tocar un lugar en el mapa.</p>${seguir}<div class="acciones"><a href="${TEXTO}" target="_blank" rel="noopener">Leer la Biblia en vatican.va</a><a href="#acerca">Acerca de este mapa</a></div>`;
+  const pie = `<div class="dos"><a class="b" href="#buscar">Buscar versículo</a><a class="b" href="#lugares">Buscar lugar</a><a class="b" href="#viajes">Ver viajes</a><a class="b" href="#distancia">Medir distancia</a></div><a class="b guarda" href="#mis"><svg aria-hidden="true" viewBox="0 0 24 24"><polygon points="${estrella(12, 12.6, 10.5)}"/></svg>Mis lugares</a><a class="b" href="#comparar">Comparar los Evangelios</a><p class="s">También podés tocar un lugar en el mapa.</p>${seguir}<div class="acciones"><a href="${TEXTO}" target="_blank" rel="noopener">Leer la Biblia en vatican.va</a><a href="#acerca">Acerca de este mapa</a></div>`;
   if (!ref) {
     mostrar(`<h1 tabindex="-1">¿Qué estás leyendo?</h1><p>No tengo la lectura de hoy. Buscá el pasaje en tu Biblia y te muestro dónde pasa.</p>${pie}`, 'inicio');
     return enfocar('');
@@ -281,11 +290,30 @@ function lugar(id) {
   mostrar(`<h1 tabindex="-1">${esc(L.n)}</h1>${L.o.length ? `<p class="s">También: ${esc(L.o.join(', '))}</p>` : ''}
 <p>${esc(L.txt)}</p><p><b>Hoy:</b> ${esc(L.hoy)}.</p>
 ${L.s === 's' ? '' : `<div class="cert d"><i></i><span>${SEG[L.s]}</span></div>`}${L.nota ? `<p class="s">${esc(L.nota)}</p>` : ''}
-<a class="b r" href="#distancia/${id}">Medir distancia</a>
+<div class="dos"><button class="b guarda" id="fav"></button><a class="b" href="#distancia/${id}">Medir distancia</a></div>
+<p class="s" id="favdice" role="status"></p>
 ${filas.length ? `<h2>${es.length ? 'Qué pasa en este lugar, en los Evangelios' : 'Dónde lo nombran los Evangelios'}</h2><div>${filas.slice(0, 4).map(fila).join('')}${resto.length ? `<details><summary>Ver ${resto.length} más</summary>${resto.map(fila).join('')}</details>` : ''}</div>` : ''}
 ${L.b ? `<h2>En otros libros de la Biblia</h2><div>${L.b.map(([r, t]) => `<div class="pasaje"><strong>${esc(t)}</strong><span class="s">${esc(r)}</span></div>`).join('')}</div>` : ''}
 <div class="acciones"><a href="#lugares">Buscar otro lugar</a>${L.t !== 'r' && L.s !== 'm' ? `<a href="https://www.google.com/maps/search/?api=1&query=${L.ll[1]},${L.ll[0]}" target="_blank" rel="noopener">Ver en Google Maps</a>` : ''}<button data-compartir="${esc(L.n)}">Compartir</button></div>`, '', L.n);
+  const fav = $('#fav'), pone = (si) => { fav.setAttribute('aria-pressed', si); fav.innerHTML = `<svg aria-hidden="true" viewBox="0 0 24 24"><polygon points="${estrella(12, 12.6, 10.5)}"/></svg>${si ? 'Guardado' : 'Guardar'}`; };
+  pone(misLugares().includes(id));
+  fav.onclick = () => {
+    const antes = misLugares().includes(id), si = cambiarGuardado(id);
+    pone(si); pintar();
+    $('#favdice').innerHTML = si === antes ? 'Este navegador no permite guardar lugares.' : si ? 'Lo guardé en <a href="#mis">Mis lugares</a>.' : 'Lo saqué de Mis lugares.';
+  };
   enfocar(id);
+}
+function mis() {
+  const l = misLugares();
+  mostrar(`<h1 tabindex="-1">Mis lugares</h1>${l.length ? `<div>${l.map((i) => `<a class="fila" href="#lugar/${i}"><span><strong>${esc(D.lugares[i].n)}</strong><span class="s">${esc(D.lugares[i].hoy)}</span></span></a>`).join('')}</div>
+<p class="s">Para sacar un lugar, abrilo y tocá “Guardado”. La lista queda solo en este teléfono o computadora.</p>`
+    : '<p>Todavía no guardaste ningún lugar.</p><p>Abrí un lugar y tocá “Guardar”. Después lo encontrás acá, y en el mapa aparece con una estrella.</p>'}
+<a class="b" href="#lugares">Buscar un lugar</a>`, l.length ? '' : 'sinmapa', 'Mis lugares');
+  if (!l.length) return;
+  const P = l.map((i) => D.lugares[i]);
+  if (P.length === 1) return enfocar(l[0]);
+  foco = null; ruta = null; encuadrar(P.map((p) => [p.x, p.y]));
 }
 function distancia(a, b) {
   if (!LISTA.includes(a)) return listaLugares({ titulo: '¿Desde dónde?', texto: 'Escribí el primer lugar', volver: ['#', 'Inicio'], ir: (i) => `#distancia/${i}` });
@@ -428,13 +456,17 @@ history.scrollRestoration = 'manual';
 let primera = true;
 function ir() {
   const [p, a, b] = location.hash.slice(1).split('/');
-  ({ buscar: () => buscar(a, b), leer: () => lectura(a), viajes, viaje: () => viaje(a), comparar: () => comparar(a), lugares, lugar: () => lugar(a), distancia: () => distancia(a, b), acerca }[p] || inicio)();
+  ({ buscar: () => buscar(a, b), leer: () => lectura(a), viajes, viaje: () => viaje(a), comparar: () => comparar(a), lugares, lugar: () => lugar(a), mis, distancia: () => distancia(a, b), acerca }[p] || inicio)();
   if (!primera) $('#panel h1').focus({ preventScroll: true });
   primera = false;
 }
 addEventListener('hashchange', ir);
 ponerEpoca('entonces'); ir();
-// An app left open overnight should show the new day's Gospel.
-let dia = hoyISO();
-document.addEventListener('visibilitychange', () => { if (!document.hidden && dia !== hoyISO()) { dia = hoyISO(); if (!location.hash.slice(1)) ir(); } });
+// Phones keep an installed app open for days: loading it again after an hour away brings new versions and the new day's Gospel.
+let dia = hoyISO(), ido = Date.now();
+document.addEventListener('visibilitychange', () => {
+  if (document.hidden) { ido = Date.now(); return; }
+  if (navigator.onLine && Date.now() - ido > 36e5) return location.reload();
+  if (dia !== hoyISO()) { dia = hoyISO(); if (!location.hash.slice(1)) ir(); }
+});
 if ('serviceWorker' in navigator && location.protocol.startsWith('http')) navigator.serviceWorker.register('sw.js').catch(() => {});

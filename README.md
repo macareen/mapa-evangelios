@@ -25,6 +25,11 @@ Las distancias por camino (`km` en `web/data.js`) salen del paso 2. Los pares si
 
 Las lecturas del día llegan hasta el 31/12/2027. Para seguir hay que bajar el año nuevo y repetir el paso 3. Siguen el calendario de Estados Unidos.
 
+## En el teléfono
+- La app busca la versión nueva cada vez que se abre con conexión, y también al volver a ella después de una hora. Sin conexión usa la última copia guardada.
+- "Mis lugares" se guarda solo en ese teléfono (`mis-lugares` en localStorage): no hay cuentas ni servidor, y se pierde si se borran los datos del navegador. Los `id` de los lugares no se cambian, porque son lo que queda guardado.
+- `GUIA.md`: instrucciones para mandar por WhatsApp a quien la usa por primera vez.
+
 ## Fuentes
 OpenBible.info Bible Geocoding (CC BY 4.0, con datos de OpenStreetMap, ODbL); Itiner-e (CC BY 4.0, zenodo.org/records/17122148); Natural Earth; Terrain Tiles de Mapzen; Catholic Readings API (MIT); Alegreya Sans (OFL). El texto bíblico no se incluye: se enlaza a vatican.va.
 
