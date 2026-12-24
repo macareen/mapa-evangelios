@@ -44,7 +44,7 @@ Las lecturas del día llegan hasta el 31/12/2027. Para seguir hay que bajar el a
 Cada pantalla se revisa con axe-core (dequelabs/axe-core, MPL-2.0), con letra normal y muy grande, a 360 px de ancho. axe-core no se publica con la app. El mapa no se recorre con teclado: todos los lugares están también en "Buscar lugar".
 
 ## Autoría
-© 2026 macareen. La app es gratis para usar y compartir, nombrando a quien la hizo y con el enlace. Los datos de las fuentes conservan sus licencias.
+© 2026 macareen. Se puede usar, copiar y adaptar, nombrando a quien la hizo: el código con licencia MIT (`LICENSE`), los textos y dibujos propios con CC BY 4.0 (`LICENSE-TEXTOS.md`). Los datos de las fuentes conservan sus licencias.
 
 ## Fuentes
 OpenBible.info Bible Geocoding (CC BY 4.0, con datos de OpenStreetMap, ODbL); Itiner-e (CC BY 4.0, zenodo.org/records/17122148); Natural Earth; Terrain Tiles de Mapzen; Catholic Readings API (MIT); Alegreya Sans (OFL). El texto bíblico no se incluye: se enlaza a vatican.va.
