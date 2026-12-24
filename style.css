@@ -1,6 +1,6 @@
 @font-face{font-family:AS;src:url(fuente-500.woff2);font-weight:400 500;font-display:swap}
 @font-face{font-family:AS;src:url(fuente-800.woff2);font-weight:700 800;font-display:swap}
-:root{--ink:#1B2F3A;--soft:#4B5B63;--red:#8C2F20;--pri:#17485F;--sand:#FBEFD6;--sea:#23627F;--line:#D9CFB6}
+:root{--ink:#1B2F3A;--soft:#4B5B63;--red:#8C2F20;--pri:#17485F;--sand:#FBEFD6;--sea:#23627F;--line:#D9CFB6;--tap:#F1DDB0}
 *{box-sizing:border-box}
 html{height:100%}
 body{margin:0;position:fixed;inset:0;overflow:hidden;display:flex;flex-direction:column;font:500 1.1875rem/1.32 AS,'Trebuchet MS',sans-serif;color:var(--ink);background:#fff;font-variant-numeric:lining-nums}
@@ -50,7 +50,7 @@ li::marker{color:var(--red)}
 .guarda[aria-pressed=true]{background:var(--sand);border-color:var(--red);font-weight:800}
 .guarda[aria-pressed=true] svg,a.guarda svg{fill:var(--red)}
 .b[aria-disabled]{visibility:hidden}
-.dos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.6rem}
+.dos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,7.6rem),1fr));gap:.6rem}
 .lugar strong{display:block;font-size:1.35rem;font-weight:800;color:var(--red)}
 .cert{display:flex;gap:.55rem;align-items:flex-start}
 .cert i{flex:none;width:1.05rem;height:1.05rem;margin-top:.2rem;border:3px solid var(--red);background:var(--red)}
@@ -88,3 +88,8 @@ noscript{padding:1rem}
 #letra{padding-top:.6rem}
 #letra p{margin:0 0 .4rem;font-weight:700}
 #letra .par button{padding:.2rem .3rem;line-height:1.1}
+/* Every control darkens while it is pressed, so the reader knows the tap was felt. */
+button,.b,.fila,.volver,summary,.acciones>*{-webkit-tap-highlight-color:transparent}
+button:active,.b:active,.fila:active,.volver:active,.acciones>*:active,summary:active{background-color:var(--tap)}
+.b.r:active,.play button:active,.par button[aria-pressed=true]:active{background-color:var(--ink);color:#fff}
+@media(prefers-reduced-motion:no-preference){#volver:active,#zoom button:active,.b:active,.play button:active{transform:scale(.97)}}
