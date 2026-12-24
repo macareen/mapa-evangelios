@@ -530,6 +530,7 @@ function acerca() {
 <p>El Evangelio del día sigue el calendario de Estados Unidos, así que puede variar en otros países. Está cargado hasta el ${+ult[2]}/${+ult[1]}/${ult[0]}.</p>
 ${eligeLetra()}
 <p>${AUTORIA} Si lo mostrás en otro lado, contá quién lo hizo y poné el enlace.</p>
+<p class="s">Licencias: el código es MIT; los textos y dibujos propios, <a href="https://creativecommons.org/licenses/by/4.0/deed.es" target="_blank" rel="noopener">CC BY 4.0</a>. Los datos de las fuentes conservan las suyas.</p>
 <p class="s">Fuentes: lugares de OpenBible.info (CC BY 4.0), con datos de OpenStreetMap (ODbL). Caminos de Itiner-e (CC BY 4.0), simplificados. Costas de Natural Earth. Relieve de Terrain Tiles de Mapzen, con datos SRTM y otros. Lecturas de Catholic Readings API (MIT). Letra Alegreya Sans (OFL).</p>`, 'sinmapa', 'Acerca');
 }
 document.addEventListener('click', async (e) => {
