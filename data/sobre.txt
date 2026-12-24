@@ -1,0 +1,92 @@
+# id | otros nombres para buscar, separados por ; | qué es
+naz||Pueblo de María y José, donde creció Jesús. En esa época era una aldea chica de Galilea, en las sierras.
+bel||Pueblo donde nace Jesús, a unos 8 km de Jerusalén. También era el pueblo del rey David.
+jer|Sión|La ciudad santa de los judíos, a unos 750 m de altura. Ahí estaba el Templo, y ahí Jesús muere y resucita.
+templo||El centro de la vida religiosa judía. Jesús va de chico y después enseña ahí. Los romanos lo destruyeron en el año 70.
+caf||Pueblo de pescadores a orillas del mar de Galilea. Jesús se instala ahí, y es el centro de su vida pública.
+lago|Mar de Tiberíades;Lago de Genesaret|Es un lago de agua dulce de unos 21 km de largo, unos 210 m bajo el nivel del mar. Ahí pescaban Pedro, Andrés, Santiago y Juan.
+gal||Región del norte, verde y con muchos pueblos. Jesús crece ahí y ahí pasa la mayor parte de su vida pública.
+sam||Región entre Galilea y Judea. Judíos y samaritanos estaban enemistados desde hacía siglos.
+judea||Región del sur, con Jerusalén en el centro. En tiempos de Jesús la gobernaba un prefecto romano.
+perea|Perea|Región al este del río Jordán, gobernada por Herodes Antipas. Muchos galileos pasaban por ahí para ir a Jerusalén.
+cam||No es un lugar, sino el viaje de Jesús hacia Jerusalén.
+desierto||Zona seca y de barrancos entre Jerusalén y el mar Muerto. Jesús pasa cuarenta días en el desierto antes de empezar a predicar.
+jordan|Jordán|Nace al pie del monte Hermón, cruza el mar de Galilea y termina en el mar Muerto. Ahí Juan bautiza a Jesús.
+betj|Al-Maghtas|Lugar donde Juan bautizaba, en la orilla este del Jordán. No es la Betania de Marta, María y Lázaro.
+egi||Provincia romana con muchas comunidades judías. María, José y el Niño se refugian ahí, lejos de Herodes.
+bien|Sermón de la montaña|Colina con vista al mar de Galilea donde se recuerda el sermón de la montaña.
+gad|Kursi|Orilla este del lago, tierra de no judíos. Jesús libera ahí a un endemoniado, y los cerdos se tiran al agua.
+maq|Mukawir|Fortaleza de Herodes sobre el mar Muerto. Según Flavio Josefo, ahí mataron a Juan el Bautista.
+bet||Pueblo de Pedro, Andrés y Felipe, cerca de donde el Jordán entra al lago.
+gen|Ginosar|Llanura fértil en la orilla noroeste del lago. La gente lleva ahí a sus enfermos para que Jesús los cure.
+tiro||Puerto fenicio importante, fuera de Galilea. En esa región Jesús cura a la hija de una mujer extranjera.
+sidon||Puerto fenicio al norte de Tiro. De esa zona venía gente a escuchar a Jesús.
+mag|Magadán;Dalmanuta;Magdala|Lugar en la orilla oeste del lago. Si es Magdala, de ahí venía María Magdalena.
+ces|Banias|Ciudad al pie del monte Hermón, junto a una de las fuentes del Jordán. En esa zona Pedro reconoce a Jesús como el Mesías.
+tabor|Transfiguración|Monte aislado en la llanura de Galilea. La tradición recuerda ahí la Transfiguración.
+jerico||Oasis en el valle del Jordán, unos 250 m bajo el nivel del mar. Ahí Jesús encuentra a Zaqueo y cura a Bartimeo.
+betf||Aldea junto al monte de los Olivos. Desde ahí Jesús manda a buscar el burrito para entrar en Jerusalén.
+betania||Pueblo de Marta, María y Lázaro, a unos 3 km de Jerusalén. Ahí Jesús resucita a Lázaro.
+olivos||Colina frente a Jerusalén, del otro lado del torrente Cedrón. Jesús iba seguido con sus discípulos.
+get|Huerto de los Olivos|Huerto con olivos donde Jesús reza la noche antes de morir y donde lo arrestan.
+cen|Última Cena;Monte Sión|Sala donde se recuerda la Última Cena.
+akel|Hacéldama|Terreno comprado con las monedas de Judas, usado para enterrar extranjeros.
+gab|Pilato;Gábata|Residencia del prefecto romano en Jerusalén, donde Pilato juzga a Jesús.
+golg|Gólgota;Calvario;Santo Sepulcro|Lugar de la crucifixión, fuera de los muros de entonces. El sepulcro quedaba muy cerca.
+decap||Grupo de unas diez ciudades de cultura griega, casi todas al este del Jordán.
+ain|Ein Karem|Pueblo en las sierras de Judea donde se recuerda la visita de María a Isabel y el nacimiento de Juan el Bautista.
+naim||Pueblo de Galilea, al sur de Nazaret. Ahí Jesús resucita al hijo de una viuda.
+adu|Buen samaritano|Camino que baja más de 1.000 m entre la sierra y el valle del Jordán. Ahí pasa la parábola del buen samaritano.
+emaus||Pueblo al que iban dos discípulos cuando se les acerca Jesús resucitado.
+cana||Pueblo de Galilea donde Jesús convierte el agua en vino en una boda.
+enon|Ainón;Salím|Lugar con mucha agua donde Juan bautizaba.
+sicar|Sicar;Pozo de Jacob|Pueblo de Samaría cerca del pozo de Jacob, donde Jesús conversa con la samaritana.
+betesda|Betsata;Betesda|Piscina de Jerusalén donde Jesús cura a un hombre que llevaba treinta y ocho años enfermo.
+siloe|Siloé|Piscina en la parte baja de Jerusalén. Ahí se lava el ciego de nacimiento y vuelve viendo.
+efr||Pueblo cerca del desierto. Jesús se retira ahí después de la resurrección de Lázaro.
+tabgha|Multiplicación de los panes|Lugar de manantiales a orillas del lago. Ahí se recuerda la aparición de Jesús resucitado mientras los discípulos pescaban.
+coroz||Pueblo cercano a Cafarnaún. Jesús le reprocha que no se haya convertido.
+tib||Ciudad que Herodes Antipas fundó a orillas del lago hacia el año 20, como capital de Galilea.
+arim||Pueblo de José, el que pidió el cuerpo de Jesús para enterrarlo en su propio sepulcro.
+sarepta||Pueblo fenicio entre Tiro y Sidón. Jesús recuerda que ahí el profeta Elías ayudó a una viuda.
+gadara|Umm Qais|Ciudad de la Decápolis, en lo alto, al sudeste del lago. Mateo nombra a los gadarenos.
+gerasa|Yerash;Jerash|Gran ciudad de la Decápolis. Marcos y Lucas nombran a los gerasenos. Se conservan muchas ruinas romanas.
+cedron|Cedrón|Valle que Jesús cruza la noche del arresto, al salir de la Última Cena hacia el huerto.
+rama||Pueblo al norte de Jerusalén. Mateo lo nombra al contar la matanza de los inocentes.
+sodoma|Sodoma;Gomorra|Ciudades del Génesis, destruidas por su maldad. Jesús las nombra como advertencia.
+ninive||Capital de Asiria, adonde fue el profeta Jonás. Jesús la pone de ejemplo porque se convirtió.
+babilonia||Capital del imperio que llevó cautivos a los judíos en el siglo VI antes de Cristo.
+cirene||Ciudad griega del norte de África. De ahí era Simón, el que ayudó a Jesús a llevar la cruz.
+idumea||Región al sur de Judea. De ahí venía la familia de Herodes.
+iturea||Región gobernada por Filipo, hermano de Herodes Antipas. Lucas la nombra al ubicar la época.
+tracon||Región de piedra volcánica gobernada por Filipo. Lucas la nombra junto con Iturea.
+abil||Región cercana a Damasco, gobernada por Lisanias cuando Juan empieza a predicar.
+fenicia||Costa al noroeste de Galilea, con los puertos de Tiro y Sidón.
+siria||Provincia romana al norte. Lucas nombra a Quirino, su gobernador, al contar el censo.
+canaan||Nombre antiguo de estas tierras, de antes de los israelitas. Mateo llama cananea a la mujer que pide por su hija.
+siquem|Nablus|Ciudad antigua de Samaría, entre los montes Garizim y Ebal. Aparece mucho en el Antiguo Testamento.
+betel||Lugar del sueño de Jacob con la escalera, en el Génesis. No aparece en los Evangelios.
+escit|Beit Sheán|Ciudad de la Decápolis, la única al oeste del Jordán. No aparece en los Evangelios.
+seforis|Tzipori|Ciudad importante de Galilea, a unos 6 km de Nazaret. No aparece en los Evangelios.
+hebron||Ciudad de las sierras de Judea donde se recuerdan las tumbas de Abraham y Sara. No aparece en los Evangelios.
+jope|Jafa;Tel Aviv|Puerto antiguo en la costa. Tel Aviv nació al lado en 1909. Aparece en los Hechos de los Apóstoles, no en los Evangelios.
+cesmar||Puerto construido por Herodes el Grande, donde vivía el gobernador romano. Aparece en los Hechos, no en los Evangelios.
+gaza||Ciudad en el camino de la costa hacia Egipto. No aparece en los Evangelios.
+berseba|Beerseba|Ciudad al borde del desierto, ligada a Abraham. No aparece en los Evangelios.
+ginea|Yenín|Pueblo entre Galilea y Samaría, en el camino de las sierras. Algunos ubican cerca la curación de los diez leprosos.
+nicop||Uno de los lugares posibles de Emaús, a unos 23 km de Jerusalén en línea recta.
+qubeiba||Uno de los lugares posibles de Emaús, a unos 11 km de Jerusalén en línea recta.
+filad|Ammán|Ciudad de la Decápolis. No aparece en los Evangelios.
+damasco||Ciudad muy antigua. Camino a Damasco se convierte san Pablo, según los Hechos. No aparece en los Evangelios.
+berito|Beirut|Ciudad romana de la costa fenicia. No aparece en los Evangelios.
+pelusio||Ciudad de entrada a Egipto por el camino de la costa.
+rafia|Rafah|Pueblo en el camino de la costa entre Gaza y Egipto.
+rinoc|El Arish|Pueblo de la costa, en el camino a Egipto.
+heliop||Ciudad muy antigua de Egipto. La tradición recuerda ahí el paso de María, José y el Niño.
+hermon|Hermón|Es el monte más alto de la zona, de unos 2.800 m, con nieve en invierno. Algunos ubican ahí la Transfiguración.
+mmuerto||Lago tan salado que casi nada vive en él. Su orilla es el lugar en tierra más bajo del mundo, a más de 400 m bajo el nivel del mar.
+mgrande|Mar Mediterráneo;Mediterráneo|Así llama varias veces la Biblia al Mediterráneo.
+haifa||Puerto moderno junto al monte Carmelo, el del profeta Elías. No aparece en los Evangelios.
+ramala||Ciudad moderna al norte de Jerusalén. No aparece en los Evangelios.
+cairo||Capital de Egipto, fundada en el siglo X. En tiempos de Jesús no existía.
+psaid||Ciudad moderna, fundada en el siglo XIX junto al canal de Suez.

@@ -8,6 +8,8 @@ VERSES={'Mt':[25,23,17,25,48,34,29,34,38,42,30,50,58,36,39,28,27,35,30,34,46,46,
 assert [sum(v) for v in VERSES.values()]==[1071,678,1151,879]
 P=places(anc);ids={p['id'] for p in P}
 for p in P: p['x'],p['y']=[round(c,1) for c in xy(p['ll'])]
+A={r[0]:r[1:] for r in rows('sobre.txt')};assert set(A)==ids,set(A)^ids
+for p in P: p['o'],p['txt']=[x for x in A[p['id']][0].split(';') if x],A[p['id']][1]
 S=[]
 for ref,l,c,t in rows('escenas.txt'):
     b,r=ref.split();ch,v=map(int,r.split(':'));assert (l in ids or l=='') and c in 'DITX' and v<=VERSES[b][ch-1],ref
@@ -35,7 +37,7 @@ print('readings',len(G),min(G),max(G),'unparsed',bad)
 extra=json.load(open(D+'/lecturas-propias.json',encoding='utf-8'))
 R=json.load(open(raw+'/routes.json',encoding='utf-8'));sc={f'{s[0]} {s[1]}:{s[2]}' for s in S}
 for t in R['viajes']: assert set(t['sc'])<=sc,t['id']
-out=dict(w=W,h=H,versiculos=VERSES,lugares={p['id']:{k:p[k] for k in('n','t','s','hoy','nota','x','y','ll')} for p in P},escenas=S,menciones=M,lecturas=G,propias=extra,**R)
+out=dict(w=W,h=H,versiculos=VERSES,lugares={p['id']:{k:p[k] for k in('n','t','s','hoy','nota','x','y','ll','o','txt')} for p in P},escenas=S,menciones=M,lecturas=G,propias=extra,**R)
 f=os.path.join(D,'..','web','data.js');open(f,'w',encoding='utf-8',newline='\n').write('window.DATA='+json.dumps(out,ensure_ascii=False,separators=(',',':'))+';\n')
 print('scenes',len(S),{c:sum(s[4]==c for s in S) for c in 'DITX'},'data.js',os.path.getsize(f)//1024,'KB')
 # Scenes whose own verses name a place we have: list where our place differs, for review.

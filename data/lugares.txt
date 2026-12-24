@@ -48,3 +48,46 @@ tabgha|Tabga|p|35.5490,32.8733|d|Orilla noroeste del lago|El Evangelio dice que 
 coroz|Corozaín|p|Chorazin|s|Ruinas al norte del lago|
 tib|Tiberíades|p|Tiberias|s|Tiberíades, en Israel|
 arim|Arimatea|p|Arimathea|m|Lugar desconocido|
+# Lugares sin escena propia: se nombran, o ayudan a ubicarse
+sarepta|Sarepta|p|Zarephath|s|Sarafand, en el Líbano|
+gadara|Gadara|p|Gadara|s|Umm Qais, en Jordania|
+gerasa|Gerasa|p|Gerasa|s|Yerash, en Jordania|
+cedron|Torrente Cedrón|p|35.2385,31.7770|s|Valle entre la Ciudad Vieja y el monte de los Olivos|
+rama|Ramá|p|Ramah 1|d|Probablemente Er-Ram, al norte de Jerusalén|
+sodoma|Sodoma y Gomorra|p|35.50,31.10|m|Lugar desconocido, quizás cerca del mar Muerto|
+ninive|Nínive|p|43.153,36.359|s|Ruinas en Mosul, en Irak|
+babilonia|Babilonia|p|44.421,32.543|s|Ruinas cerca de Hilla, en Irak|
+cirene|Cirene|p|21.858,32.825|s|Ruinas en Shahat, en Libia|
+idumea|Idumea|r|34.95,31.35|r|Sur de Israel y de Cisjordania|
+iturea|Iturea|r|35.85,33.60|r|Sur del Líbano y zona del monte Hermón|
+tracon|Traconítida|r|36.40,33.00|r|Sur de Siria|
+abil|Abilene|r|36.10,33.65|r|Suroeste de Siria, cerca de Damasco|
+fenicia|Fenicia|r|35.33,33.40|r|Costa del Líbano|
+siria|Siria|r|36.45,33.35|r|Siria y el Líbano|
+canaan|Canaán|r|35.10,32.00|r|Israel, Cisjordania y parte del Líbano|
+siquem|Siquem|p|35.285,32.213|s|Nablus, en Cisjordania (Palestina)|
+betel|Betel|p|35.22,31.93|d|Beitín, en Cisjordania|
+escit|Escitópolis|p|35.503,32.50|s|Beit Sheán, en Israel|
+seforis|Séforis|p|35.279,32.752|s|Tzipori, en el norte de Israel|
+hebron|Hebrón|p|35.10,31.53|s|Hebrón, en Cisjordania (Palestina)|
+jope|Jope|p|34.752,32.054|s|Jafa, junto a Tel Aviv, en Israel|
+cesmar|Cesarea Marítima|p|34.892,32.500|s|Ruinas de Cesarea, en la costa de Israel|
+gaza|Gaza|p|34.462,31.504|s|Ciudad de Gaza (Palestina)|
+berseba|Berseba|p|34.84,31.245|s|Beerseba, en el sur de Israel|
+ginea|Ginea|p|35.30,32.46|s|Yenín, en Cisjordania (Palestina)|
+nicop|Nicópolis|p|34.989,31.839|s|Ruinas junto a Latrún, entre Jerusalén y Tel Aviv|
+qubeiba|El Qubeiba|p|35.137,31.84|s|El Qubeiba, en Cisjordania (Palestina)|
+filad|Filadelfia|p|35.934,31.954|s|Ammán, capital de Jordania|
+damasco|Damasco|p|36.306,33.511|s|Damasco, capital de Siria|
+berito|Berito|p|35.505,33.897|s|Beirut, capital del Líbano|
+pelusio|Pelusio|p|32.545,31.042|s|Ruinas en la costa norte de Egipto|
+rafia|Rafia|p|34.24,31.29|s|Rafah, entre Gaza y Egipto|
+rinoc|Rinocolura|p|33.80,31.13|s|El Arish, en Egipto|
+heliop|Heliópolis|p|31.307,30.129|s|Matariya, barrio de El Cairo|
+hermon|Monte Hermón|p|35.857,33.416|s|Frontera entre el Líbano y Siria|
+mmuerto|Mar Muerto|a|35.48,31.50|s|Entre Israel, Cisjordania y Jordania|
+mgrande|Mar Grande|r|33.60,32.30|r|Mar Mediterráneo|
+haifa|Haifa|p|34.99,32.80|s|Ciudad del norte de Israel|
+ramala|Ramala|p|35.20,31.90|s|Ciudad de Cisjordania (Palestina)|
+cairo|El Cairo|p|31.24,30.05|s|Capital de Egipto|
+psaid|Puerto Saíd|p|32.30,31.26|s|Ciudad de la costa de Egipto|

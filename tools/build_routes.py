@@ -71,9 +71,37 @@ for t in trips:
         direct=sum(km(p,q) for p,q in zip(pts,pts[1:]))
         v['km']=round(cum[-1]);v['pts']=[[round(c,1) for c in xy(p)] for p in o];v['h']=[round(h(p)) for p in o]
         print(f"{t['id']:12}{v['n']:18}{v['km']:4} km, recta {direct:4.0f}, alturas {v['h'][0]}..{v['h'][-1]}",{k:round(x) for k,x in cert.items()})
+# Road distance between every pair of places on the map, for the distance screen. A pair is left out when the
+# straight line says it all (under 3 km) or when the network has no sensible way (long gaps or a huge detour).
+# Lengths are measured between the joined points, as in the trips, so a road is never shorter than the straight line.
+N={u:[(v,km(u,v)) for v in {x[0] for x in L}] for u,L in G.items()}
+def todos(s):
+    D={s:0};h=[(0,s)]
+    while h:
+        d,u=heapq.heappop(h)
+        if d>D[u]: continue
+        for v,w in N[u]:
+            if d+w<D.get(v,1e9): D[v]=d+w;heapq.heappush(h,(d+w,v))
+    return D
+Q=[p for p in places(anc) if p['t']!='r' and p['id'] not in('lago','mmuerto','hermon') and LON0<p['ll'][0]<LON1 and LAT0<p['ll'][1]<LAT1]
+cerca={p['id']:min(G,key=lambda k:km(k,p['ll'])) for p in Q};dist={};sin=[]
+for i,p in enumerate(Q):
+    D=todos(cerca[p['id']]);fa=km(p['ll'],cerca[p['id']])
+    for q in Q[i+1:]:
+        r=km(p['ll'],q['ll']);fb=km(q['ll'],cerca[q['id']])
+        if r<3: continue
+        d=D.get(cerca[q['id']],1e9)+fa+fb
+        if d>1.8*r+4 or fa+fb>.3*d: sin.append(p['id']+'-'+q['id']);continue
+        dist[p['id']+'-'+q['id']]=round(d)
+# The same two places must give the same figure here and in the trips.
+for t in trips:
+    v=t['v'][0];a,b=v['p'][0],v['p'][-1]
+    for k in(a+'-'+b,b+'-'+a):
+        if len(v['p'])==2 and k in dist: print('  viaje',k,dist[k],'->',v['km']);dist[k]=v['km']
+print('distancias',len(dist),'sin camino',len(sin),collections.Counter(x for s in sin for x in s.split('-')).most_common(6))
 def simp(P):
     o=[]
     for q in map(xy,P):
         if not o or math.hypot(q[0]-o[-1][0],q[1]-o[-1][1])>1.2: o.append(q)
     return 'M'+'L'.join(f'{x:.1f} {y:.1f}' for x,y in o) if len(o)>1 else ''
-json.dump({'viajes':trips,'pueblos':[[k,*[round(c,1) for c in xy(p)]] for k,p in T.items()],'caminos':''.join(simp(P) for P,_ in lines)},open(raw+'/routes.json','w',encoding='utf-8'),ensure_ascii=False)
+json.dump({'viajes':trips,'pueblos':[[k,*[round(c,1) for c in xy(p)]] for k,p in T.items()],'km':dist,'caminos':''.join(simp(P) for P,_ in lines)},open(raw+'/routes.json','w',encoding='utf-8'),ensure_ascii=False)

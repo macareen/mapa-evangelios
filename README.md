@@ -7,10 +7,13 @@ App web en español que muestra dónde pasa cada pasaje de los cuatro Evangelios
 
 ## Datos
 - `data/escenas.txt`: cada escena, su lugar y cómo se sabe (D lo dice el texto, I se deduce, T tradición, X sin lugar).
-- `data/lugares.txt`: coordenadas, certeza (s segura, d discutida, m muy dudosa, r región) y dónde queda hoy.
+- `data/lugares.txt`: coordenadas, certeza (s segura, d discutida, m muy dudosa, r región) y dónde queda hoy. Incluye lugares que solo se nombran o que sirven para ubicarse.
+- `data/sobre.txt`: otros nombres y descripción de cada lugar. Tiene que haber una línea por cada lugar de `lugares.txt`.
 - `data/viajes.json`, `data/menciones.txt`, `data/lecturas-propias.json`.
 
 Para cambiar un título, un lugar o una nota: editar `data/` y volver a correr `tools/build_data.py`.
+
+Las distancias por camino (`km` en `web/data.js`) salen del paso 2. Los pares sin un camino razonable quedan afuera, y la página muestra solo la línea recta.
 
 ## Reconstruir (numpy y Pillow)
 1. `python tools/build_map.py RAW` (teselas Terrarium zoom 9 en `RAW/tiles`, Natural Earth 10m en `RAW/ne`)
