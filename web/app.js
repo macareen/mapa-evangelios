@@ -25,8 +25,9 @@ function menciones(e) {
   return [...r];
 }
 function deRef(r) { // "Lc 2,1-14" -> primer versículo
-  const m = r.match(/^(\w+) (\d+),(\d+)/);
-  return { b: m[1], c: +m[2], v: +m[3] };
+  const m = r.match(/^(\w+) (\d+),(\d+)( a )?/), b = m[1], c = +m[2], v = +m[3];
+  // "Mt 4,25 a 5,12": el último versículo de un capítulo solo introduce lo que sigue.
+  return m[4] && v === D.versiculos[b][c - 1] ? { b, c: c + 1, v: 1 } : { b, c, v };
 }
 
 /* ---------- Lugares ---------- */
@@ -527,11 +528,11 @@ function acerca() {
 <p>También hay lugares del Antiguo Testamento, de los Hechos, de las cartas y del Apocalipsis: en total, ${LISTA.length}. La lista de pasajes de cada lugar sigue los números de El Libro del Pueblo de Dios. En otras Biblias pueden variar un poco.</p>
 <p>Los caminos siguen la red de rutas romanas. En algunos tramos el trazado es una suposición, y ningún Evangelio describe el camino exacto.</p>
 <p>Las distancias son aproximadas, sobre todo cuando no se sabe bien dónde quedaba un lugar. Los tiempos no cuentan descansos ni desvíos.</p>
-<p>El Evangelio del día sigue el calendario de Estados Unidos, así que puede variar en otros países. Está cargado hasta el ${+ult[2]}/${+ult[1]}/${ult[0]}.</p>
+<p>El Evangelio del día sigue el calendario litúrgico de la Argentina, así que puede variar en otros países. Está cargado hasta el ${+ult[2]}/${+ult[1]}/${ult[0]}.</p>
 ${eligeLetra()}
 <p>${AUTORIA} Si lo mostrás en otro lado, contá quién lo hizo y poné el enlace.</p>
 <p class="s">Licencias: el código es MIT; los textos y dibujos propios, <a href="https://creativecommons.org/licenses/by/4.0/deed.es" target="_blank" rel="noopener">CC BY 4.0</a>. Los datos de las fuentes conservan las suyas.</p>
-<p class="s">Fuentes: lugares de OpenBible.info (CC BY 4.0), con datos de OpenStreetMap (ODbL). Caminos de Itiner-e (CC BY 4.0), simplificados. Costas de Natural Earth. Relieve de Terrain Tiles de Mapzen, con datos SRTM y otros. Lecturas de Catholic Readings API (MIT). Letra Alegreya Sans (OFL).</p>`, 'sinmapa', 'Acerca');
+<p class="s">Fuentes: lugares de OpenBible.info (CC BY 4.0), con datos de OpenStreetMap (ODbL). Caminos de Itiner-e (CC BY 4.0), simplificados. Costas de Natural Earth. Relieve de Terrain Tiles de Mapzen, con datos SRTM y otros. Lecturas del calendario litúrgico de la Conferencia Episcopal Argentina. Letra Alegreya Sans (OFL).</p>`, 'sinmapa', 'Acerca');
 }
 document.addEventListener('click', async (e) => {
   const b = e.target.closest('[data-compartir]');

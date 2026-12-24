@@ -1,5 +1,5 @@
 """Write web/data.js. Usage: build_data.py RAW_DIR ANCIENT.jsonl"""
-import sys,os,json,re,glob
+import sys,os,json,re
 sys.path.insert(0,os.path.dirname(__file__))
 from geo import xy,W,H,MUNDO
 from text import *
@@ -51,14 +51,8 @@ for k,j in ob.items():
             if known[k] not in L: L.append(known[k])
 print('places not shown as mentions:',sorted(skip))
 # A scene marked D must name its place, a neighbour of it, or water, close by.
-FULL={'Matthew':'Mt','Mark':'Mc','Luke':'Lc','John':'Jn'};G={};bad=[]
-for f in sorted(glob.glob(raw+'/lect/*.json')):
-    d=os.path.basename(f)[:-5];g=json.load(open(f,encoding='utf-8'))['readings']['gospel']
-    m=re.match(r'(Matthew|Mark|Luke|John) (\d+):\s*(\d+)([ab]?)(.*)$',g)
-    if not m: bad.append((d,g));continue
-    rest=re.sub(r'\s+or\s+.*','',m[5]).replace(':',',').replace(' and ','.').replace(', ','.')
-    rest=re.sub(r'[–—](?=\d+,)',' a ',rest);rest=re.sub(r'-(?=\d+,\d)',' a ',rest);G[d]=f"{FULL[m[1]]} {m[2]},{m[3]}{m[4]}{rest}"
-print('readings',len(G),min(G),max(G),'unparsed',bad)
+G=dict(rows('lecturas.txt'))
+print('readings',len(G),min(G),max(G))
 extra=json.load(open(D+'/lecturas-propias.json',encoding='utf-8'))
 # The places that are only looked up, and where every place is named: [book, 'chapter, verse; …'].
 P+=[q for q in nuevos(anc,raw+'/ne/paises.json')]
