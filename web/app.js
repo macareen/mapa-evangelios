@@ -260,15 +260,44 @@ function inicio() {
   const seguir = u && NOMBRE[u[1]] ? `<a class="b" href="#leer/${ult}">Seguir en ${NOMBRE[u[1]]} ${u[2]}, ${u[3]}</a>` : '';
   const pie = `<div class="dos"><a class="b m" href="#buscar">${icono('libro')}<span>Buscar versículo</span></a><a class="b m" href="#lugares">${icono('pin')}<span>Buscar lugar</span></a><a class="b m" href="#viajes">${icono('camino')}<span>Ver viajes</span></a><a class="b m guarda" href="#mis"><svg aria-hidden="true" viewBox="0 0 24 24"><polygon points="${estrella(12, 12.6, 10.5)}"/></svg><span>Mis lugares</span></a></div><p class="s">También podés tocar un lugar en el mapa.</p><div class="acciones"><a href="#comparar">Comparar los Evangelios</a><a href="#distancia">Medir distancia</a><a href="${TEXTO}" target="_blank" rel="noopener">Leer la Biblia en vatican.va</a><a href="#acerca">Acerca de este mapa</a></div>${eligeLetra()}<p class="s">${AUTORIA}</p>`;
   if (!ref) {
-    mostrar(`<h1 tabindex="-1">¿Qué estás leyendo?</h1><p>No tengo la lectura de hoy. Buscá el pasaje en tu Biblia y te muestro dónde pasa.</p>${seguir}${pie}`, 'inicio');
+    mostrar(`<h1 tabindex="-1">¿Qué estás leyendo?</h1><p>No tengo la lectura de hoy. Buscá el pasaje en tu Biblia y te muestro dónde pasa.</p><a class="b" href="#calendario">Elegir otro día</a>${seguir}${pie}`, 'inicio');
     return enfocar('');
   }
-  const p = deRef(ref), e = escenaDe(p.b, p.c, p.v), otras = D.propias[iso.slice(5)] || [];
-  mostrar(`<p class="s">Evangelio de hoy, ${fecha}</p><h1 tabindex="-1">${esc(larga(ref))}</h1><p>${esc(e.t)}</p>
-<a class="b r" href="${enlace(p)}">Ver dónde pasa</a>
-${otras.map(([n, r]) => `<a class="b" href="${enlace(deRef(r))}">${esc(n)}: ${esc(larga(r))}</a>`).join('')}
-${seguir}${pie}<p class="s">La lectura puede cambiar por una fiesta local.</p>`, 'inicio');
-  enfocar(e.l);
+  mostrar(`<p class="s">Evangelio de hoy, ${fecha}</p>${evangelio(iso)}
+<a class="b" href="#calendario">Elegir otro día</a>${seguir}${pie}${LOCAL}`, 'inicio');
+  enfocar(escenaDeDia(iso).l);
+}
+const LOCAL = '<p class="s">La lectura puede cambiar por una fiesta local.</p>';
+function escenaDeDia(iso) { const p = deRef(D.lecturas[iso]); return escenaDe(p.b, p.c, p.v); }
+function evangelio(iso) {
+  const ref = D.lecturas[iso], otras = [...D.otras[iso] || [], ...D.propias[iso.slice(5)] || []];
+  return `<h1 tabindex="-1">${esc(larga(ref))}</h1><p>${esc(escenaDeDia(iso).t)}</p>
+<a class="b r" href="${enlace(deRef(ref))}">Ver dónde pasa</a>
+${otras.map(([n, r]) => `<a class="b" href="${enlace(deRef(r))}">${esc(n)}: ${esc(larga(r))}</a>`).join('')}`;
+}
+/* ---------- Calendario ---------- */
+const DIAS = Object.keys(D.lecturas).sort();
+const fechaDe = (iso) => { const [a, m, d] = iso.split('-'); return new Date(a, m - 1, d || 1); };
+function calendario(mes) {
+  const hoy = hoyISO(), meses = [...new Set(DIAS.map((d) => d.slice(0, 7)))];
+  if (!meses.includes(mes)) mes = meses.includes(hoy.slice(0, 7)) ? hoy.slice(0, 7) : meses.at(-1);
+  const f = fechaDe(mes), i = meses.indexOf(mes), nombre = f.toLocaleDateString('es-AR', { month: 'long' }), n = new Date(f.getFullYear(), f.getMonth() + 1, 0).getDate();
+  const otro = (m, s) => m ? `<a class="b" href="#calendario/${m}">${s}</a>` : '<span class="b" aria-disabled="true"></span>';
+  const dias = Array.from({ length: n }, (_, k) => {
+    const iso = `${mes}-${String(k + 1).padStart(2, '0')}`, r = D.lecturas[iso], col = k ? '' : ` style="grid-column:${f.getDay() + 1}"`;
+    return r ? `<a href="#dia/${iso}"${col}${iso === hoy ? ' aria-current="date"' : ''} aria-label="${k + 1} de ${nombre}${iso === hoy ? ', hoy' : ''}: ${esc(larga(r))}">${k + 1}</a>` : `<span${col}>${k + 1}</span>`;
+  }).join('');
+  mostrar(`<a class="volver" href="#">${flecha}Inicio</a><h1 tabindex="-1">${nombre[0].toUpperCase()}${nombre.slice(1)} ${f.getFullYear()}</h1><p>Elegí un día para ver su Evangelio.</p>
+<div class="mes"><b aria-hidden="true">D</b><b aria-hidden="true">L</b><b aria-hidden="true">M</b><b aria-hidden="true">M</b><b aria-hidden="true">J</b><b aria-hidden="true">V</b><b aria-hidden="true">S</b>${dias}</div>
+<div class="dos">${otro(meses[i - 1], 'Mes anterior')}${otro(meses[i + 1], 'Mes siguiente')}</div>`, 'sinmapa', 'Calendario');
+}
+function unDia(iso) {
+  if (!D.lecturas[iso]) return calendario();
+  const i = DIAS.indexOf(iso), fecha = fechaDe(iso).toLocaleDateString('es-AR', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
+  const otro = (d, s) => d ? `<a class="b" href="#dia/${d}">${s}</a>` : '<span class="b" aria-disabled="true"></span>';
+  mostrar(`<a class="volver" href="#calendario/${iso.slice(0, 7)}">${flecha}Calendario</a><p class="s">Evangelio del ${fecha}</p>${evangelio(iso)}
+<div class="dos">${otro(DIAS[i - 1], 'Día anterior')}${otro(DIAS[i + 1], 'Día siguiente')}</div>${LOCAL}`, '', `Evangelio del ${fecha}`);
+  enfocar(escenaDeDia(iso).l);
 }
 function buscar(b, c) {
   c = +c;
@@ -568,7 +597,7 @@ $('#volver').addEventListener('click', (e) => {
 function ir() {
   const antes = anotar();
   const [p, a, b] = location.hash.slice(1).split('/');
-  ({ buscar: () => buscar(a, b), leer: () => lectura(a), viajes, viaje: () => viaje(a), comparar: () => comparar(a), lugares, lugar: () => lugar(a), mis, distancia: () => distancia(a, b), acerca }[p] || inicio)();
+  ({ calendario: () => calendario(a), dia: () => unDia(a), buscar: () => buscar(a, b), leer: () => lectura(a), viajes, viaje: () => viaje(a), comparar: () => comparar(a), lugares, lugar: () => lugar(a), mis, distancia: () => distancia(a, b), acerca }[p] || inicio)();
   if (antes) {
     const q = $('#q');
     if (q && antes.q) { q.value = antes.q; q.oninput(); } else if (q && antes.t && $('#todos')) $('#todos').click();

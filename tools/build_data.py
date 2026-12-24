@@ -51,7 +51,7 @@ for k,j in ob.items():
             if known[k] not in L: L.append(known[k])
 print('places not shown as mentions:',sorted(skip))
 # A scene marked D must name its place, a neighbour of it, or water, close by.
-G=dict(rows('lecturas.txt'))
+LEC=rows('lecturas.txt');G={r[0]:r[1] for r in LEC};OT={r[0]:[x.split('=') for x in r[2].split(';')] for r in LEC if len(r)>2}
 print('readings',len(G),min(G),max(G))
 extra=json.load(open(D+'/lecturas-propias.json',encoding='utf-8'))
 # The places that are only looked up, and where every place is named: [book, 'chapter, verse; …'].
@@ -76,7 +76,7 @@ for k,i in suyos.items():
 print('places',len(P)-1,'without references',[p['n'] for p in P if 'c' not in p])
 R=json.load(open(raw+'/routes.json',encoding='utf-8'));sc={f'{s[0]} {s[1]}:{s[2]}' for s in S}
 for t in R['viajes']: assert set(t['sc'])<=sc,t['id']
-out=dict(w=W,h=H,versiculos=VERSES,libros=[n for _,n in LIBROS],lugares={p['id']:{k:p[k] for k in('n','t','s','hoy','nota','x','y','ll','o','txt','b','at','m','c','q','cerca','k') if k in p} for p in P},mundo=[*xy((MUNDO[0],MUNDO[3])),(MUNDO[1]-MUNDO[0])*340,(MUNDO[3]-MUNDO[2])*400],escenas=S,paralelos=PA,menciones=M,lecturas=G,propias=extra,**R)
+out=dict(w=W,h=H,versiculos=VERSES,libros=[n for _,n in LIBROS],lugares={p['id']:{k:p[k] for k in('n','t','s','hoy','nota','x','y','ll','o','txt','b','at','m','c','q','cerca','k') if k in p} for p in P},mundo=[*xy((MUNDO[0],MUNDO[3])),(MUNDO[1]-MUNDO[0])*340,(MUNDO[3]-MUNDO[2])*400],escenas=S,paralelos=PA,menciones=M,lecturas=G,otras=OT,propias=extra,**R)
 f=os.path.join(D,'..','web','data.js');open(f,'w',encoding='utf-8',newline='\n').write('window.DATA='+json.dumps(out,ensure_ascii=False,separators=(',',':'))+';\n')
 print('scenes',len(S),{c:sum(s[4]==c for s in S) for c in 'DITX'},'data.js',os.path.getsize(f)//1024,'KB')
 # Scenes whose own verses name a place we have: list where our place differs, for review.

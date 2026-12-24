@@ -15,7 +15,7 @@ App web en español que muestra dónde pasa cada pasaje de los cuatro Evangelios
 - `data/otros.txt`: lugares que OpenBible no tiene, de Tobías, Judit y Macabeos. Coordenadas vacías: no se sabe dónde quedaba.
 - `data/hoy.txt`: nombres actuales en castellano. `=id` reemplaza el texto entero de "Hoy".
 - `data/citas.txt`: dónde se nombra cada lugar, con la numeración de El Libro del Pueblo de Dios. Sale de `tools/citas.py`; no se edita a mano. `data/citas-no.txt` saca las coincidencias falsas (personas y palabras comunes).
-- `data/lecturas.txt`: el Evangelio de cada día, según el calendario litúrgico de la Conferencia Episcopal Argentina. Sale de `tools/lecturas.py`; no se edita a mano. Si una memoria solo sugiere lecturas propias ("optativas"), queda la de la feria.
+- `data/lecturas.txt`: el Evangelio de cada día, según el calendario litúrgico de la Conferencia Episcopal Argentina. Sale de `tools/lecturas.py`; no se edita a mano. Si una memoria solo sugiere lecturas propias ("optativas"), va primero la de la feria. Las otras lecturas que se pueden elegir ese día van después, con su nombre, y aparecen como botones en el inicio.
 - `data/lecturas-propias.json`: las otras misas de Navidad.
 - `data/viajes.json`, `data/menciones.txt`.
 

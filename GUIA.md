@@ -31,6 +31,7 @@ Si no te sale, no importa: podés entrar siempre desde el enlace.
 ## Mensaje 3: usarlo
 
 📅 *Ver dónde pasa:* te muestra en el mapa el Evangelio de hoy.
+🗓️ *Elegir otro día:* abre un calendario para ver el Evangelio de otra fecha.
 🔎 *Buscar versículo:* elegís el Evangelio, el capítulo y el versículo que estás leyendo.
 📍 *Buscar lugar:* escribís un nombre, por ejemplo Belén, y te cuenta qué es y qué pasó ahí.
 También podés escribir una persona o algo que pasó, por ejemplo *Moisés* o *dónde nació Jesús*. No importa si te falta un acento.
