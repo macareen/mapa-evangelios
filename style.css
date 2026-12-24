@@ -77,6 +77,8 @@ input[type=range]{width:100%;height:2.75rem;margin:-.9rem 0 -.6rem!important;acc
 h2{font-size:1.45rem;line-height:1.15;text-wrap:balance;padding-top:.4rem}
 .lugar a{color:inherit}
 .busca{font-weight:700}
+.busca input::-webkit-search-cancel-button{-webkit-appearance:none;width:2rem;height:2rem;margin-right:-.4rem;background:var(--ink);clip-path:polygon(22% 14%,50% 42%,78% 14%,86% 22%,58% 50%,86% 78%,78% 86%,50% 58%,22% 86%,14% 78%,42% 50%,14% 22%)}
+.sinmapa:has(#q:focus) #lista{min-height:100%}
 .busca input{display:block;width:100%;min-height:3.4rem;margin-top:.4rem;padding:.4rem 1rem;border:2px solid var(--pri);border-radius:3px;background:#fff;color:var(--ink);font:inherit;font-weight:500;font-size:1.3rem}
 summary{min-height:3.4rem;display:flex;align-items:center;border-bottom:2px solid var(--line);color:var(--red);font-weight:700;cursor:pointer}
 noscript{padding:1rem}
