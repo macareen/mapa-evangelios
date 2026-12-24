@@ -3,12 +3,12 @@
 :root{--ink:#1C2B33;--soft:#4A5A62;--red:#A81E3C;--sand:#EBCF93;--sea:#2F7F8C;--line:#C9D1D3}
 *{box-sizing:border-box}
 html{height:100%}
-body{margin:0;height:100dvh;display:flex;flex-direction:column;font:500 1.1875rem/1.32 AS,'Trebuchet MS',sans-serif;color:var(--ink);background:#fff;font-variant-numeric:lining-nums}
+body{margin:0;position:fixed;inset:0;overflow:hidden;display:flex;flex-direction:column;font:500 1.1875rem/1.32 AS,'Trebuchet MS',sans-serif;color:var(--ink);background:#fff;font-variant-numeric:lining-nums}
 button{font:inherit;color:inherit;cursor:pointer}
 a{color:var(--red)}
 :focus-visible{outline:3px solid var(--sea);outline-offset:2px}
 h1:focus{outline:0}
-#mapa{position:relative;flex:0 0 44dvh;overflow:hidden;background:var(--sea);touch-action:none;user-select:none;-webkit-user-select:none}
+#mapa{position:relative;flex:0 0 44%;overflow:hidden;background:var(--sea);touch-action:none;user-select:none;-webkit-user-select:none}
 .sinmapa #mapa{display:none}
 #svg{display:block;width:100%;height:100%;cursor:grab}
 #caminos{fill:none;stroke:#8F6A2C;stroke-opacity:.6;stroke-width:1.3;vector-effect:non-scaling-stroke}
@@ -53,6 +53,11 @@ input[type=range]{width:100%;height:2.75rem;margin:-.9rem 0 -.6rem!important;acc
 .volver{align-self:flex-start;display:flex;align-items:center;gap:.4rem;min-height:3rem;font-weight:700;color:var(--ink);text-decoration:none}
 .acciones{display:flex;flex-wrap:wrap;gap:0 1.4rem}
 .acciones>*{min-height:3rem;display:flex;align-items:center;background:none;border:0;padding:0;color:var(--red);font-weight:700;text-decoration:underline}
+h2{font-size:1.3rem;line-height:1.15;font-weight:800;padding-top:.4rem}
+.lugar a{color:inherit}
+.busca{font-weight:700}
+.busca input{display:block;width:100%;min-height:3.4rem;margin-top:.4rem;padding:.4rem 1rem;border:2px solid var(--ink);border-radius:.9rem;background:#fff;color:var(--ink);font:inherit;font-weight:500;font-size:1.3rem}
+summary{min-height:3.4rem;display:flex;align-items:center;border-top:1px solid var(--line);color:var(--red);font-weight:700;cursor:pointer}
 noscript{padding:1rem}
 @media(min-width:800px){body{flex-direction:row}#mapa{flex:1}#panel{flex:0 0 26rem;padding:1.6rem}.sinmapa #panel{flex:0 1 44rem;margin:0 auto}}
 @media(max-height:480px) and (orientation:landscape){body{flex-direction:row}#mapa{flex:1}#panel{flex:0 0 52%}}
