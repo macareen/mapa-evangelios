@@ -91,3 +91,4 @@ haifa|Haifa|p|34.99,32.80|s|Ciudad del norte de Israel|
 ramala|Ramala|p|35.20,31.90|s|Ciudad de Cisjordania (Palestina)|
 cairo|El Cairo|p|31.24,30.05|s|Capital de Egipto|
 psaid|Puerto Saíd|p|32.30,31.26|s|Ciudad de la costa de Egipto|
+llano|Un llano cerca de Cafarnaún|p|35.535,32.868|m|Cerca del mar de Galilea, en Israel|Lucas dice que Jesús bajó y se paró en un llano, pero no dice cuál.

@@ -9,4 +9,9 @@ def places(anc):
         try: ll=[float(c) for c in w.split(',')]
         except ValueError: ll=[float(c) for c in ob[w]['identifications'][0]['resolutions'][0]['lonlat'].split(',')]
         o.append(dict(id=i,n=n,t=t,ll=ll,s=s,hoy=hoy,nota=nota))
+    for i,n,t,w,s,hoy,otros,txt,pas in (r for r in rows('biblia.txt') if len(r)==9):
+        try: ll=[float(c) for c in w.split(',')]
+        except ValueError: ll=[float(c) for c in ob[w]['identifications'][0]['resolutions'][0]['lonlat'].split(',')]
+        o.append(dict(id=i,n=n,t=t,ll=ll,s=s,hoy=hoy,nota='',o=[x for x in otros.split(';') if x],txt=txt,at=1))
+    assert len({p['id'] for p in o})==len(o)
     return o

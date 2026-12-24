@@ -76,7 +76,7 @@ berseba|Beerseba|Ciudad al borde del desierto, ligada a Abraham. No aparece en l
 ginea|Yenín|Pueblo entre Galilea y Samaría, en el camino de las sierras. Algunos ubican cerca la curación de los diez leprosos.
 nicop||Uno de los lugares posibles de Emaús, a unos 23 km de Jerusalén en línea recta.
 qubeiba||Uno de los lugares posibles de Emaús, a unos 11 km de Jerusalén en línea recta.
-filad|Ammán|Ciudad de la Decápolis. No aparece en los Evangelios.
+filad|Ammán;Rabá|Ciudad de la Decápolis. En el Antiguo Testamento se llama Rabá y es la capital de los amonitas.
 damasco||Ciudad muy antigua. Camino a Damasco se convierte san Pablo, según los Hechos. No aparece en los Evangelios.
 berito|Beirut|Ciudad romana de la costa fenicia. No aparece en los Evangelios.
 pelusio||Ciudad de entrada a Egipto por el camino de la costa.
@@ -90,3 +90,4 @@ haifa||Puerto moderno junto al monte Carmelo, el del profeta Elías. No aparece 
 ramala||Ciudad moderna al norte de Jerusalén. No aparece en los Evangelios.
 cairo||Capital de Egipto, fundada en el siglo X. En tiempos de Jesús no existía.
 psaid||Ciudad moderna, fundada en el siglo XIX junto al canal de Suez.
+llano|Sermón del llano|Lugar donde Lucas ubica las Bienaventuranzas. Mateo las cuenta en una montaña.

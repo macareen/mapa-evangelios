@@ -1,0 +1,83 @@
+# El mismo hecho, o uno muy parecido, en más de un Evangelio.
+# escenas separadas por ; | nota (puede faltar) | título, solo si la diferencia de lugar o de momento va en la lista "Comparar los Evangelios"
+Mt 1:1;Lc 3:23
+Mt 2:1;Lc 2:1|Los dos dicen que Jesús nació en Belén. En Lucas, José y María viajan desde Nazaret. Mateo no cuenta ese viaje: empieza en Belén.|El nacimiento de Jesús
+Mt 2:19;Lc 2:39|En Mateo llegan a Nazaret desde Egipto. En Lucas vuelven desde Jerusalén, después de la presentación en el Templo.|La llegada a Nazaret
+Mt 3:1;Mc 1:1;Lc 3:1;Jn 1:19|Juan agrega el nombre del lugar: Betania, al otro lado del Jordán.
+Mt 3:13;Mc 1:1;Lc 3:21
+Mt 4:1;Mc 1:12;Lc 4:1|Cambia el orden de las tentaciones: Mateo termina en una montaña y Lucas en el Templo de Jerusalén.
+Mt 4:12;Mc 1:14;Lc 4:14
+Mt 4:18;Mc 1:16;Lc 5:1;Jn 1:35|Mateo, Marcos y Lucas lo cuentan junto al lago, con los pescadores. En Juan, los primeros discípulos conocen a Jesús donde bautizaba Juan el Bautista.|Los primeros discípulos
+Mt 5:1;Lc 6:17|En Mateo, Jesús sube a la montaña. En Lucas, baja y habla en un llano.|Las Bienaventuranzas
+Mt 5:13;Lc 6:27|En Mateo es parte del sermón en la montaña. En Lucas, del sermón en el llano.
+Mt 6:5;Lc 11:1|En Mateo es parte del sermón en la montaña. Lucas lo cuenta más adelante, mientras Jesús va camino a Jerusalén, y solo dice "cierto lugar". La tradición lo recuerda en el monte de los Olivos.|El Padrenuestro
+Mt 6:16;Lc 12:22|En Mateo es parte del sermón en la montaña. En Lucas, Jesús lo dice camino a Jerusalén.|Los lirios del campo
+Mt 7:24;Lc 6:27
+Mt 8:1;Mc 1:40;Lc 5:12|Ninguno dice en qué pueblo pasó.
+Mt 8:5;Lc 7:1;Jn 4:43|Juan cuenta una curación parecida, a distancia: Jesús está en Caná y el enfermo en Cafarnaún. No se sabe si es el mismo hecho.|El enfermo curado a distancia
+Mt 8:14;Mc 1:21;Lc 4:31
+Mt 8:18;Lc 9:51|En Mateo pasa junto al lago. En Lucas, camino a Jerusalén.|Los que quieren seguir a Jesús
+Mt 8:23;Mc 4:35;Lc 8:22
+Mt 8:28;Mc 5:1;Lc 8:26|Mateo nombra a los gadarenos y habla de dos endemoniados. Marcos y Lucas nombran a los gerasenos y hablan de uno. Gadara y Gerasa son dos ciudades distintas, y las copias antiguas también varían.|Los endemoniados y los cerdos
+Mt 9:1;Mc 2:1;Lc 5:17|Solo Marcos dice que fue en Cafarnaún. Mateo dice "su ciudad" y Lucas no nombra el lugar.
+Mt 9:9;Mc 2:13;Lc 5:27
+Mt 9:9;Mc 2:18;Lc 5:27
+Mt 9:18;Mc 5:21;Lc 8:40
+Mt 10:1;Mc 6:7;Lc 9:1
+Mc 3:13;Lc 6:12
+Mt 11:1;Lc 7:18
+Mt 11:20;Lc 10:1|En Mateo, Jesús lo dice en Galilea. En Lucas, cuando ya va camino a Jerusalén.|El reproche a las ciudades del lago
+Mt 12:1;Mc 2:23;Lc 6:1
+Mt 12:9;Mc 3:1;Lc 6:6
+Mt 12:22;Mc 3:20;Lc 11:14|En Mateo y Marcos pasa en Galilea. Lucas lo cuenta durante el camino a Jerusalén.|Jesús y Belzebul
+Mt 12:46;Mc 3:20;Lc 8:4
+Mt 13:1;Mc 4:1;Lc 8:4|Mateo y Marcos dicen que Jesús habló desde una barca. Lucas no nombra el lago.
+Mt 13:1;Mc 4:1;Lc 13:18|En Mateo y Marcos, Jesús lo dice junto al lago. En Lucas, camino a Jerusalén.|El grano de mostaza
+Mt 13:53;Mc 6:1;Lc 4:16|Lucas nombra a Nazaret y lo cuenta al principio. Mateo y Marcos dicen "su pueblo" y lo cuentan más adelante.|El rechazo en Nazaret
+Mt 14:1;Mc 6:14
+Mt 14:13;Mc 6:30;Lc 9:10;Jn 6:1|Lucas nombra Betsaida. Mateo y Marcos dicen un lugar desierto, y Juan, una montaña en la otra orilla. La tradición lo recuerda en Tabgha, del otro lado de Cafarnaún.|La multiplicación de los panes
+Mt 14:22;Mc 6:45;Jn 6:16|En Marcos salen hacia Betsaida, y en Juan hacia Cafarnaún. Mateo y Marcos dicen que llegaron a Genesaret.|Jesús camina sobre el agua
+Mt 14:34;Mc 6:53
+Mt 15:1;Mc 7:1
+Mt 15:21;Mc 7:24
+Mt 15:29;Mc 8:1|Mateo dice que fue en una montaña junto al lago. Marcos lo cuenta después de pasar por la Decápolis.|La segunda multiplicación de los panes
+Mt 15:39;Mc 8:10|Mateo dice Magadán y Marcos, Dalmanuta. Nadie sabe bien dónde quedaban, ni si eran el mismo lugar.|El desembarco después de los panes
+Mt 16:5;Mc 8:13
+Mt 16:13;Mc 8:27;Lc 9:18|Mateo y Marcos nombran Cesarea de Filipo. Lucas solo dice que Jesús rezaba a solas.|La profesión de fe de Pedro
+Mt 17:1;Mc 9:2;Lc 9:28|Ninguno dice qué montaña era. La tradición dice que fue el Tabor.
+Mt 17:14;Mc 9:14;Lc 9:37
+Mt 17:22;Mc 9:30;Lc 9:43
+Mt 18:1;Mc 9:33;Lc 9:43
+Mt 18:12;Lc 15:1|En Mateo, Jesús se la cuenta a los discípulos en Galilea. En Lucas, a los fariseos, camino a Jerusalén.|La oveja perdida
+Mt 19:1;Mc 10:1
+Mt 19:13;Mc 10:13;Lc 18:15
+Mt 20:17;Mc 10:32;Lc 18:31
+Mt 20:29;Mc 10:46;Lc 18:35|En Mateo y Marcos, Jesús está saliendo de Jericó. En Lucas, está llegando. Además, Mateo habla de dos ciegos.|Los ciegos de Jericó
+Mt 21:1;Mc 11:1;Lc 19:28;Jn 12:12
+Mt 21:12;Mc 11:15;Lc 19:45;Jn 2:13|El lugar es el mismo, pero cambia el momento: Juan lo cuenta al principio, y los otros tres en los últimos días de Jesús.|Los vendedores del Templo
+Mt 21:18;Mc 11:12
+Mt 21:18;Mc 11:20
+Mt 21:23;Mc 11:27;Mc 12:1;Lc 20:1
+Mt 22:1;Lc 14:15|En Mateo, Jesús la cuenta en el Templo. En Lucas, en la casa de un fariseo. Son dos parábolas parecidas.|La parábola del banquete
+Mt 22:15;Mc 12:13;Lc 20:1
+Mt 23:1;Lc 11:37|En Mateo, Jesús habla en Jerusalén. En Lucas, en la casa de un fariseo, durante el camino.|Las palabras a los fariseos
+Mt 23:1;Lc 13:31|En Mateo, Jesús lo dice en Jerusalén. En Lucas, antes de llegar.|El lamento por Jerusalén
+Mc 12:41;Lc 21:1
+Mt 24:1;Mc 13:1;Lc 21:5|Mateo y Marcos dicen que Jesús habló en el monte de los Olivos, frente al Templo. Lucas no cambia de lugar: sigue en el Templo.|El discurso sobre el fin
+Mt 25:1;Lc 19:11|Mateo cuenta la parábola de los talentos en el monte de los Olivos. Lucas cuenta una parecida, la de las monedas, cerca de Jericó.|Los talentos y las monedas
+Mt 26:1;Mc 14:1;Lc 22:1;Jn 11:45
+Mt 26:6;Mc 14:3;Jn 12:1;Lc 7:36|Mateo, Marcos y Juan la ubican en Betania. Lucas cuenta una unción mucho antes, en la casa de un fariseo. Muchos piensan que son dos hechos distintos.|La unción de Jesús
+Mt 26:14;Mc 14:10;Lc 22:1
+Mt 26:17;Mc 14:12;Lc 22:7;Jn 13:1|Juan cuenta el lavado de los pies, que no está en los otros tres.
+Mt 26:30;Mc 14:26;Lc 22:39
+Mt 26:36;Mc 14:32;Lc 22:39;Jn 18:1|Es la misma zona con distintos nombres: Mateo y Marcos dicen Getsemaní; Lucas, el monte de los Olivos; Juan, un huerto al otro lado del torrente Cedrón.|Getsemaní
+Mt 26:57;Mc 14:53;Lc 22:63;Jn 18:12|Juan agrega que primero lo llevaron ante Anás.
+Mt 26:69;Mc 14:66;Lc 22:54;Jn 18:12
+Mt 27:11;Mc 15:1;Lc 23:1;Jn 18:28|Solo Lucas cuenta que Pilato lo mandó a Herodes.
+Mt 27:32;Mc 15:21;Lc 23:26;Jn 19:17
+Mt 27:57;Mc 15:42;Lc 23:50;Jn 19:38
+Mt 28:1;Mc 16:1;Lc 24:1;Jn 20:1
+Mc 16:9;Lc 24:13|Marcos lo cuenta en pocas palabras y no nombra Emaús.
+Mt 28:16;Mc 16:9;Lc 24:33;Jn 20:19;Jn 21:1|Mateo cuenta el encuentro en una montaña de Galilea. Lucas lo cuenta en Jerusalén. Juan tiene los dos: primero Jerusalén y después el lago, en Galilea.|Jesús resucitado y los discípulos
+Mc 16:15;Lc 24:50|Marcos no dice dónde fue. Lucas dice que Jesús los llevó cerca de Betania.|La Ascensión
+Lc 5:1;Jn 21:1|Son dos pescas parecidas en el mismo lago. Lucas la cuenta al principio, y Juan después de la Resurrección.|La pesca milagrosa

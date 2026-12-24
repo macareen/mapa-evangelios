@@ -1,6 +1,6 @@
 # Mapa de los Evangelios
 
-App web en español que muestra dónde pasa cada pasaje de los cuatro Evangelios, en el mapa de entonces y en el de hoy, con ocho viajes. Es estática (`web/`), sin dependencias, y funciona sin conexión después de la primera visita.
+App web en español que muestra dónde pasa cada pasaje de los cuatro Evangelios, en el mapa de entonces y en el de hoy, con ocho viajes. También tiene unos cien lugares del resto de la Biblia y una comparación de los hechos que los Evangelios cuentan en lugares o momentos distintos. Es estática (`web/`), sin dependencias, y funciona sin conexión después de la primera visita.
 
 ## Verla
 `python -m http.server 8099 --directory web`
@@ -9,6 +9,8 @@ App web en español que muestra dónde pasa cada pasaje de los cuatro Evangelios
 - `data/escenas.txt`: cada escena, su lugar y cómo se sabe (D lo dice el texto, I se deduce, T tradición, X sin lugar).
 - `data/lugares.txt`: coordenadas, certeza (s segura, d discutida, m muy dudosa, r región) y dónde queda hoy. Incluye lugares que solo se nombran o que sirven para ubicarse.
 - `data/sobre.txt`: otros nombres y descripción de cada lugar. Tiene que haber una línea por cada lugar de `lugares.txt`.
+- `data/biblia.txt`: lugares de los otros libros, con pasajes. Las líneas con `+` agregan pasajes a un lugar de `lugares.txt`. El paso 3 avisa (`revisar`) si OpenBible no tiene el lugar cerca de ese versículo; no siempre es un error.
+- `data/paralelos.txt`: el mismo hecho en más de un Evangelio. Cada escena conserva su propio lugar. Con título, aparece en "Comparar los Evangelios".
 - `data/viajes.json`, `data/menciones.txt`, `data/lecturas-propias.json`.
 
 Para cambiar un título, un lugar o una nota: editar `data/` y volver a correr `tools/build_data.py`.
@@ -17,6 +19,7 @@ Las distancias por camino (`km` en `web/data.js`) salen del paso 2. Los pares si
 
 ## Reconstruir (numpy y Pillow)
 1. `python tools/build_map.py RAW` (teselas Terrarium zoom 9 en `RAW/tiles`, Natural Earth 10m en `RAW/ne`)
+   `python tools/build_world.py RAW` para el mapa amplio (teselas Terrarium zoom 6 en `RAW/mundo`)
 2. `python tools/build_routes.py RAW itinere.gpkg ancient.jsonl`
 3. `python tools/build_data.py RAW ancient.jsonl` (lecturas en `RAW/lect/AAAA-MM-DD.json`)
 

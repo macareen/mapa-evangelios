@@ -1,7 +1,7 @@
 # libro capítulo:versículo | lugar | certeza | título
 # certeza: D el texto lo dice, I se deduce del relato, T tradición, X el texto no lo dice
 Mt 1:1||X|Los antepasados de Jesús
-Mt 1:18|naz|I|El ángel habla a José
+Mt 1:18||X|El ángel habla a José
 Mt 2:1|jer|D|Los magos llegan a Jerusalén
 Mt 2:9|bel|D|Los magos adoran al Niño
 Mt 2:13|egi|D|La huida a Egipto
@@ -182,8 +182,8 @@ Lc 5:27|caf|I|El llamado de Leví
 Lc 6:1|gal|I|Las espigas arrancadas en sábado
 Lc 6:6|gal|I|El hombre de la mano paralizada
 Lc 6:12|gal|I|La elección de los Doce
-Lc 6:17|bien|T|Las Bienaventuranzas
-Lc 6:27|bien|T|El amor a los enemigos
+Lc 6:17|llano|I|Las Bienaventuranzas
+Lc 6:27|llano|I|El amor a los enemigos
 Lc 7:1|caf|D|El centurión de Cafarnaún
 Lc 7:11|naim|D|El hijo de la viuda de Naím
 Lc 7:18|gal|I|La pregunta de Juan el Bautista

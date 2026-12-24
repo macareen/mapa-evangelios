@@ -1,0 +1,127 @@
+# Lugares del resto de la Biblia (Antiguo Testamento, Hechos, cartas y Apocalipsis).
+# id | nombre | tipo | lon,lat o id de OpenBible | seguridad | hoy | otros nombres ; | qué es | libro cap:vers=título ; ...
+silo|Silo|p|Shiloh|s|Khirbet Seilun, en Cisjordania (Palestina)||Santuario de Israel antes de que existiera el Templo. Acá creció Samuel.|Jos 18:1=El santuario en Silo;1Sam 1:3=Ana le pide un hijo a Dios;1Sam 3:21=Dios se revela a Samuel
+gabaon|Gabaón|p|Gibeon|s|Al-Jib, cerca de Jerusalén||Ciudad que hizo un pacto con Josué. Ahí Salomón le pidió sabiduría a Dios.|Jos 9:3=El engaño de los gabaonitas;1Re 3:5=Salomón pide sabiduría
+guibea|Guibeá|p|Gibeah 1|d|Tell el-Ful, al norte de Jerusalén|Gabaa|Pueblo de Saúl, el primer rey de Israel.|1Sam 10:26=Saúl vuelve a su casa;1Sam 15:34=Samuel se separa de Saúl
+guilgal|Guilgal|p|Gilgal 1|m|Lugar desconocido, cerca de Jericó|Gálgala|Primer campamento de Israel después de cruzar el Jordán.|Jos 4:19=Las doce piedras del Jordán;1Sam 11:14=Saúl es proclamado rey
+ai|Ai|p|Ai 1|d|Et-Tell, en Cisjordania (Palestina)||Ciudad que Josué conquistó después de Jericó.|Gn 12:8=Abrám levanta un altar;Jos 8:1=La toma de Ai
+mispa|Mispá|p|Mizpah 3|d|Tell en-Nasbeh, al norte de Jerusalén|Masfá|Lugar de reunión del pueblo en tiempos de Samuel.|1Sam 7:5=Samuel reza por el pueblo;1Sam 10:17=Saúl es elegido rey
+gat|Gat|p|Gath 1|s|Tell es-Safi, en el centro de Israel||Ciudad de los filisteos. De ahí era Goliat.|1Sam 17:4=Goliat, el guerrero de Gat;1Sam 21:11=David en Gat
+asdod|Asdod|p|Ashdod|s|Ashdod, en la costa de Israel|Azoto|Una de las cinco ciudades filisteas. Ahí llevaron el Arca que habían capturado.|1Sam 5:1=El Arca en el templo de Dagón;Hch 8:40=Felipe llega a Azoto
+ascalon|Ascalón|p|Ashkelon|s|Ashkelon, en la costa de Israel||Puerto de los filisteos.|Jue 14:19=Sansón en Ascalón;2Sam 1:20=David llora por Saúl y Jonatán
+ecron|Ecrón|p|Ekron|s|Tel Miqne, en el centro de Israel|Acarón|Ciudad filistea desde donde devolvieron el Arca.|1Sam 5:10=El Arca llega a Ecrón;2Re 1:2=El rey enfermo consulta a otro dios
+laquis|Laquis|p|Lachish|s|Tel Lakhish, en el sur de Israel||Ciudad fortificada de Judá. La tomó el rey de Asiria.|Jos 10:31=Josué toma Laquis;2Re 18:14=Ezequías le paga al rey de Asiria
+meguido|Meguido|p|Megiddo|s|Tel Megiddo, en el norte de Israel|Armagedón;Harmagedón|Ciudad que cuidaba el paso entre la costa y el norte. El Apocalipsis usa su nombre, Harmagedón.|2Re 23:29=La muerte del rey Josías;Ap 16:16=Harmagedón
+jasor|Jasor|p|Hazor 1|s|Tel Hazor, en el norte de Israel|Hasor|La ciudad más grande de Canaán en tiempos de Josué.|Jos 11:10=Josué conquista Jasor;Jue 4:2=Débora y Barac
+dan|Dan|p|Dan|s|Tel Dan, en el norte de Israel|Lais|Ciudad del extremo norte. "De Dan a Berseba" quiere decir todo el país.|Jue 18:29=La tribu de Dan se instala;1Re 12:29=El ternero de oro en Dan
+izreel|Izreel|p|Jezreel 2|s|Tel Yizreel, en el norte de Israel|Jezrael|Ciudad donde el rey Ajab tenía un palacio, junto a la viña de Nabot.|1Re 21:1=La viña de Nabot;2Re 9:30=La muerte de Jezabel
+carmelo|Monte Carmelo|p|Mount Carmel|s|Monte Carmelo, junto a Haifa, en Israel|Carmelo|Monte frente al mar. Acá Elías desafió a los profetas de Baal.|1Re 18:19=Elías y los profetas de Baal;2Re 4:25=La mujer de Sunám busca a Eliseo
+galaad|Galaad|r|35.85,32.35|r|Norte de Jordania||Región de sierras al este del Jordán.|Gn 31:23=Labán alcanza a Jacob;Jue 11:1=Jefté, el galaadita
+moab|Moab|r|35.85,31.35|r|Jordania, al este del Mar Muerto||País vecino de Israel. De ahí era Rut.|Rut 1:4=Noemí y Rut en Moab;Nm 22:1=Balaam y su burra
+edom|Edóm|r|35.55,30.55|r|Sur de Jordania|Seír|País de los descendientes de Esaú, el hermano de Jacob.|Gn 36:8=Esaú se instala en Seír;Nm 20:14=Edóm no deja pasar a Israel
+amon|Amón|r|36.15,31.95|r|Alrededores de Amán, en Jordania|Amonitas|País al este del Jordán, muchas veces en guerra con Israel.|1Sam 11:1=Saúl vence a los amonitas;Jue 11:4=Jefté contra los amonitas
+filistea|Filistea|r|34.6,31.6|r|Franja de Gaza y costa sur de Israel|Filisteos|Tierra de los filisteos, con cinco ciudades: Gaza, Ascalón, Asdod, Ecrón y Gat.|Ex 13:17=Dios evita el camino de los filisteos;Gn 21:34=Abraham entre los filisteos
+basan|Basán|r|36.0,32.95|r|Altos del Golán y sur de Siria||Tierra fértil, famosa por su ganado.|Nm 21:33=La victoria sobre el rey Og;Dt 3:1=La conquista de Basán
+neguev|Négueb|r|34.75,30.95|r|Sur de Israel|Neguev|Región seca del sur, donde anduvieron Abraham e Isaac.|Gn 12:9=Abrám avanza hacia el Négueb;Gn 24:62=Isaac se encuentra con Rebeca
+nebo|Monte Nebo|p|Mount Nebo|d|Monte Nebo, en Jordania|Nebo;Pisgá|Desde acá Moisés vio la Tierra prometida antes de morir.|Dt 32:49=Dios le anuncia a Moisés su muerte;Dt 34:1=La muerte de Moisés
+gelboe|Monte Gelboé|p|Mount Gilboa|s|Montes de Gilboa, en el norte de Israel|Gelboé;Gilboa|Acá murieron Saúl y su hijo Jonatán peleando contra los filisteos.|1Sam 31:1=La muerte de Saúl;2Sam 1:21=El canto de David por Jonatán
+engadi|Engadí|p|Engedi|s|Ein Gedi, junto al Mar Muerto, en Israel|En Gadi|Oasis donde David se escondió de Saúl.|1Sam 24:1=David le perdona la vida a Saúl;Cant 1:14=Las viñas de Engadí
+tecoa|Técoa|p|Tekoa|s|Tuqu, cerca de Belén, en Cisjordania (Palestina)|Tecua|Pueblo del profeta Amós.|Am 1:1=El profeta Amós;2Sam 14:2=La mujer sabia de Técoa
+anatot|Anatot|p|Anathoth|d|Anata, junto a Jerusalén||Pueblo del profeta Jeremías.|Jr 1:1=El profeta Jeremías;Jr 32:7=Jeremías compra un campo
+sunam|Sunám|p|Shunem|s|Sulam, en el norte de Israel|Sunem|Acá Eliseo devolvió la vida al hijo de una mujer que lo recibía en su casa.|2Re 4:8=Eliseo y la mujer de Sunám;1Sam 28:4=Los filisteos acampan en Sunám
+samciudad|Samaría, la ciudad|p|Samaria 1|s|Sebastia, en Cisjordania (Palestina)|Sebaste|Capital del reino del norte. Le dio su nombre a toda la región.|1Re 16:24=El rey Omrí funda Samaría;2Re 17:6=Cae Samaría
+betsemes|Bet Semes|p|Beth-shemesh 1|s|Beit Shemesh, en Israel||Primer pueblo de Israel al que volvió el Arca.|1Sam 6:12=Vuelve el Arca
+quiriat|Quiriat Iearím|p|Kiriath-jearim|s|Abu Ghosh, cerca de Jerusalén|Quiriat Yearim;Cariatiarim|El Arca quedó acá hasta que David la llevó a Jerusalén.|1Sam 7:1=El Arca en Quiriat Iearím;Jos 9:17=Las ciudades de los gabaonitas
+iabes|Iabés de Galaad|p|Jabesh-gilead|d|Tell el-Maqlub, en Jordania|Yabés|Ciudad que Saúl liberó. Sus habitantes después lo enterraron.|1Sam 11:1=Saúl libera la ciudad;1Sam 31:11=Entierran a Saúl
+cades|Cades Barné|p|Kadesh-barnea|d|Ain el-Qudeirat, en el Sinaí, Egipto|Cades;Kadesh Barnea|Oasis donde Israel pasó mucho tiempo en el desierto.|Nm 13:26=Vuelven los exploradores;Nm 20:1=La muerte de Miriam y el agua de la roca
+siquelag|Siquelag|p|Ziklag|m|Lugar discutido, en el sur de Israel|Ziclag|Pueblo que los filisteos le dieron a David cuando huía de Saúl.|1Sam 27:6=David recibe Siquelag;1Sam 30:1=El ataque de los amalecitas
+guerar|Guerar|p|Gerar|d|Tel Haror, en el sur de Israel|Gerar|Lugar donde vivieron un tiempo Abraham e Isaac.|Gn 20:1=Abraham en Guerar;Gn 26:6=Isaac en Guerar
+penuel|Penuel|p|Penuel|d|Tulul adh-Dhahab, en Jordania|Peniel;Fanuel;Iaboc;Yaboc|Junto al río Iaboc, Jacob luchó toda la noche y recibió el nombre de Israel.|Gn 32:31=Jacob lucha con Dios;Jue 8:8=Gedeón en Penuel
+adulam|Adulám|p|Adullam|s|Horvat Adullam, en Israel|Odolam|En una cueva de acá se refugió David con sus hombres.|1Sam 22:1=David en la cueva de Adulám
+ela|Valle de Elá|p|Valley of Elah|s|Valle de Elá, en Israel|Terebinto;Valle del Terebinto|Acá David venció a Goliat.|1Sam 17:2=David y Goliat
+garizim|Monte Garizím|p|Mount Gerizim|s|Jabal al-Tur, junto a Nablus, en Cisjordania (Palestina)|Garizim|Monte santo de los samaritanos, frente al Ebal.|Dt 11:29=La bendición y la maldición;Jos 8:33=Josué lee la Ley
+ebal|Monte Ebal|p|Mount Ebal|s|Jabal Eibal, junto a Nablus, en Cisjordania (Palestina)|Ebal|Monte donde Josué levantó un altar.|Jos 8:30=El altar de Josué
+hinnom|Valle de Ben Hinnóm|p|Valley of Hinnom|s|Al sur de la Ciudad Vieja de Jerusalén|Gehena;Hinom;Tófet|Valle con mala fama por los sacrificios a otros dioses. De su nombre viene la palabra Gehena.|Jr 7:31=Jeremías denuncia los sacrificios;2Re 23:10=La reforma de Josías
+guejon|Fuente de Guijón|p|Gihon 2|s|Silwan, en Jerusalén|Guijón;Gihón|Manantial de Jerusalén. Acá consagraron rey a Salomón.|1Re 1:38=Salomón es consagrado rey;2Cr 32:30=El túnel de Ezequías
+tisbe|Tisbé|p|35.72,32.37|m|Al-Istib, en Jordania||Pueblo del profeta Elías.|1Re 17:1=Elías anuncia la sequía
+quison|Torrente Quisón|a|Kishon|s|Río Kishon, en el norte de Israel|Quisón;Cisón|Arroyo donde fue vencido el ejército de Sísara.|Jue 4:7=Débora y Barac;1Re 18:40=El fin de los profetas de Baal
+jesbon|Jesbón|p|Heshbon|s|Hisban, en Jordania|Hesebón|Capital del rey amorreo Sijón.|Nm 21:26=La victoria sobre Sijón
+lidda|Lida|p|Lod|s|Lod, en Israel|Lod;Lydda|Acá Pedro sanó a Eneas, que era paralítico.|Hch 9:32=Pedro sana a Eneas
+gosen|Gosen|r|31.9,30.75|r|Delta oriental del Nilo, en Egipto|Goshen|Región de Egipto donde vivió la familia de Jacob.|Gn 47:1=Jacob y sus hijos en Egipto;Ex 8:18=Las plagas no llegan a Gosen
+ramses|Ramsés|p|Rameses|d|Qantir, en Egipto|Rameses|Ciudad que construyeron los israelitas esclavos. De ahí salió el Éxodo.|Ex 1:11=Los israelitas, esclavos en Egipto;Ex 12:37=La salida de Egipto
+menfis|Menfis|p|Memphis|s|Mit Rahina, cerca de El Cairo, en Egipto|Nof|Antigua capital de Egipto.|Jr 44:1=Los judíos que viven en Egipto
+marrojo|Mar Rojo|a|Red Sea 1|d|Entre Egipto y Arabia|Mar de las Cañas;Mar de los Juncos|El mar que cruzó Israel al salir de Egipto. El lugar del cruce es discutido.|Ex 14:21=El paso del mar;Ex 15:22=Del mar al desierto
+sinai|Monte Sinaí|p|Mount Sinai|d|Yébel Musa, en el Sinaí, Egipto|Horeb;Sinaí|Monte donde Dios le dio a Moisés los Diez Mandamientos.|Ex 19:20=Dios baja al Sinaí;Ex 34:2=Las nuevas tablas de la Ley
+madian|Madián|r|35.5,28.4|r|Noroeste de Arabia Saudita||Tierra donde se refugió Moisés y donde se casó con Sipora.|Ex 2:15=Moisés huye a Madián;Jue 7:1=Gedeón vence a Madián
+asiongaber|Esión Guéber|p|Ezion-geber|d|Cerca de Aqaba y Eilat|Esionguéber;Elat|Puerto de los barcos de Salomón.|1Re 9:26=Los barcos de Salomón
+ur|Ur de los caldeos|p|Ur 1|d|Tell el-Muqayyar, en el sur de Irak|Ur|Ciudad de donde salió Abraham con su familia.|Gn 11:31=Abrám sale de Ur;Neh 9:7=Dios eligió a Abrám
+jaran|Jarán|p|Haran|s|Harran, en el sur de Turquía|Harán|Acá se detuvo la familia de Abraham, y acá vivió Jacob con Labán.|Gn 12:4=Abrám sale de Jarán;Gn 29:4=Jacob llega a la casa de Labán
+ararat|Montes de Ararat|r|44.3,39.7|r|Este de Turquía|Ararat|Montañas donde se detuvo el arca de Noé.|Gn 8:4=El arca se detiene
+eufrates|Río Éufrates|a|40.2,35.3|s|Turquía, Siria e Irak|Éufrates|El gran río de la Mesopotamia, límite de las promesas a Abraham.|Gn 2:14=Los ríos del Paraíso;Gn 15:18=La promesa a Abrám
+tigris|Río Tigris|a|43.2,36.0|s|Turquía e Irak|Tigris|Río de la Mesopotamia. Pasa junto a Nínive.|Gn 2:14=Los ríos del Paraíso;Dn 10:4=La visión de Daniel
+asiria|Asiria|r|43.0,36.0|r|Norte de Irak||Imperio que conquistó el reino del norte de Israel.|2Re 17:6=Los israelitas deportados;Is 10:5=El anuncio contra Asiria
+persia|Persia|r|51.5,31.5|r|Irán||Imperio del rey Ciro, que dejó volver a los judíos a su tierra.|Esd 1:1=Ciro deja volver a los judíos
+susa|Susa|p|Susa|s|Shush, en el oeste de Irán||Ciudad del palacio persa donde vivió la reina Ester.|Est 1:2=El banquete del rey Asuero;Neh 1:1=Nehemías recibe noticias de Jerusalén
+saba|Sabá|r|45.3,15.5|d|Yemen, según la mayoría||Reino de la reina que visitó a Salomón.|1Re 10:1=La reina de Sabá
+etiopia|Etiopía|r|33.0,18.5|r|Sudán, al sur de Egipto|Cus|Reino al sur de Egipto. De ahí era el funcionario que bautizó Felipe.|Hch 8:27=Felipe bautiza al etíope
+tarsis|Tarsis|p|-6.3,37.0|m|Quizás el sur de España||Puerto muy lejano. Hacia allá quiso escapar Jonás.|Jon 1:3=Jonás escapa de Dios
+antioquia|Antioquía de Siria|p|Antioch 1|s|Antakya, en Turquía|Antioquía|Acá se llamó por primera vez "cristianos" a los discípulos.|Hch 11:26=Los primeros llamados cristianos;Hch 13:1=El envío de Pablo y Bernabé
+tarso|Tarso|p|Tarsus|s|Tarsus, en Turquía||Ciudad donde nació san Pablo.|Hch 9:11=Ananías busca a Saulo de Tarso;Hch 22:3=Pablo cuenta su vida
+chipre|Chipre|r|33.2,35.0|r|Isla de Chipre||Isla de Bernabé y primera etapa de los viajes de Pablo.|Hch 4:36=Bernabé, el de Chipre;Hch 13:4=Pablo y Bernabé en Chipre
+salamina|Salamina|p|Salamis|s|Cerca de Famagusta, en Chipre||Puerto de Chipre donde desembarcó Pablo.|Hch 13:5=Pablo predica en Salamina
+pafos|Pafos|p|Paphos|s|Pafos, en Chipre||Acá creyó el gobernador romano de la isla.|Hch 13:6=El mago Elimas y el gobernador
+perge|Perge|p|Perga|s|Aksu, cerca de Antalya, en Turquía||Desde acá Marcos dejó a Pablo y volvió a Jerusalén.|Hch 13:13=Marcos vuelve a Jerusalén
+antpisidia|Antioquía de Pisidia|p|Antioch 2|s|Yalvaç, en Turquía||Acá Pablo empezó a predicar a los paganos.|Hch 13:14=Pablo habla en la sinagoga
+iconio|Iconio|p|Iconium|s|Konya, en Turquía||Ciudad de donde Pablo y Bernabé tuvieron que huir.|Hch 14:1=Pablo y Bernabé en Iconio
+listra|Listra|p|Lystra|s|Hatunsaray, en Turquía||Acá apedrearon a Pablo. También era el pueblo de Timoteo.|Hch 14:8=El paralítico de Listra;Hch 16:1=Pablo conoce a Timoteo
+derbe|Derbe|p|Derbe|d|Cerca de Karaman, en Turquía||Última ciudad del primer viaje de Pablo.|Hch 14:20=Pablo en Derbe
+galacia|Galacia|r|32.8,39.5|r|Centro de Turquía|Gálatas|Región de las comunidades a las que Pablo escribió la carta a los Gálatas.|Gal 1:2=La carta a los Gálatas;Hch 16:6=Pablo atraviesa Galacia
+troade|Tróade|p|Troas|s|Costa oeste de Turquía|Troas|Acá Pablo soñó con un macedonio que le pedía ayuda.|Hch 16:8=La visión del macedonio;Hch 20:6=El joven que se cayó de la ventana
+macedonia|Macedonia|r|22.6,41.0|r|Norte de Grecia||Primera región de Europa donde predicó Pablo.|Hch 16:9=La visión del macedonio;2Cor 8:1=La generosidad de Macedonia
+filipos|Filipos|p|Philippi|s|Cerca de Kavala, en Grecia|Filipenses|Acá Pablo bautizó a Lidia y estuvo preso.|Hch 16:12=Lidia y el carcelero;Flp 1:1=La carta a los Filipenses
+tesalonica|Tesalónica|p|Thessalonica|s|Salónica, en Grecia|Tesalonicenses|Pablo fundó acá una comunidad y le escribió dos cartas.|Hch 17:1=Pablo en Tesalónica;1Tes 1:1=La carta a los Tesalonicenses
+berea|Berea|p|Berea|s|Veria, en Grecia||Sus habitantes estudiaban las Escrituras para ver si Pablo decía la verdad.|Hch 17:10=Pablo en Berea
+atenas|Atenas|p|Athens|s|Atenas, capital de Grecia|Areópago|Acá Pablo habló del Dios desconocido.|Hch 17:16=Pablo en Atenas
+corinto|Corinto|p|Corinth|s|Cerca de Corinto, en Grecia|Corintios|Pablo vivió acá un año y medio y le escribió dos cartas a su comunidad.|Hch 18:1=Pablo en Corinto;1Cor 1:2=La carta a los Corintios
+efeso|Éfeso|p|Ephesus|s|Cerca de Selçuk, en Turquía|Efesios|Gran ciudad donde Pablo vivió más de dos años.|Hch 19:1=Pablo en Éfeso;Ap 2:1=Mensaje a la Iglesia de Éfeso
+mileto|Mileto|p|Miletus|s|Costa oeste de Turquía||Acá Pablo se despidió de los responsables de Éfeso.|Hch 20:17=La despedida de Pablo
+rodas|Rodas|p|Rhodes 1|s|Isla de Rodas, en Grecia||Escala del último viaje de Pablo a Jerusalén.|Hch 21:1=El viaje a Jerusalén
+creta|Creta|r|24.9,35.2|r|Isla de Creta, en Grecia||Cerca de esta isla empezó la tormenta que hizo naufragar a Pablo.|Hch 27:7=El viaje de Pablo a Roma;Tit 1:5=Tito en Creta
+malta|Malta|p|Malta|s|Isla de Malta||Isla donde Pablo llegó después del naufragio.|Hch 28:1=Pablo en Malta
+siracusa|Siracusa|p|Syracuse|s|Siracusa, en Sicilia, Italia||Escala de Pablo camino a Roma.|Hch 28:12=Pablo sigue viaje a Roma
+puteoli|Pozzuoli|p|Puteoli|s|Pozzuoli, cerca de Nápoles, en Italia|Puteoli;Pozzuoles|Puerto donde Pablo desembarcó en Italia.|Hch 28:13=Pablo llega a Italia
+roma|Roma|p|Rome|s|Roma, capital de Italia|Romanos|Capital del Imperio. Acá termina el libro de los Hechos, con Pablo preso.|Hch 28:16=Pablo en Roma;Rom 1:7=La carta a los Romanos
+asia|Asia|r|28.3,38.4|r|Oeste de Turquía|Provincia de Asia|Provincia romana, no el continente. Su ciudad principal era Éfeso.|Hch 19:10=La Palabra llega a toda Asia;Ap 1:4=Las siete Iglesias de Asia
+patmos|Patmos|p|Patmos|s|Isla de Patmos, en Grecia||Isla donde Juan tuvo las visiones del Apocalipsis.|Ap 1:9=La visión de Juan
+esmirna|Esmirna|p|Smyrna|s|Izmir, en Turquía||Una de las siete Iglesias del Apocalipsis.|Ap 2:8=Mensaje a la Iglesia de Esmirna
+pergamo|Pérgamo|p|Pergamum|s|Bergama, en Turquía||Una de las siete Iglesias del Apocalipsis.|Ap 2:12=Mensaje a la Iglesia de Pérgamo
+tiatira|Tiatira|p|Thyatira|s|Akhisar, en Turquía||Pueblo de Lidia y una de las siete Iglesias del Apocalipsis.|Ap 2:18=Mensaje a la Iglesia de Tiatira;Hch 16:14=Lidia, la de Tiatira
+sardes|Sardes|p|Sardis|s|Sart, en Turquía||Una de las siete Iglesias del Apocalipsis.|Ap 3:1=Mensaje a la Iglesia de Sardes
+filadelfia|Filadelfia de Asia|p|Philadelphia|s|Alaşehir, en Turquía||Una de las siete Iglesias del Apocalipsis.|Ap 3:7=Mensaje a la Iglesia de Filadelfia
+laodicea|Laodicea|p|Laodicea|s|Cerca de Denizli, en Turquía||Una de las siete Iglesias del Apocalipsis, la que no era ni fría ni caliente.|Ap 3:14=Mensaje a la Iglesia de Laodicea
+colosas|Colosas|p|Colossae|s|Cerca de Honaz, en Turquía|Colosenses|Pablo escribió una carta a los cristianos de esta ciudad.|Col 1:2=La carta a los Colosenses
+# Lugares que ya estaban en lugares.txt: solo se agregan pasajes.
++bel|1Sam 16:4=Samuel consagra a David;Miq 5:1=La profecía sobre Belén;Rut 1:19=Rut llega a Belén
++jer|2Sam 5:6=David conquista Jerusalén;2Re 25:1=La caída de Jerusalén;Hch 2:5=Pentecostés
++templo|1Re 6:1=Salomón construye el Templo;Hch 3:1=Pedro y Juan en el Templo
++jerico|Jos 6:1=Caen los muros de Jericó;2Re 2:4=Elías y Eliseo en Jericó
++jordan|Jos 3:14=Israel cruza el Jordán;2Re 5:10=La curación de Naamán
++siquem|Gn 12:6=Dios le promete la tierra a Abrám;Jos 24:1=Josué renueva la Alianza
++betel|Gn 28:19=El sueño de Jacob;1Re 12:29=El ternero de oro en Betel
++hebron|Gn 23:19=Abraham entierra a Sara;2Sam 2:1=David, rey en Hebrón
++berseba|Gn 21:31=El pacto de Abraham;1Re 19:3=Elías huye al desierto
++gaza|Jue 16:21=Sansón preso en Gaza;Hch 8:26=Felipe y el etíope
++jope|Jon 1:3=Jonás se embarca;Hch 9:36=Pedro y Tabitá
++cesmar|Hch 10:1=Pedro y Cornelio;Hch 25:4=Pablo preso en Cesarea
++sodoma|Gn 19:24=La destrucción de Sodoma
++ninive|Jon 3:3=Jonás predica en Nínive
++babilonia|2Re 24:15=El destierro a Babilonia;Dn 1:1=Daniel en Babilonia
++damasco|Hch 9:3=La conversión de san Pablo;2Re 5:12=Naamán, el sirio
++sarepta|1Re 17:9=Elías y la viuda de Sarepta
++tabor|Jue 4:6=Débora y Barac
++olivos|2Sam 15:30=David huye de Absalón;Hch 1:12=Después de la Ascensión
++rama|1Sam 1:19=El nacimiento de Samuel;Jr 31:15=Raquel llora a sus hijos
++egi|Gn 37:28=José es vendido y llevado a Egipto;Ex 1:8=La esclavitud en Egipto
++canaan|Gn 12:5=Abrám llega a Canaán
++filad|2Sam 11:1=David y Betsabé;2Sam 12:26=David toma Rabá
++sam|Hch 8:5=Felipe predica en Samaría
