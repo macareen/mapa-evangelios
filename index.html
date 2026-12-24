@@ -8,7 +8,7 @@
 <meta property="og:title" content="Mapa de los Evangelios">
 <meta property="og:description" content="Dónde pasa cada pasaje de los Evangelios, en el mapa de entonces y en el de hoy.">
 <meta property="og:image" content="https://macareen.github.io/mapa-evangelios/icono-512.png">
-<meta name="theme-color" content="#2F7F8C">
+<meta name="theme-color" content="#17485F">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icono-192.png">
 <link rel="apple-touch-icon" href="icono-192.png">
@@ -16,14 +16,18 @@
 </head>
 <body>
 <section id="mapa" aria-label="Mapa">
-<svg id="svg" role="img" aria-label="Mapa"><g id="base"><image id="mE" href="mundo-entonces.webp"></image><image id="mH" href="mundo-hoy.webp"></image><image id="imE" href="mapa-entonces.webp"></image><image id="imH" href="mapa-hoy.webp"></image><path id="caminos"></path></g><g id="ruta"></g><g id="rotulos"></g></svg>
+<canvas id="lienzo" aria-hidden="true"></canvas>
+<svg id="svg" role="img" aria-label="Mapa"><g id="ruta"></g><g id="rotulos"></g></svg>
 <a id="volver" href="#" aria-label="Volver al inicio"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"></path></svg></a>
 <div id="epoca" class="par"><button data-e="entonces">Entonces</button><button data-e="hoy">Hoy</button></div>
 <div id="zoom"><button data-z="1.6" aria-label="Acercar">+</button><button data-z="0.625" aria-label="Alejar">−</button></div>
 </section>
+<div id="franja" aria-hidden="true"></div>
 <main id="panel"></main>
 <noscript>Esta página necesita JavaScript.</noscript>
 <script src="data.js"></script>
+<script src="lineas.js"></script>
+<script src="mosaico.js"></script>
 <script src="app.js"></script>
 </body>
 </html>
