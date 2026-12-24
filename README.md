@@ -1,6 +1,6 @@
 # Mapa de los Evangelios
 
-App web en español que muestra dónde pasa cada pasaje de los cuatro Evangelios, en el mapa de entonces y en el de hoy, con ocho viajes. También tiene unos cien lugares del resto de la Biblia y una comparación de los hechos que los Evangelios cuentan en lugares o momentos distintos. Es estática (`web/`), sin dependencias, y funciona sin conexión después de la primera visita.
+App web en español que muestra dónde pasa cada pasaje de los cuatro Evangelios, en el mapa de entonces y en el de hoy, con ocho viajes. También tiene un buscador con los lugares de toda la Biblia (más de mil), "Mis lugares" para guardar los que interesan, y una comparación de los hechos que los Evangelios cuentan en lugares o momentos distintos. Es estática (`web/`), sin dependencias, y funciona sin conexión después de la primera visita.
 
 ## Verla
 `python -m http.server 8099 --directory web`
@@ -11,9 +11,17 @@ App web en español que muestra dónde pasa cada pasaje de los cuatro Evangelios
 - `data/sobre.txt`: otros nombres y descripción de cada lugar. Tiene que haber una línea por cada lugar de `lugares.txt`.
 - `data/biblia.txt`: lugares de los otros libros, con pasajes. Las líneas con `+` agregan pasajes a un lugar de `lugares.txt`. El paso 3 avisa (`revisar`) si OpenBible no tiene el lugar cerca de ese versículo; no siempre es un error.
 - `data/paralelos.txt`: el mismo hecho en más de un Evangelio. Cada escena conserva su propio lugar. Con título, aparece en "Comparar los Evangelios".
+- `data/nombres.txt`: el nombre en castellano de cada lugar de OpenBible, otros nombres y qué es. `=id` es otro nombre de un lugar de `lugares.txt` o `biblia.txt`; `>id`, de otra línea del mismo archivo.
+- `data/otros.txt`: lugares que OpenBible no tiene, de Tobías, Judit y Macabeos. Coordenadas vacías: no se sabe dónde quedaba.
+- `data/hoy.txt`: nombres actuales en castellano. `=id` reemplaza el texto entero de "Hoy".
+- `data/citas.txt`: dónde se nombra cada lugar, con la numeración de El Libro del Pueblo de Dios. Sale de `tools/citas.py`; no se edita a mano. `data/citas-no.txt` saca las coincidencias falsas (personas y palabras comunes).
 - `data/viajes.json`, `data/menciones.txt`, `data/lecturas-propias.json`.
 
 Para cambiar un título, un lugar o una nota: editar `data/` y volver a correr `tools/build_data.py`.
+
+Si cambian los nombres, antes hay que rehacer las citas: `python tools/citas.py ancient.jsonl CARPETA > data/citas.txt`. `CARPETA` tiene las páginas del texto publicado en vatican.va, más `books.json` (libro, capítulo y archivo). El texto tiene derechos de autor: se usa para controlar las citas y no se guarda en el repositorio.
+
+`tools/nuevos.py` arma los lugares de `nombres.txt` y `otros.txt`. Necesita `RAW/ne/paises.json` (países de Natural Earth 10m, con `NAME_ES`).
 
 Las distancias por camino (`km` en `web/data.js`) salen del paso 2. Los pares sin un camino razonable quedan afuera, y la página muestra solo la línea recta.
 
@@ -29,7 +37,14 @@ Las lecturas del día llegan hasta el 31/12/2027. Para seguir hay que bajar el a
 ## En el teléfono
 - La app busca la versión nueva cada vez que se abre con conexión, y también al volver a ella después de una hora. Sin conexión usa la última copia guardada.
 - "Mis lugares" se guarda solo en ese teléfono (`mis-lugares` en localStorage): no hay cuentas ni servidor, y se pierde si se borran los datos del navegador. Los `id` de los lugares no se cambian, porque son lo que queda guardado.
+- "Tamaño de la letra" (abajo, en el inicio y en "Acerca de este mapa") agranda todo, también los nombres del mapa. Se guarda en ese teléfono.
 - `GUIA.md`: instrucciones para mandar por WhatsApp a quien la usa por primera vez.
+
+## Accesibilidad
+Cada pantalla se revisa con axe-core (dequelabs/axe-core, MPL-2.0), con letra normal y muy grande, a 360 px de ancho. axe-core no se publica con la app. El mapa no se recorre con teclado: todos los lugares están también en "Buscar lugar".
+
+## Autoría
+© 2026 macareen. La app es gratis para usar y compartir, nombrando a quien la hizo y con el enlace. Los datos de las fuentes conservan sus licencias.
 
 ## Fuentes
 OpenBible.info Bible Geocoding (CC BY 4.0, con datos de OpenStreetMap, ODbL); Itiner-e (CC BY 4.0, zenodo.org/records/17122148); Natural Earth; Terrain Tiles de Mapzen; Catholic Readings API (MIT); Alegreya Sans (OFL). El texto bíblico no se incluye: se enlaza a vatican.va.

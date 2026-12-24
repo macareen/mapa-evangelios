@@ -43,7 +43,7 @@ enon|Ainón;Salím|Lugar con mucha agua donde Juan bautizaba.
 sicar|Sicar;Pozo de Jacob|Pueblo de Samaría cerca del pozo de Jacob, donde Jesús conversa con la samaritana.
 betesda|Betsata;Betesda|Piscina de Jerusalén donde Jesús cura a un hombre que llevaba treinta y ocho años enfermo.
 siloe|Siloé|Piscina en la parte baja de Jerusalén. Ahí se lava el ciego de nacimiento y vuelve viendo.
-efr||Pueblo cerca del desierto. Jesús se retira ahí después de la resurrección de Lázaro.
+efr|Aferema|Pueblo cerca del desierto. Jesús se retira ahí después de la resurrección de Lázaro.
 tabgha|Multiplicación de los panes|Lugar de manantiales a orillas del lago. Ahí se recuerda la aparición de Jesús resucitado mientras los discípulos pescaban.
 coroz||Pueblo cercano a Cafarnaún. Jesús le reprocha que no se haya convertido.
 tib||Ciudad que Herodes Antipas fundó a orillas del lago hacia el año 20, como capital de Galilea.
@@ -77,7 +77,7 @@ ginea|Yenín|Pueblo entre Galilea y Samaría, en el camino de las sierras. Algun
 nicop||Uno de los lugares posibles de Emaús, a unos 23 km de Jerusalén en línea recta.
 qubeiba||Uno de los lugares posibles de Emaús, a unos 11 km de Jerusalén en línea recta.
 filad|Ammán;Rabá;Rabat;Rabbá|Ciudad de la Decápolis. En el Antiguo Testamento se llama Rabá y es la capital de los amonitas.
-damasco||Ciudad muy antigua. Camino a Damasco se convierte san Pablo, según los Hechos. No aparece en los Evangelios.
+damasco|Damascena|Ciudad muy antigua. Camino a Damasco se convierte san Pablo, según los Hechos. No aparece en los Evangelios.
 berito|Beirut|Ciudad romana de la costa fenicia. No aparece en los Evangelios.
 pelusio||Ciudad de entrada a Egipto por el camino de la costa.
 rafia|Rafah|Pueblo en el camino de la costa entre Gaza y Egipto.

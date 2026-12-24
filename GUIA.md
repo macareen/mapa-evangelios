@@ -36,6 +36,7 @@ Si no te sale, no importa: podés entrar siempre desde el enlace.
 ⭐ *Guardar:* cuando un lugar te gusta, tocá *Guardar*. Después lo encontrás en *Mis lugares*.
 🗺️ *Entonces / Hoy:* cambia entre el mapa de la época de Jesús y el de ahora.
 ➕➖ Para ver más de cerca o más de lejos.
+🔠 *Tamaño de la letra:* está abajo de todo en la primera pantalla. Podés elegir Normal, Grande o Muy grande.
 ⬅️ La flechita de arriba te lleva para atrás.
 
 Tocá todo lo que quieras, que no se rompe nada 😊

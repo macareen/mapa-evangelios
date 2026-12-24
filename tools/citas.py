@@ -4,11 +4,11 @@ OpenBible follows the English numbering, so every reference is confirmed by find
 Spanish name in the text, moving to a nearby verse when the numbering differs. The text itself
 is copyrighted: only the references are written out."""
 import sys,os,re,json,html,collections,unicodedata,difflib
-from text import openbible,nombres,propios
+from text import openbible,nombres,propios,rows
 anc,T=sys.argv[1:3];ob=openbible(anc)
 COMB={'Obad+Jonah':('Obad','Jonah'),'Titus+Phlm':('Titus','Phlm'),'Jude+Rev':('Jude','Rev')}
 def leer(f):
-    t=open(os.path.join(T,f),encoding='latin1').read();i=t.find('Capitulo>');t=t[i:] if i>=0 else t
+    t=open(os.path.join(T,f),encoding='latin1').read();i=t.find('class=Capitulo');t=t[max(i,0):]
     o={};v=0
     for a,p in re.findall(r'<p class=(\w+)[^>]*>(.*?)</p>',t,re.S|re.I):
         if a.lower()!='msonormal': continue
@@ -21,11 +21,15 @@ def poner(b,c,f):
     if os.path.exists(os.path.join(T,f)): B.setdefault(b,{})[c]=leer(f)
 for k,g in json.load(open(os.path.join(T,'books.json'))):
     if k in COMB:
-        # The first book of each pair has one chapter, or ends where the numbering restarts.
-        n=0;b=COMB[k][0];last=0
+        # Abdías and Judas have one unnumbered chapter (0) and the next book starts at 1; elsewhere the
+        # first book ends where the numbering restarts.
+        n=0;last=0
         for c,f in g:
-            if c<=last and c: b=COMB[k][1]
-            if c: poner(b,c,f);last=c
+            if last and c<=last or c and g[0][0]==0: n=1
+            poner(COMB[k][n],c or 1,f);last=c
+    elif k=='EpJ':
+        # The letter of Jeremías has one unnumbered chapter; the Greek parts of Daniel follow it.
+        for c,f in g: poner('DanG' if c else k,c or 1,f)
     else:
         for c,f in g:
             if c: poner(k,c,f)
@@ -56,13 +60,15 @@ if __name__=='__main__':
             for m in p.finditer(low):
                 # "la puerta de Efraím": the kind of place may be printed in lower case.
                 if l[m.start()].isupper() or ' ' in x and any(c.isupper() for c in l[m.start():m.end()]): return x,t[m.start():m.end()]
+    # Common words and people that look like a place name.
+    OTRAS={'Jesús','Gabriel','Visión','Señor','Sión','Asiria','Irías','Camón','Anaías','Simeón','Ará'}
     def parecido(i,k):
         if k not in L: return
         w=re.findall(r'\w+',L[k][0]);best=(0,'','')
         for n in(1,2,3):
             for a in range(len(w)-n+1):
                 g=' '.join(w[a:a+n])
-                if not g[0].isupper() or not w[a+n-1][0].isupper(): continue
+                if g in OTRAS or not g[0].isupper() or not w[a+n-1][0].isupper(): continue
                 for x,_ in PT[i]:
                     s=difflib.SequenceMatcher(None,llano(x).lower().replace(' ',''),llano(g).lower().replace(' ','')).ratio()
                     if s>best[0]: best=(s,x,g)
@@ -86,6 +92,30 @@ if __name__=='__main__':
                     h=parecido(i,q)
                     if h: refs[i][q]=1;como[i,h[1]]['~'+h[2]]+=1;break
                 else: miss[i].append((b,c,v))
+    # OpenBible has no references for these books: look for every name in them. A name shared by
+    # several places goes to the one that is known only from these books, then to the main one.
+    SIN=('Jdt','Tob','1Macc','2Macc','EsG','DanG','Bar','EpJ','Sir','Wis')
+    rango=lambda i:0 if 'otro' in P[i] else 1 if 'nuevo' not in P[i] else 2
+    NO={(r[0],x) for r in rows('citas-no.txt') for x in r[1].split(';')};DE={r[0][1:]:r[1] for r in rows('citas-no.txt') if r[0][0]=='='};dueño={}
+    for i,p in P.items():
+        for x in variantes([p['n']]+p['o']): dueño.setdefault(llano(x).lower(),[]).append(i)
+    # Longest names first, so that "Bet Jorón" is not also read as "Jorón".
+    V=sorted(((x,re.compile(r'(?<!\w)'+re.escape(x)+r'(?!\w)')) for x in dueño),key=lambda t:-len(t[0]))
+    dudas=collections.defaultdict(list)
+    for k,(t,l) in L.items():
+        if k[0] not in SIN: continue
+        low=l.lower();usado=set()
+        for x,p in V:
+            if x not in low: continue
+            for m in p.finditer(low):
+                if not l[m.start()].isupper() or usado&set(range(*m.span())): continue
+                usado|=set(range(*m.span()))
+                D=[i for i in dueño[x] if not {(i,'*'),(i,k[0]),(i,'%s %d:%d'%k),(x,'*'),(x,k[0]),(x,'%s %d:%d'%k)}&NO]
+                D=[DE[x]] if x in DE and D else sorted(dict.fromkeys(D),key=rango)
+                if not D: continue
+                if len(D)>1 and rango(D[0])==rango(D[1]): dudas[x].append(('%s %d:%d'%k,D));continue
+                refs[D[0]][k]=1;como[D[0],x][t[m.start():m.end()]]+=1
+    json.dump(dudas,open('citas_dudas.json','w',encoding='utf-8'),ensure_ascii=False)
     O=list(B)
     for i in P:
         l=[(k,'') for k in refs.get(i,())] or [(k,'?') for k in dict.fromkeys(miss.get(i,()))]
