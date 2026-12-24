@@ -43,6 +43,8 @@ Las lecturas del día llegan hasta el 31/12/2027. Para seguir hay que bajar el a
 ## Accesibilidad
 Cada pantalla se revisa con axe-core (dequelabs/axe-core, MPL-2.0), con letra normal y muy grande, a 360 px de ancho. axe-core no se publica con la app. El mapa no se recorre con teclado: todos los lugares están también en "Buscar lugar".
 
+El ícono sale de `python tools/icono.py > icono.svg`; los PNG de `web/` son capturas de ese SVG a 512 y 192 px.
+
 ## Autoría
 © 2026 macareen. Se puede usar, copiar y adaptar, nombrando a quien la hizo: el código con licencia MIT (`LICENSE`), los textos y dibujos propios con CC BY 4.0 (`LICENSE-TEXTOS.md`). Los datos de las fuentes conservan sus licencias.
 
