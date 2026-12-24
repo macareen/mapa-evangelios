@@ -1,0 +1,50 @@
+# id | nombre | tipo (p punto, r región, a agua) | lon,lat o id de OpenBible | seguridad (s segura, d discutida, m muy dudosa, r región) | dónde queda hoy | nota
+naz|Nazaret|p|Nazareth|s|Nazaret, en el norte de Israel|
+bel|Belén|p|Bethlehem 1|s|Belén, en Cisjordania (Palestina)|
+jer|Jerusalén|p|Jerusalem|s|Jerusalén, Ciudad Vieja|
+templo|Templo de Jerusalén|p|Holy Place 2|s|Explanada de las Mezquitas, en Jerusalén|
+caf|Cafarnaún|p|Capernaum|s|Ruinas a orillas del lago, en el norte de Israel|
+lago|Mar de Galilea|a|Sea of Galilee|s|Lago Kinéret, en el norte de Israel|También se llama lago de Genesaret o mar de Tiberíades.
+gal|Galilea|r|35.35,32.85|r|Norte de Israel|
+sam|Samaría|r|Samaria 2|r|Norte de Cisjordania|
+judea|Judea|r|35.05,31.55|r|Sur de Cisjordania y centro de Israel|
+perea|Judea, al otro lado del Jordán|r|35.64,31.95|r|Oeste de Jordania|
+cam|En camino a Jerusalén|r|35.53,32.15|r|Entre Galilea y Jerusalén|Lucas cuenta que Jesús iba hacia Jerusalén, pero casi no nombra lugares en estos capítulos.
+desierto|Desierto de Judea|r|35.42,31.80|r|Este de Cisjordania, cerca de Jericó|El Evangelio solo dice "el desierto". La tradición señala un monte junto a Jericó.
+jordan|Río Jordán|a|35.5503,31.8371|d|Frontera entre Jordania y Cisjordania|El lugar exacto del bautismo es discutido. Se muestra el más tradicional.
+betj|Betania, al otro lado del Jordán|p|Bethany 2|d|Al-Maghtas, en Jordania|
+egi|Egipto|r|Egypt|r|Norte de Egipto|
+bien|Monte de las Bienaventuranzas|p|35.5558,32.8808|d|Colina cerca de Cafarnaún, en Israel|El Evangelio no nombra el monte. Este lugar viene de la tradición.
+gad|Región de los gadarenos o gerasenos|p|35.6500,32.8262|d|Kursi, en la orilla este del lago|Mateo nombra Gadara; Marcos y Lucas, Gerasa. Las dos quedan más lejos del lago, así que se muestra el lugar tradicional en la orilla.
+maq|Maqueronte|p|35.6241,31.5672|s|Ruinas de Mukawir, en Jordania|El Evangelio no dice dónde murió Juan. El historiador Flavio Josefo nombra esta fortaleza.
+bet|Betsaida|p|Bethsaida 1|d|Al norte del lago; hay más de un sitio posible|La tradición recuerda la multiplicación de los panes en Tabga, en la orilla de enfrente.
+gen|Genesaret|p|Gennesaret|s|Llanura de Ginosar, junto al lago|
+tiro|Tiro|p|Tyre|s|Tiro (Sur), en el Líbano|
+sidon|Sidón|p|Sidon|s|Sidón (Saida), en el Líbano|
+mag|Magadán o Dalmanuta|p|Magadan|d|Probablemente Magdala, junto al lago|
+ces|Cesarea de Filipo|p|Caesarea Philippi|s|Banias, al pie del monte Hermón|
+tabor|Monte Tabor|p|35.3906,32.6872|d|Monte Tabor, en el norte de Israel|El Evangelio solo dice "un monte elevado". Otros piensan en el monte Hermón.
+jerico|Jericó|p|Jericho 2|s|Jericó, en Cisjordania (Palestina)|
+betf|Betfagé|p|Bethphage|d|Monte de los Olivos, en Jerusalén|
+betania|Betania|p|Bethany 1|s|Al-Eizariya, junto a Jerusalén|
+olivos|Monte de los Olivos|p|Mount of Olives|s|Monte de los Olivos, en Jerusalén|
+get|Getsemaní|p|Gethsemane|s|Al pie del monte de los Olivos|
+cen|Cenáculo|p|35.2291,31.7717|d|Monte Sión, en Jerusalén|El Evangelio habla de una sala en Jerusalén. Este lugar viene de la tradición.
+akel|Campo de Sangre|p|Akeldama|d|Valle de Hinón, en Jerusalén|
+gab|Pretorio de Pilato|p|Gabbatha|d|Ciudad Vieja de Jerusalén|Muchos lo ubican en el palacio de Herodes; el Vía Crucis parte de otro lugar, la fortaleza Antonia.
+golg|Gólgota y sepulcro|p|35.2297,31.7785|d|Basílica del Santo Sepulcro, en Jerusalén|Es el lugar de la tradición más antigua. Hay quienes proponen otro, la Tumba del Jardín.
+decap|Decápolis|r|Decapolis|r|Noroeste de Jordania y sur de Siria|
+ain|Ain Karem|p|35.1620,31.7675|d|Ain Karem, barrio de Jerusalén|Lucas solo dice "un pueblo de la montaña de Judá". Este lugar viene de la tradición.
+naim|Naím|p|Nain|s|Nein, en el norte de Israel|
+adu|Camino de Jerusalén a Jericó|p|35.3600,31.8170|d|Ma'ale Adumim, en Cisjordania|Es una parábola. Se muestra el camino que nombra Jesús.
+emaus|Emaús|p|35.1370,31.8400|m|Lugar desconocido; se muestra El Qubeiba|Hay varios lugares posibles. Mirá el viaje para compararlos.
+cana|Caná|p|Cana|d|Khirbet Qana, en el norte de Israel|Los peregrinos visitan Kafr Kanna, más cerca de Nazaret.
+enon|Ainón, cerca de Salím|p|Aenon|m|Lugar desconocido, quizás en el valle del Jordán|Juan empieza en Judea y luego nombra Ainón.
+sicar|Sicar y el pozo de Jacob|p|Sychar|d|Nablus, en Cisjordania (Palestina)|
+betesda|Piscina de Betsata|p|Bethesda|s|Junto a la iglesia de Santa Ana, en Jerusalén|
+siloe|Piscina de Siloé|p|Siloam|s|Ciudad de David, en Jerusalén|
+efr|Efraím|p|Ephraim 2|s|Taibeh, en Cisjordania|
+tabgha|Tabga|p|35.5490,32.8733|d|Orilla noroeste del lago|El Evangelio dice que fue junto al mar de Tiberíades. El punto exacto viene de la tradición.
+coroz|Corozaín|p|Chorazin|s|Ruinas al norte del lago|
+tib|Tiberíades|p|Tiberias|s|Tiberíades, en Israel|
+arim|Arimatea|p|Arimathea|m|Lugar desconocido|

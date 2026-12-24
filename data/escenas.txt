@@ -1,0 +1,299 @@
+# libro capítulo:versículo | lugar | certeza | título
+# certeza: D el texto lo dice, I se deduce del relato, T tradición, X el texto no lo dice
+Mt 1:1||X|Los antepasados de Jesús
+Mt 1:18|naz|I|El ángel habla a José
+Mt 2:1|jer|D|Los magos llegan a Jerusalén
+Mt 2:9|bel|D|Los magos adoran al Niño
+Mt 2:13|egi|D|La huida a Egipto
+Mt 2:16|bel|D|La matanza de los inocentes
+Mt 2:19|naz|D|El regreso a Nazaret
+Mt 3:1|jordan|D|La predicación de Juan el Bautista
+Mt 3:13|jordan|D|El bautismo de Jesús
+Mt 4:1|desierto|T|Las tentaciones en el desierto
+Mt 4:12|caf|D|Jesús se instala en Cafarnaún
+Mt 4:18|lago|D|Los primeros discípulos
+Mt 4:23|gal|D|Jesús recorre la Galilea
+Mt 5:1|bien|T|Las Bienaventuranzas
+Mt 5:13|bien|T|El Sermón de la montaña
+Mt 6:5|bien|T|El Padrenuestro
+Mt 6:16|bien|T|El Sermón de la montaña
+Mt 7:24|bien|T|La casa sobre la roca
+Mt 8:1|caf|I|La curación de un leproso
+Mt 8:5|caf|D|El centurión de Cafarnaún
+Mt 8:14|caf|I|La suegra de Pedro
+Mt 8:18|caf|I|Los que quieren seguir a Jesús
+Mt 8:23|lago|I|La tempestad calmada
+Mt 8:28|gad|D|Los endemoniados de Gadara
+Mt 9:1|caf|I|La curación de un paralítico
+Mt 9:9|caf|I|El llamado de Mateo
+Mt 9:18|caf|I|La hija de un jefe y la mujer enferma
+Mt 9:27|caf|I|Los dos ciegos y el mudo
+Mt 9:35|gal|I|Jesús recorre pueblos y ciudades
+Mt 10:1|gal|I|La misión de los Doce
+Mt 11:1|gal|I|La pregunta de Juan el Bautista
+Mt 11:20|caf|I|Reproche a Corozaín, Betsaida y Cafarnaún
+Mt 11:25|gal|I|Vengan a mí los que están afligidos
+Mt 12:1|gal|I|Las espigas arrancadas en sábado
+Mt 12:9|gal|I|El hombre de la mano paralizada
+Mt 12:22|gal|I|Jesús y Belzebul
+Mt 12:46|gal|I|La verdadera familia de Jesús
+Mt 13:1|lago|D|Las parábolas junto al lago
+Mt 13:36|caf|I|Jesús explica las parábolas en la casa
+Mt 13:53|naz|I|Jesús no es recibido en su pueblo
+Mt 14:1|maq|T|La muerte de Juan el Bautista
+Mt 14:13|bet|I|La multiplicación de los panes
+Mt 14:22|lago|I|Jesús camina sobre el agua
+Mt 14:34|gen|D|Curaciones en Genesaret
+Mt 15:1|gen|I|Discusión sobre las tradiciones
+Mt 15:21|tiro|D|La mujer cananea
+Mt 15:29|lago|D|Segunda multiplicación de los panes
+Mt 15:39|mag|D|Jesús va a Magadán
+Mt 16:1|mag|I|Piden un signo del cielo
+Mt 16:5|lago|I|La levadura de los fariseos
+Mt 16:13|ces|D|La profesión de fe de Pedro
+Mt 16:21|ces|I|Primer anuncio de la Pasión
+Mt 17:1|tabor|T|La Transfiguración
+Mt 17:14|tabor|T|La curación de un muchacho
+Mt 17:22|gal|D|Segundo anuncio de la Pasión
+Mt 17:24|caf|D|El impuesto del Templo
+Mt 18:1|caf|I|El más grande en el Reino
+Mt 18:12|caf|I|La oveja perdida
+Mt 18:21|caf|I|El servidor que no perdona
+Mt 19:1|perea|D|Enseñanza sobre el matrimonio
+Mt 19:13|perea|I|Jesús y los niños; el joven rico
+Mt 20:1|perea|I|Los obreros de la viña
+Mt 20:17|jerico|I|Subiendo a Jerusalén
+Mt 20:29|jerico|D|Los dos ciegos de Jericó
+Mt 21:1|betf|D|La entrada en Jerusalén
+Mt 21:12|templo|D|Los vendedores del Templo
+Mt 21:17|betania|D|Jesús pasa la noche en Betania
+Mt 21:18|olivos|I|La higuera seca
+Mt 21:23|templo|D|Parábolas en el Templo
+Mt 22:1|templo|I|El banquete de bodas
+Mt 22:15|templo|I|Preguntas a Jesús en el Templo
+Mt 23:1|templo|I|Palabras a escribas y fariseos
+Mt 24:1|olivos|D|El discurso sobre el fin
+Mt 25:1|olivos|I|Las diez jóvenes y los talentos
+Mt 25:31|olivos|I|El Juicio final
+Mt 26:1|jer|I|El complot contra Jesús
+Mt 26:6|betania|D|La unción en Betania
+Mt 26:14|jer|I|La traición de Judas
+Mt 26:17|cen|T|La Última Cena
+Mt 26:30|olivos|D|Camino al monte de los Olivos
+Mt 26:36|get|D|La oración en Getsemaní
+Mt 26:57|jer|I|Jesús ante el Sanedrín
+Mt 26:69|jer|I|Las negaciones de Pedro
+Mt 27:1|jer|I|Jesús es llevado a Pilato
+Mt 27:3|akel|D|La muerte de Judas
+Mt 27:11|gab|I|Jesús ante Pilato
+Mt 27:32|golg|D|La crucifixión
+Mt 27:57|golg|I|La sepultura de Jesús
+Mt 28:1|golg|I|La Resurrección
+Mt 28:16|gal|D|La misión de los discípulos
+Mc 1:1|jordan|D|Juan bautiza a Jesús
+Mc 1:12|desierto|T|Las tentaciones en el desierto
+Mc 1:14|gal|D|Jesús empieza a predicar
+Mc 1:16|lago|D|Los primeros discípulos
+Mc 1:21|caf|D|Un sábado en Cafarnaún
+Mc 1:35|gal|D|Jesús recorre la Galilea
+Mc 1:40|gal|I|La curación de un leproso
+Mc 2:1|caf|D|La curación de un paralítico
+Mc 2:13|caf|I|El llamado de Leví
+Mc 2:18|gal|I|Discusión sobre el ayuno
+Mc 2:23|gal|I|Las espigas arrancadas en sábado
+Mc 3:1|gal|I|El hombre de la mano paralizada
+Mc 3:7|lago|D|La multitud junto al lago
+Mc 3:13|gal|I|La elección de los Doce
+Mc 3:20|gal|I|La verdadera familia de Jesús
+Mc 4:1|lago|D|Las parábolas junto al lago
+Mc 4:35|lago|I|La tempestad calmada
+Mc 5:1|gad|D|El endemoniado de Gerasa
+Mc 5:21|caf|I|La hija de Jairo y la mujer enferma
+Mc 6:1|naz|I|Jesús no es recibido en su pueblo
+Mc 6:7|gal|I|La misión de los Doce
+Mc 6:14|maq|T|La muerte de Juan el Bautista
+Mc 6:30|bet|I|La multiplicación de los panes
+Mc 6:45|lago|D|Jesús camina sobre el agua
+Mc 6:53|gen|D|Curaciones en Genesaret
+Mc 7:1|gen|I|Discusión sobre las tradiciones
+Mc 7:24|tiro|D|La mujer sirofenicia
+Mc 7:31|decap|D|La curación de un sordomudo
+Mc 8:1|decap|I|Segunda multiplicación de los panes
+Mc 8:10|mag|D|Jesús va a Dalmanuta
+Mc 8:13|lago|I|La levadura de los fariseos
+Mc 8:22|bet|D|El ciego de Betsaida
+Mc 8:27|ces|D|La profesión de fe de Pedro
+Mc 9:2|tabor|T|La Transfiguración
+Mc 9:14|tabor|T|La curación de un muchacho
+Mc 9:30|gal|D|Segundo anuncio de la Pasión
+Mc 9:33|caf|D|Quién es el más grande
+Mc 10:1|perea|D|Enseñanza sobre el matrimonio
+Mc 10:13|perea|I|Jesús y los niños; el hombre rico
+Mc 10:32|jerico|I|Subiendo a Jerusalén
+Mc 10:46|jerico|D|El ciego Bartimeo
+Mc 11:1|betf|D|La entrada en Jerusalén
+Mc 11:12|olivos|I|La higuera
+Mc 11:15|templo|D|Los vendedores del Templo
+Mc 11:20|olivos|I|La higuera seca y la oración
+Mc 11:27|templo|D|La autoridad de Jesús
+Mc 12:1|templo|I|Los viñadores homicidas
+Mc 12:13|templo|I|Preguntas a Jesús en el Templo
+Mc 12:41|templo|D|La ofrenda de la viuda
+Mc 13:1|olivos|D|El discurso sobre el fin
+Mc 14:1|jer|I|El complot contra Jesús
+Mc 14:3|betania|D|La unción en Betania
+Mc 14:10|jer|I|La traición de Judas
+Mc 14:12|cen|T|La Última Cena
+Mc 14:26|olivos|D|Camino al monte de los Olivos
+Mc 14:32|get|D|La oración en Getsemaní
+Mc 14:53|jer|I|Jesús ante el Sanedrín
+Mc 14:66|jer|I|Las negaciones de Pedro
+Mc 15:1|gab|I|Jesús ante Pilato
+Mc 15:21|golg|D|La crucifixión
+Mc 15:42|golg|I|La sepultura de Jesús
+Mc 16:1|golg|I|La Resurrección
+Mc 16:9|jer|I|Las apariciones de Jesús
+Mc 16:15||X|La misión y la Ascensión
+Lc 1:1||X|Prólogo de san Lucas
+Lc 1:5|templo|D|El anuncio a Zacarías
+Lc 1:26|naz|D|La Anunciación a María
+Lc 1:39|ain|T|María visita a Isabel
+Lc 1:57|ain|T|El nacimiento de Juan el Bautista
+Lc 1:67|ain|T|El cántico de Zacarías
+Lc 2:1|bel|D|El nacimiento de Jesús
+Lc 2:8|bel|D|Los pastores
+Lc 2:21|bel|I|Le ponen el nombre de Jesús
+Lc 2:22|templo|D|La presentación en el Templo
+Lc 2:39|naz|D|La infancia en Nazaret
+Lc 2:41|templo|D|El Niño entre los doctores
+Lc 2:51|naz|D|Jesús crece en Nazaret
+Lc 3:1|jordan|D|La predicación de Juan el Bautista
+Lc 3:21|jordan|I|El bautismo de Jesús
+Lc 3:23||X|Los antepasados de Jesús
+Lc 4:1|desierto|T|Las tentaciones en el desierto
+Lc 4:14|gal|D|Jesús vuelve a Galilea
+Lc 4:16|naz|D|Jesús en la sinagoga de Nazaret
+Lc 4:31|caf|D|Un sábado en Cafarnaún
+Lc 4:42|caf|I|Jesús sale a predicar
+Lc 5:1|lago|D|La pesca milagrosa
+Lc 5:12|gal|I|La curación de un leproso
+Lc 5:17|caf|I|La curación de un paralítico
+Lc 5:27|caf|I|El llamado de Leví
+Lc 6:1|gal|I|Las espigas arrancadas en sábado
+Lc 6:6|gal|I|El hombre de la mano paralizada
+Lc 6:12|gal|I|La elección de los Doce
+Lc 6:17|bien|T|Las Bienaventuranzas
+Lc 6:27|bien|T|El amor a los enemigos
+Lc 7:1|caf|D|El centurión de Cafarnaún
+Lc 7:11|naim|D|El hijo de la viuda de Naím
+Lc 7:18|gal|I|La pregunta de Juan el Bautista
+Lc 7:36|gal|I|La pecadora perdonada
+Lc 8:1|gal|I|Las mujeres que acompañan a Jesús
+Lc 8:4|gal|I|La parábola del sembrador
+Lc 8:22|lago|I|La tempestad calmada
+Lc 8:26|gad|D|El endemoniado de Gerasa
+Lc 8:40|caf|I|La hija de Jairo y la mujer enferma
+Lc 9:1|gal|I|La misión de los Doce
+Lc 9:10|bet|D|La multiplicación de los panes
+Lc 9:18|ces|I|La profesión de fe de Pedro
+Lc 9:28|tabor|T|La Transfiguración
+Lc 9:37|tabor|T|La curación de un muchacho
+Lc 9:43|gal|I|Segundo anuncio de la Pasión
+Lc 9:51|sam|D|Jesús emprende el camino a Jerusalén
+Lc 10:1|cam|I|La misión de los setenta y dos
+Lc 10:25|adu|D|El buen samaritano
+Lc 10:38|betania|I|Marta y María
+Lc 11:1|olivos|T|El Padrenuestro
+Lc 11:14|cam|I|Jesús y Belzebul
+Lc 11:37|cam|I|Palabras a los fariseos
+Lc 12:1|cam|I|Enseñanzas en el camino
+Lc 12:13|cam|I|El rico insensato
+Lc 12:22|cam|I|Los lirios del campo
+Lc 12:35|cam|I|Los servidores que esperan
+Lc 13:1|cam|I|La higuera que no da frutos
+Lc 13:10|cam|I|La mujer encorvada
+Lc 13:18|cam|I|El grano de mostaza y la levadura
+Lc 13:22|cam|I|La puerta estrecha
+Lc 13:31|cam|I|Lamento por Jerusalén
+Lc 14:1|cam|I|En casa de un fariseo
+Lc 14:15|cam|I|El gran banquete
+Lc 14:25|cam|I|Seguir a Jesús
+Lc 15:1|cam|I|La oveja y la moneda perdidas
+Lc 15:11|cam|I|El hijo pródigo
+Lc 16:1|cam|I|El administrador astuto
+Lc 16:19|cam|I|El rico y Lázaro
+Lc 17:1|cam|I|El perdón y la fe
+Lc 17:11|sam|D|Los diez leprosos
+Lc 17:20|cam|I|La venida del Reino
+Lc 18:1|cam|I|La viuda insistente
+Lc 18:9|cam|I|El fariseo y el publicano
+Lc 18:15|cam|I|Jesús y los niños; el hombre rico
+Lc 18:31|jerico|I|Subiendo a Jerusalén
+Lc 18:35|jerico|D|El ciego de Jericó
+Lc 19:1|jerico|D|Zaqueo
+Lc 19:11|jerico|I|La parábola de las monedas
+Lc 19:28|betf|D|La entrada en Jerusalén
+Lc 19:41|olivos|I|Jesús llora por Jerusalén
+Lc 19:45|templo|D|Los vendedores del Templo
+Lc 20:1|templo|D|Preguntas a Jesús en el Templo
+Lc 21:1|templo|D|La ofrenda de la viuda
+Lc 21:5|templo|D|El discurso sobre el fin
+Lc 21:37|olivos|D|Las noches en el monte de los Olivos
+Lc 22:1|jer|I|La traición de Judas
+Lc 22:7|cen|T|La Última Cena
+Lc 22:39|get|I|La oración en el monte de los Olivos
+Lc 22:54|jer|I|Las negaciones de Pedro
+Lc 22:63|jer|I|Jesús ante el Sanedrín
+Lc 23:1|gab|I|Jesús ante Pilato
+Lc 23:6|jer|D|Jesús ante Herodes
+Lc 23:13|gab|I|Jesús es condenado
+Lc 23:26|golg|D|La crucifixión
+Lc 23:50|golg|I|La sepultura de Jesús
+Lc 24:1|golg|I|La Resurrección
+Lc 24:13|emaus|D|Los discípulos de Emaús
+Lc 24:33|cen|T|Jesús se aparece a los discípulos
+Lc 24:50|betania|D|La Ascensión
+Jn 1:1||X|La Palabra se hizo carne
+Jn 1:19|betj|D|El testimonio de Juan el Bautista
+Jn 1:35|betj|I|Los primeros discípulos
+Jn 1:43|gal|D|Felipe y Natanael
+Jn 2:1|cana|D|Las bodas de Caná
+Jn 2:12|caf|D|Unos días en Cafarnaún
+Jn 2:13|templo|D|Los vendedores del Templo
+Jn 3:1|jer|I|El encuentro con Nicodemo
+Jn 3:22|enon|D|El último testimonio de Juan
+Jn 4:1|sicar|D|Jesús y la samaritana
+Jn 4:43|cana|D|El hijo del funcionario
+Jn 5:1|betesda|D|El paralítico de la piscina
+Jn 5:19|templo|I|El Padre y el Hijo
+Jn 6:1|bet|I|La multiplicación de los panes
+Jn 6:16|lago|D|Jesús camina sobre el agua
+Jn 6:22|caf|D|El Pan de Vida
+Jn 7:1|gal|D|Jesús se queda en Galilea
+Jn 7:10|templo|D|Jesús en la fiesta de las Chozas
+Jn 8:1|templo|D|La mujer adúltera
+Jn 8:12|templo|D|La luz del mundo
+Jn 9:1|siloe|D|El ciego de nacimiento
+Jn 10:1|jer|I|El buen Pastor
+Jn 10:22|templo|D|Jesús en la fiesta de la Dedicación
+Jn 10:40|betj|D|Jesús al otro lado del Jordán
+Jn 11:1|betania|D|La resurrección de Lázaro
+Jn 11:45|jer|I|El Sanedrín decide matar a Jesús
+Jn 11:54|efr|D|Jesús se retira a Efraím
+Jn 12:1|betania|D|La unción en Betania
+Jn 12:12|jer|D|La entrada en Jerusalén
+Jn 12:20|jer|I|El grano de trigo
+Jn 13:1|cen|T|El lavado de los pies
+Jn 14:1|cen|T|Yo soy el Camino, la Verdad y la Vida
+Jn 15:1|cen|T|La vid verdadera
+Jn 16:1|cen|T|La promesa del Espíritu
+Jn 17:1|cen|T|La oración de Jesús por los suyos
+Jn 18:1|get|I|El arresto de Jesús
+Jn 18:12|jer|I|Jesús ante Anás y Caifás
+Jn 18:28|gab|D|Jesús ante Pilato
+Jn 19:17|golg|D|La crucifixión
+Jn 19:38|golg|D|La sepultura de Jesús
+Jn 20:1|golg|I|La Resurrección
+Jn 20:19|cen|T|Jesús se aparece a los discípulos
+Jn 20:30||X|Para qué fue escrito este Evangelio
+Jn 21:1|tabgha|T|La pesca junto al mar de Tiberíades

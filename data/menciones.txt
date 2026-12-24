@@ -1,0 +1,56 @@
+Abilene|Abilene
+Arimathea|Arimatea
+Babylon 1|Babilonia
+Bethany 1|Betania
+Bethany 2|Betania, al otro lado del Jordán
+Bethesda|Betsata
+Bethlehem 1|Belén
+Bethphage|Betfagé
+Bethsaida 1|Betsaida
+Bethsaida 2|Betsaida
+Caesarea Philippi|Cesarea de Filipo
+Cana|Caná
+Canaan|Canaán
+Capernaum|Cafarnaún
+Chorazin|Corozaín
+Cyrene|Cirene
+Dalmanutha|Dalmanuta
+Decapolis|Decápolis
+Egypt|Egipto
+Emmaus|Emaús
+Ephraim 2|Efraím
+Aenon|Ainón
+Gadara|Gadara
+Galilee 1|Galilea
+Gennesaret|Genesaret
+Gerasa|Gerasa
+Gethsemane|Getsemaní
+Golgotha|Gólgota
+Gomorrah|Gomorra
+Idumea|Idumea
+Ituraea|Iturea
+Jericho 2|Jericó
+Jerusalem|Jerusalén
+Jordan|Río Jordán
+Judea 1|Judea
+Kidron|Torrente Cedrón
+Magadan|Magadán
+Mount of Olives|Monte de los Olivos
+Nain|Naím
+Nazareth|Nazaret
+Nineveh|Nínive
+Phoenicia|Fenicia
+Ramah 1|Ramá
+Salim|Salím
+Samaria 2|Samaría
+Sea of Galilee|Mar de Galilea
+Sidon|Sidón
+Siloam|Siloé
+Sodom|Sodoma
+Sychar|Sicar
+Syria 2|Siria
+Tiberias|Tiberíades
+Trachonitis|Traconítida
+Tyre|Tiro
+Zarephath|Sarepta
+Zion|Sión

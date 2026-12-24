@@ -1,0 +1,27 @@
+# Mapa de los Evangelios
+
+App web en español que muestra dónde pasa cada pasaje de los cuatro Evangelios, en el mapa de entonces y en el de hoy, con ocho viajes. Es estática (`web/`), sin dependencias, y funciona sin conexión después de la primera visita.
+
+## Verla
+`python -m http.server 8099 --directory web`
+
+## Datos
+- `data/escenas.txt`: cada escena, su lugar y cómo se sabe (D lo dice el texto, I se deduce, T tradición, X sin lugar).
+- `data/lugares.txt`: coordenadas, certeza (s segura, d discutida, m muy dudosa, r región) y dónde queda hoy.
+- `data/viajes.json`, `data/menciones.txt`, `data/lecturas-propias.json`.
+
+Para cambiar un título, un lugar o una nota: editar `data/` y volver a correr `tools/build_data.py`.
+
+## Reconstruir (numpy y Pillow)
+1. `python tools/build_map.py RAW` (teselas Terrarium zoom 9 en `RAW/tiles`, Natural Earth 10m en `RAW/ne`)
+2. `python tools/build_routes.py RAW itinere.gpkg ancient.jsonl`
+3. `python tools/build_data.py RAW ancient.jsonl` (lecturas en `RAW/lect/AAAA-MM-DD.json`)
+
+Las lecturas del día llegan hasta el 31/12/2027. Para seguir hay que bajar el año nuevo y repetir el paso 3. Siguen el calendario de Estados Unidos.
+
+## Fuentes
+OpenBible.info Bible Geocoding (CC BY 4.0, con datos de OpenStreetMap, ODbL); Itiner-e (CC BY 4.0, zenodo.org/records/17122148); Natural Earth; Terrain Tiles de Mapzen; Catholic Readings API (MIT); Alegreya Sans (OFL). El texto bíblico no se incluye: se enlaza a vatican.va.
+
+## Publicar
+La página está en https://macareen.github.io/mapa-evangelios/ (rama `gh-pages`, que es una copia de `web/`). Después de un commit en `main`:
+`git push && git subtree push --prefix web origin gh-pages`
