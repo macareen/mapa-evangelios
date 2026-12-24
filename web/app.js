@@ -2,6 +2,10 @@
 const D = window.DATA, $ = (q) => document.querySelector(q), svg = $('#svg'), panel = $('#panel');
 const NOMBRE = { Mt: 'Mateo', Mc: 'Marcos', Lc: 'Lucas', Jn: 'Juan' }, LIBROS = Object.keys(NOMBRE);
 const TEXTO = 'https://www.vatican.va/archive/ESL0506/_INDEX.HTM';
+// Each chapter has its own page there, numbered in base 36 without gaps from Matthew 1 to John 21.
+const pagina = (b, c) => `https://www.vatican.va/archive/ESL0506/_${(parseInt('PUB', 36) + LIBROS.slice(0, LIBROS.indexOf(b)).reduce((n, x) => n + D.versiculos[x].length, 0) + c - 1).toString(36).toUpperCase()}.HTM`;
+// The mark of a verse opens the page on it; the few verses without one open on the verse before.
+const enTexto = (b, c, v) => { const m = D.anclas[`${b} ${c}`].split(' ').slice(0, v).findLast((x) => x !== '-'); return pagina(b, c) + (m ? `#${m}` : ''); };
 const quieto = matchMedia('(prefers-reduced-motion: reduce)');
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const larga = (r) => r.replace(/^\w+/, (b) => NOMBRE[b]);
@@ -245,7 +249,7 @@ function mostrar(html, clase, titulo) {
   sinLupa();
   document.body.className = clase || '';
   panel.innerHTML = html;
-  if (!clase) (panel.querySelector('.acciones') || panel).insertAdjacentHTML('beforeend', '<a href="#">Ir al inicio</a>');
+  if (!clase) ([...panel.querySelectorAll('.acciones')].at(-1) || panel).insertAdjacentHTML('beforeend', '<a href="#">Ir al inicio</a>');
   panel.scrollTop = 0;
   svg.setAttribute('aria-label', `Mapa. ${$('#panel h1').textContent}`);
   document.title = titulo ? `${titulo} · Mapa de los Evangelios` : 'Mapa de los Evangelios';
@@ -257,7 +261,7 @@ const AUTORIA = '© 2026 macareen. Es gratis: podés usarlo y compartirlo.';
 function inicio() {
   const f = new Date(), iso = hoyISO(f), ref = D.lecturas[iso], ult = leer('ultimo');
   const fecha = f.toLocaleDateString('es-AR', { weekday: 'long', day: 'numeric', month: 'long' }), u = ult && ult.match(/^(\w+)\.(\d+)\.(\d+)$/);
-  const seguir = u && NOMBRE[u[1]] ? `<a class="b" href="#leer/${ult}">Seguir en ${NOMBRE[u[1]]} ${u[2]}, ${u[3]}</a>` : '';
+  const seguir = u && NOMBRE[u[1]] ? `<a class="b" href="#leer/${ult}">Volver a ${NOMBRE[u[1]]} ${u[2]}, ${u[3]}</a>` : '';
   const pie = `<div class="dos"><a class="b m" href="#buscar">${icono('libro')}<span>Buscar versículo</span></a><a class="b m" href="#lugares">${icono('pin')}<span>Buscar lugar</span></a><a class="b m" href="#viajes">${icono('camino')}<span>Ver viajes</span></a><a class="b m guarda" href="#mis"><svg aria-hidden="true" viewBox="0 0 24 24"><polygon points="${estrella(12, 12.6, 10.5)}"/></svg><span>Mis lugares</span></a></div><p class="s">También podés tocar un lugar en el mapa.</p><div class="acciones"><a href="#comparar">Comparar los Evangelios</a><a href="#distancia">Medir distancia</a><a href="${TEXTO}" target="_blank" rel="noopener">Leer la Biblia en vatican.va</a><a href="#acerca">Acerca de este mapa</a></div>${eligeLetra()}<p class="s">${AUTORIA}</p>`;
   if (!ref) {
     mostrar(`<h1 tabindex="-1">¿Qué estás leyendo?</h1><p>No tengo la lectura de hoy. Buscá el pasaje en tu Biblia y te muestro dónde pasa.</p><a class="b" href="#calendario">Elegir otro día</a>${seguir}${pie}`, 'inicio');
@@ -315,16 +319,18 @@ function lectura(r) {
   const b = m[1], c = +m[2], v = +m[3], e = escenaDe(b, c, v), L = D.lugares[e.l], t = viajeDe(e), an = ESC[e.i - 1], si = ESC[e.i + 1];
   guardar('ultimo', `${b}.${c}.${v}`);
   const men = menciones(e), nav = (x, s) => x ? `<a class="b" href="${enlace(x)}">${s}</a>` : '<span class="b" aria-disabled="true"></span>';
-  const donde = L ? `<div class="lugar"><strong>${e.l === 'cam' ? esc(L.n) : `<a href="#lugar/${e.l}">${esc(L.n)}</a>`}</strong>Hoy: ${esc(L.hoy)}.</div>
-<div class="cert ${e.cert === 'D' ? '' : 'd'}"><i></i><span>${CERT[e.cert]}</span></div>
-<div class="cert ${L.s === 's' ? '' : 'd'}"><i></i><span>${SEG[L.s]}</span></div>${L.nota ? `<p class="s">${esc(L.nota)}</p>` : ''}`
+  const donde = L ? `<h2>${esc(L.n)}</h2>${L.txt ? `<p>${esc(L.txt)}</p>` : ''}<p><b>Hoy:</b> ${esc(L.hoy)}.</p>
+${e.l === 'cam' ? '' : `<div class="acciones"><a href="#lugar/${e.l}">Más sobre este lugar</a></div>`}`
     : '<div class="cert x"><i></i><span>Este pasaje no pasa en un lugar concreto.</span></div>';
-  mostrar(`<p class="s">${NOMBRE[b]} ${c}, ${v}</p><h1 tabindex="-1">${esc(e.t)}</h1>${donde}
+  mostrar(`<p class="s">${NOMBRE[b]} ${c}, ${v}</p><h1 tabindex="-1">${esc(e.t)}</h1>
+<a class="b" href="${enTexto(b, c, v)}" target="_blank" rel="noopener">Leer ${NOMBRE[b]} ${c}, ${v} en vatican.va</a>
+${donde}
 ${t ? `<a class="b r" href="#viaje/${t.id}">Ver el viaje</a>` : ''}
 ${men.length ? `<p><b>${L ? 'También se nombra' : 'Se nombra'}:</b> ${men.map(nombrado).join('; ')}.</p>` : ''}
 ${otros(e)}
-<div class="dos">${nav(an, 'Anterior')}${nav(si, 'Seguir leyendo')}</div>
+<div class="dos">${nav(an, 'Pasaje anterior')}${nav(si, 'Pasaje siguiente')}</div>
 ${si ? `<p class="s">Sigue: ${esc(si.t)} (${NOMBRE[si.b]} ${si.c}, ${si.v})</p>` : ''}
+${L ? `<p class="s"><b>¿Qué tan seguro es?</b> ${CERT[e.cert]} ${SEG[L.s]}${L.nota ? ` ${esc(L.nota)}` : ''}</p>` : ''}
 <div class="acciones"><a href="#buscar/${b}/${c}">Elegir otro versículo</a>${L && L.t !== 'r' && L.s !== 'm' ? `<a href="https://www.google.com/maps/search/?api=1&query=${L.ll[1]},${L.ll[0]}" target="_blank" rel="noopener">Ver en Google Maps</a>` : ''}<button data-compartir="${esc(`${e.t} (${NOMBRE[b]} ${c}, ${v})`)}">Compartir</button></div>`, '', e.t);
   enfocar(e.l);
 }

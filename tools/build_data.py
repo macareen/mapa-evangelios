@@ -76,7 +76,7 @@ for k,i in suyos.items():
 print('places',len(P)-1,'without references',[p['n'] for p in P if 'c' not in p])
 R=json.load(open(raw+'/routes.json',encoding='utf-8'));sc={f'{s[0]} {s[1]}:{s[2]}' for s in S}
 for t in R['viajes']: assert set(t['sc'])<=sc,t['id']
-out=dict(w=W,h=H,versiculos=VERSES,libros=[n for _,n in LIBROS],lugares={p['id']:{k:p[k] for k in('n','t','s','hoy','nota','x','y','ll','o','txt','b','at','m','c','q','cerca','k') if k in p} for p in P},mundo=[*xy((MUNDO[0],MUNDO[3])),(MUNDO[1]-MUNDO[0])*340,(MUNDO[3]-MUNDO[2])*400],escenas=S,paralelos=PA,menciones=M,lecturas=G,otras=OT,propias=extra,**R)
+out=dict(w=W,h=H,versiculos=VERSES,libros=[n for _,n in LIBROS],lugares={p['id']:{k:p[k] for k in('n','t','s','hoy','nota','x','y','ll','o','txt','b','at','m','c','q','cerca','k') if k in p} for p in P},mundo=[*xy((MUNDO[0],MUNDO[3])),(MUNDO[1]-MUNDO[0])*340,(MUNDO[3]-MUNDO[2])*400],escenas=S,paralelos=PA,menciones=M,lecturas=G,otras=OT,propias=extra,anclas=dict(rows('anclas.txt')),**R)
 f=os.path.join(D,'..','web','data.js');open(f,'w',encoding='utf-8',newline='\n').write('window.DATA='+json.dumps(out,ensure_ascii=False,separators=(',',':'))+';\n')
 print('scenes',len(S),{c:sum(s[4]==c for s in S) for c in 'DITX'},'data.js',os.path.getsize(f)//1024,'KB')
 # Scenes whose own verses name a place we have: list where our place differs, for review.

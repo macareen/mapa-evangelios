@@ -17,6 +17,7 @@ App web en español que muestra dónde pasa cada pasaje de los cuatro Evangelios
 - `data/citas.txt`: dónde se nombra cada lugar, con la numeración de El Libro del Pueblo de Dios. Sale de `tools/citas.py`; no se edita a mano. `data/citas-no.txt` saca las coincidencias falsas (personas y palabras comunes).
 - `data/lecturas.txt`: el Evangelio de cada día, según el calendario litúrgico de la Conferencia Episcopal Argentina. Sale de `tools/lecturas.py`; no se edita a mano. Si una memoria solo sugiere lecturas propias ("optativas"), va primero la de la feria. Las otras lecturas que se pueden elegir ese día van después, con su nombre, y aparecen como botones en el inicio.
 - `data/lecturas-propias.json`: las otras misas de Navidad.
+- `data/anclas.txt`: la marca de cada versículo en las páginas de vatican.va, para que "Leer" abra justo ahí. Sale de `tools/anclas.py`; no se edita a mano.
 - `data/viajes.json`, `data/menciones.txt`.
 
 Para cambiar un título, un lugar o una nota: editar `data/` y volver a correr `tools/build_data.py`.
