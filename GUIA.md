@@ -33,6 +33,7 @@ Si no te sale, no importa: podés entrar siempre desde el enlace.
 📅 *Ver dónde pasa:* te muestra en el mapa el Evangelio de hoy.
 🔎 *Buscar versículo:* elegís el Evangelio, el capítulo y el versículo que estás leyendo.
 📍 *Buscar lugar:* escribís un nombre, por ejemplo Belén, y te cuenta qué es y qué pasó ahí.
+También podés escribir una persona o algo que pasó, por ejemplo *Moisés* o *dónde nació Jesús*. No importa si te falta un acento.
 ⭐ *Guardar:* cuando un lugar te gusta, tocá *Guardar*. Después lo encontrás en *Mis lugares*.
 🗺️ *Entonces / Hoy:* cambia entre el mapa de la época de Jesús y el de ahora.
 ➕➖ Para ver más de cerca o más de lejos.
