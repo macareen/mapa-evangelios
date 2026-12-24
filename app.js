@@ -189,6 +189,8 @@ function tocar(x, y) {
   }
   if (m) location.hash = `lugar/${m.id}`;
 }
+// Safari on iPhone shows :active styles only when the page listens for touches.
+document.addEventListener('touchstart', () => {}, { passive: true });
 svg.addEventListener('pointerdown', (e) => { cancelAnimationFrame(anim); svg.setPointerCapture(e.pointerId); dedos.set(e.pointerId, [e.offsetX, e.offsetY]);
   toque = dedos.size === 1 ? [e.offsetX, e.offsetY, e.timeStamp] : null; });
 svg.addEventListener('pointermove', (e) => {

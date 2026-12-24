@@ -90,6 +90,6 @@ noscript{padding:1rem}
 #letra .par button{padding:.2rem .3rem;line-height:1.1}
 /* Every control darkens while it is pressed, so the reader knows the tap was felt. */
 button,.b,.fila,.volver,summary,.acciones>*{-webkit-tap-highlight-color:transparent}
-button:active,.b:active,.fila:active,.volver:active,.acciones>*:active,summary:active{background-color:var(--tap)}
+button:active,#volver:active,#zoom button:active,.b:active,.fila:active,.volver:active,.acciones>*:active,summary:active{background-color:var(--tap)}
 .b.r:active,.play button:active,.par button[aria-pressed=true]:active{background-color:var(--ink);color:#fff}
 @media(prefers-reduced-motion:no-preference){#volver:active,#zoom button:active,.b:active,.play button:active{transform:scale(.97)}}
