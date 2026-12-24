@@ -74,3 +74,4 @@ summary{min-height:3.4rem;display:flex;align-items:center;border-bottom:2px soli
 noscript{padding:1rem}
 @media(min-width:800px){body{flex-direction:row}#franja{height:auto;align-self:stretch;width:50px;background:url(franja-v.svg) center/50px 240px}.sinmapa #franja{display:none}#mapa{flex:1}#panel{flex:0 0 26rem;padding:1.6rem}.sinmapa #panel{flex:0 1 44rem;margin:0 auto}}
 @media(max-height:480px) and (orientation:landscape){body{flex-direction:row}#franja{height:auto;align-self:stretch;width:50px;background:url(franja-v.svg) center/50px 240px}.sinmapa #franja{display:none}#mapa{flex:1}#panel{flex:0 0 52%}}
+.cita{padding:.4rem 0;border-bottom:1px solid var(--line)}
