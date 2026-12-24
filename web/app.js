@@ -228,9 +228,18 @@ panel.addEventListener('click', (e) => {
   document.querySelectorAll('[data-l]').forEach((x) => x.setAttribute('aria-pressed', x === b));
   b.scrollIntoView({ block: 'nearest' }); pintar();
 });
+// Pinching the text enlarges the whole page, and a small accidental zoom stays without being noticed and shifts everything.
+// Each new screen starts at its real size; a page cannot set the zoom, but a passing limit makes the browser undo it.
+const vista = $('meta[name=viewport]'), vistaNormal = vista.content;
+function sinLupa() {
+  if (!window.visualViewport || visualViewport.scale < 1.005) return;
+  vista.content = `${vistaNormal}, maximum-scale=1`;
+  setTimeout(() => { vista.content = vistaNormal; }, 300);
+}
 let reloj = 0;
 function mostrar(html, clase, titulo) {
   cancelAnimationFrame(reloj);
+  sinLupa();
   document.body.className = clase || '';
   panel.innerHTML = html;
   if (!clase) (panel.querySelector('.acciones') || panel).insertAdjacentHTML('beforeend', '<a href="#">Ir al inicio</a>');
@@ -301,6 +310,26 @@ function parecidos(x) {
   return LISTA.map((i) => [i, Math.min(...CLAVES[i].map((n) => { const m = suena(n); return m === s ? 0 : Math.min(difiere(m, s) / Math.max(m.length, s.length, 1), difiere(n, x) / Math.max(n.length, x.length)); }))])
     .filter((p) => p[1] <= .34).sort((a, b) => a[1] - b[1] || (D.lugares[b[0]].q || 0) - (D.lugares[a[0]].q || 0)).slice(0, 8).map((p) => p[0]);
 }
+// What people type besides the bare name: "el mar muerto", "Galilea.", "donde nació Jesús", "moisés".
+const limpio = (s) => plano(s).replace(/[^a-z0-9ñ ,:-]/g, ' ').replace(/\s+/g, ' ').trim().replace(/^(el|la|los|las) (?=.)/, '');
+const VACIAS = new Set('el la los las lo un una de del en con por para que y a al se su es fue donde quien cual como cuando esta estaba queda quedaba lugar pueblo ciudad san santo santa'.split(' '));
+// Verb endings are dropped so "nació" also finds "nace".
+const raiz = (p) => p.replace(/(io|ieron|aron)$/, '');
+// Well-known events, in the words people use for them rather than the place's own description.
+const TEMAS = { bel: 'nace nacimiento nino jesus pesebre navidad reyes magos pastores', jordan: 'bautismo bautizo bautizaron bautiza jesus juan bautista', golg: 'muere muerte murio crucifixion crucificado crucificaron cruz calvario via crucis entierro tumba sepultura resurreccion resucito pascua jesus', cen: 'ultima cena eucaristia lavatorio pies pentecostes espiritu santo jesus', naz: 'anunciacion angel gabriel virgen maria infancia sagrada familia jose casa', ain: 'visitacion visita maria isabel zacarias nacimiento juan bautista', ararat: 'arca noe diluvio', tabor: 'transfiguracion', get: 'agonia oracion huerto arresto judas beso jesus', cana: 'bodas boda agua vino primer milagro', sinai: 'diez mandamientos moises zarza', marrojo: 'cruce moises exodo', betania: 'lazaro resurreccion marta maria', olivos: 'ascension padre nuestro jesus', damasco: 'conversion pablo saulo', bien: 'bienaventuranzas sermon montana montaña', tabgha: 'multiplicacion panes peces', desierto: 'tentaciones cuarenta dias demonio jesus', gab: 'pilato juicio condena jesus', ela: 'david goliat', egi: 'huida sagrada familia jose faraon plagas', patmos: 'apocalipsis juan' };
+const TEXTOS = Object.fromEntries(LISTA.map((i) => { const l = D.lugares[i]; return [i, ` ${plano(`${l.n} ${l.o.join(' ')} ${l.txt} ${l.hoy} ${TEMAS[i] || ''}`).replace(/[^a-zñ0-9]+/g, ' ')} `]; }));
+function porPalabras(x) {
+  const w = x.split(/[^a-z0-9ñ]+/).filter((p) => p.length > 2 && !VACIAS.has(p)).map(raiz);
+  const tema = (i) => w.every((p) => ` ${TEMAS[i] || ''}`.includes(` ${p}`));
+  return w.length ? LISTA.filter((i) => w.every((p) => TEXTOS[i].includes(` ${p}`))).sort((a, b) => tema(b) - tema(a) || (D.lugares[b].q || 0) - (D.lugares[a].q || 0)) : [];
+}
+// "Lucas 15" or "Juan 4, 5" typed in the place search leads to the passage.
+function pasaje(x) {
+  const m = x.match(/^(?:san )?(mateo|marcos|lucas|juan|mt|mc|lc|jn)\.?(?: (\d+)(?:[ ,:]+(\d+))?.*)?$/);
+  if (!m) return '';
+  const b = LIBROS.find((k) => plano(k) === m[1] || plano(NOMBRE[k]) === m[1]), c = D.versiculos[b][m[2] - 1] ? m[2] : '', v = c && +m[3] >= 1 && +m[3] <= D.versiculos[b][c - 1] ? m[3] : '';
+  return `<a class="fila" href="#${v ? `leer/${b}.${c}.${v}` : `buscar/${b}${c ? `/${c}` : ''}`}"><span><strong>${NOMBRE[b]}${c ? ` ${c}` : ''}${v ? `, ${v}` : ''}</strong><span class="s">Ir al Evangelio</span></span></a>`;
+}
 // One list for looking up a place and for choosing either end of a distance.
 function listaLugares({ titulo, texto, volver, ir, sin, conPunto }) {
   let todos = false;
@@ -308,18 +337,22 @@ function listaLugares({ titulo, texto, volver, ir, sin, conPunto }) {
 <label class="busca">${texto}<input id="q" type="search" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"></label>
 <p id="nada" role="status"></p><div id="lista"></div>`, 'sinmapa', titulo);
   const q = $('#q'), pone = () => {
-    const x = plano(q.value.trim()), r = LISTA.filter((i) => i !== sin).map((i) => {
+    const x = limpio(q.value), ev = conPunto ? '' : pasaje(x), r = LISTA.filter((i) => i !== sin).map((i) => {
       const l = D.lugares[i], n = CLAVES[i];
       return [i, !x ? (l.m && !todos ? 9 : 0) : n.includes(x) ? 0 : n.some((m) => m.startsWith(x)) ? 1 : n.some((m) => m.includes(x)) ? 2 : plano(l.hoy).includes(x) ? 3 : 9];
     }).filter((p) => p[1] < 9 && (!conPunto || D.lugares[p[0]].ll)).sort((a, b) => a[1] - b[1] || (x ? (D.lugares[b[0]].q || 0) - (D.lugares[a[0]].q || 0) : 0));
-    // Nothing matches as written: offer the names that sound or look closest.
-    const cerca = !r.length && x.length > 2 ? parecidos(x).filter((i) => i !== sin && (!conPunto || D.lugares[i].ll)) : [];
+    // Nothing matches as written: the places whose description has those words, then the names that sound or look closest.
+    const palabras = !r.length && !ev && x.length > 2 ? porPalabras(x).filter((i) => i !== sin && (!conPunto || D.lugares[i].ll)) : [];
+    r.push(...palabras.map((i) => [i]));
+    const cerca = !r.length && !ev && x.length > 2 ? parecidos(x).filter((i) => i !== sin && (!conPunto || D.lugares[i].ll)) : [];
     r.push(...cerca.map((i) => [i]));
-    $('#lista').innerHTML = r.slice(0, x ? 60 : 2000).map(([i]) => { const l = D.lugares[i]; return `<a class="fila" href="${ir(i)}"><span><strong>${esc(l.n)}</strong><span class="s">${esc(l.o.length && x ? `${l.o.join(', ')}. ${l.hoy}` : l.hoy)}</span></span></a>`; }).join('') + (!x && !todos ? `<button class="b" id="todos">Ver todos los lugares (${LISTA.length})</button>` : '');
+    $('#lista').innerHTML = ev + r.slice(0, x ? 60 : 2000).map(([i]) => { const l = D.lugares[i]; return `<a class="fila" href="${ir(i)}"><span><strong>${esc(l.n)}</strong><span class="s">${esc(l.o.length && x ? `${l.o.join(', ')}. ${l.hoy}` : l.hoy)}</span></span></a>`; }).join('') + (!x && !todos ? `<button class="b" id="todos">Ver todos los lugares (${LISTA.length})</button>` : '');
     if ($('#todos')) $('#todos').onclick = () => { todos = true; pone(); };
-    $('#nada').textContent = cerca.length ? 'No encuentro ese nombre exacto. Quizás sea uno de estos:' : r.length ? x ? r.length === 1 ? 'Encontré 1 lugar.' : r.length > 60 ? `Encontré ${r.length} lugares. Estos son los primeros 60.` : `Encontré ${r.length} lugares.` : todos ? '' : `Estos son los ${r.length} más conocidos. Para buscar entre los ${LISTA.length}, escribí el nombre.` : 'No encuentro ese lugar. Probá con otro nombre o con menos letras.';
+    $('#nada').textContent = ev ? 'Eso es un Evangelio. Tocá para ir:' : cerca.length ? 'No encuentro ese nombre exacto. Quizás sea uno de estos:' : palabras.length ? palabras.length === 1 ? 'Quizás sea este lugar:' : 'Estos lugares tienen que ver con lo que escribiste:' : r.length ? x ? r.length === 1 ? 'Encontré 1 lugar.' : r.length > 60 ? `Encontré ${r.length} lugares. Estos son los primeros 60.` : `Encontré ${r.length} lugares.` : todos ? '' : `Estos son los ${r.length} más conocidos. Para buscar entre los ${LISTA.length}, escribí el nombre.` : 'No encuentro ese lugar. Probá con otro nombre o con menos letras.';
   };
   q.oninput = pone;
+  // The keyboard takes half the screen: the box goes to the top so the results show above it.
+  q.onfocus = () => setTimeout(() => { panel.scrollTop += q.closest('label').getBoundingClientRect().top - panel.getBoundingClientRect().top - 12; }, 350);
   q.onkeydown = (e) => { if (e.key === 'Enter' && q.value.trim()) { const a = $('#lista a'); if (a) location.hash = a.getAttribute('href'); } };
   pone();
 }
