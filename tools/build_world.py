@@ -44,5 +44,5 @@ for name,cols,sea in (('entonces',['#D9B873','#EBCF93','#E9CB8C','#DDB877','#CFA
     land=np.stack([np.interp(E,stops,[rgb(c)[k] for c in cols]) for k in range(3)],-1)
     land=np.clip(land*(1+(sh[...,None]-1)*(.6 if name=='entonces' else .4)),0,255)
     out=land*(1-water)+np.array(rgb(sea))*water
-    p=os.path.join(os.path.dirname(__file__),'..','web',f'mundo-{name}.webp')
+    p=os.path.join(sys.argv[1],f'mundo-{name}.webp')
     Image.fromarray(out.astype(np.uint8)).save(p,quality=55,method=5);print(name,W,H,os.path.getsize(p)//1024,'KB')

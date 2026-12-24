@@ -39,6 +39,7 @@ const LISTA = Object.keys(D.lugares).filter((i) => i !== 'cam').sort((a, b) => D
 const misLugares = () => { try { const l = JSON.parse(leer('mis-lugares')); return Array.isArray(l) ? l.filter((i) => LISTA.includes(i)) : []; } catch { return []; } };
 const cambiarGuardado = (id) => { const l = misLugares(), n = l.includes(id) ? l.filter((i) => i !== id) : [id, ...l]; guardar('mis-lugares', JSON.stringify(n)); return misLugares().includes(id); };
 const estrella = (x, y, r) => Array.from({ length: 10 }, (_, i) => { const a = Math.PI * (i / 5 - .5), q = i % 2 ? r * .45 : r; return `${(x + q * Math.cos(a)).toFixed(1)},${(y + q * Math.sin(a)).toFixed(1)}`; }).join(' ');
+const xy = (lo, la) => [(lo - 30.5) * 340, (34.1 - la) * 400];
 const afuera = (l) => l.x < 0 || l.y < 0 || l.x > D.w || l.y > D.h;
 // A region or a sea has no single point, so its distance is taken from the middle.
 const extenso = (id) => D.lugares[id].t === 'r' || ['lago', 'mmuerto', 'marrojo', 'eufrates', 'tigris'].includes(id);
@@ -53,15 +54,14 @@ const ZONAS = { entonces: [['Mar Grande', 33.6, 32.3], ['Mar Muerto', 35.48, 31.
 // Names for the wide view, where the whole of Israel is a few pixels across.
 const ZONAS_LEJOS = { entonces: [['Mar Grande', 19, 34.5], ['Macedonia', 22.6, 41.9], ['Asia', 29.3, 39.4], ['Galacia', 33.5, 39.7], ['Egipto', 29.5, 26.5], ['Asiria', 43.6, 36.9], ['Persia', 51, 30], ['Etiopía', 33, 18.5], ['Sabá', 45.3, 15.5]], hoy: [['Mar Mediterráneo', 19, 34.5], ['Italia', 14.5, 41.5], ['Grecia', 22, 39.3], ['Turquía', 35, 38.8], ['Egipto', 29.5, 26.5], ['Irak', 43, 33], ['Irán', 52, 32.5], ['Arabia Saudita', 44, 25], ['Sudán', 32, 17], ['España', -4, 40]] };
 const CIUDADES_LEJOS = ['roma', 'efeso', 'corinto', 'antioquia', 'babilonia', 'ur', 'ninive', 'sinai', 'atenas', 'filipos', 'jaran', 'susa', 'tarso', 'malta', 'tesalonica', 'menfis', 'pafos', 'damasco', 'patmos', 'creta', 'iconio', 'troade', 'siracusa', 'tarsis'];
+// Places that are only looked up: they are drawn when the map is close, the most named ones first.
+const MENORES = LISTA.filter((i) => { const l = D.lugares[i]; return l.m && l.ll && l.t !== 'r' && !afuera(l) && Math.hypot(l.x - xy(35.234, 31.777)[0], l.y - xy(35.234, 31.777)[1]) > 9; }).sort((a, b) => (D.lugares[b].q || 0) - (D.lugares[a].q || 0));
 const ANTES = LISTA.filter((i) => D.lugares[i].at && D.lugares[i].t !== 'r' && !afuera(D.lugares[i]));
-const xy = (lo, la) => [(lo - 30.5) * 340, (34.1 - la) * 400];
 const EXTRAS = ['siquem', 'jope', 'hebron', 'gerasa', 'gadara', 'sarepta', 'seforis', 'escit', 'cesmar', 'gaza'];
 const JER = xy(35.234, 31.777);
 const cam = { x: 1600, y: 800, k: 1 };
 let epoca = 'entonces', foco = null, ruta = null, anim = 0, tocables = [];
-for (const id of ['#imE', '#imH']) { $(id).setAttribute('width', D.w); $(id).setAttribute('height', D.h); $(id).setAttribute('preserveAspectRatio', 'none'); }
-for (const id of ['#mE', '#mH']) { ['x', 'y', 'width', 'height'].forEach((a, i) => $(id).setAttribute(a, D.mundo[i])); $(id).setAttribute('preserveAspectRatio', 'none'); }
-$('#caminos').setAttribute('d', D.caminos);
+const mosaico = crearMosaico($('#lienzo'), D, () => pintar());
 const tam = () => [svg.clientWidth || 390, svg.clientHeight || 370];
 function limitar() {
   const [w, h] = tam(), [X, Y, A, B] = D.mundo, min = Math.max(w / A, h / B);
@@ -74,26 +74,25 @@ const linea = (P) => 'M' + P.map((p) => pantalla(...p).map((n) => n.toFixed(1)).
 function pintar() {
   limitar();
   const [w, h] = tam(), hoy = epoca === 'hoy';
-  $('#base').setAttribute('transform', `translate(${w / 2 - cam.x * cam.k} ${h / 2 - cam.y * cam.k}) scale(${cam.k})`);
-  $('#imE').style.opacity = 1; $('#imH').style.opacity = $('#mH').style.opacity = hoy ? 1 : 0; $('#caminos').style.opacity = hoy || cam.k < .2 ? 0 : 1;
+  mosaico(cam, w, h, epoca);
   let r = '';
   if (ruta && !ruta.puntos) {
-    r = `<path d="${linea(ruta.pts)}" fill="none" stroke="#fff" stroke-width="6" stroke-opacity=".55" stroke-linejoin="round"/><path d="${linea(ruta.pts)}" fill="none" stroke="#A81E3C" stroke-width="3.5" stroke-dasharray="${ruta.recta ? '14 9' : '2 8'}" stroke-linecap="round"/>`;
-    if (ruta.hecho) r += `<path d="${linea(ruta.hecho)}" fill="none" stroke="#A81E3C" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>`;
+    r = `<path d="${linea(ruta.pts)}" fill="none" stroke="#fff" stroke-width="6" stroke-opacity=".55" stroke-linejoin="round"/><path d="${linea(ruta.pts)}" fill="none" stroke="#8C2F20" stroke-width="3.5" stroke-dasharray="${ruta.recta ? '14 9' : '2 8'}" stroke-linecap="round"/>`;
+    if (ruta.hecho) r += `<path d="${linea(ruta.hecho)}" fill="none" stroke="#8C2F20" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>`;
   }
   $('#ruta').innerHTML = r;
   tocables = [];
-  const usados = [], fin = [], lejos = cam.k < .3, halo = hoy ? '#F1F3F2' : '#EBCF93';
+  const usados = [], fin = [], lejos = cam.k < .3, halo = hoy ? '#F1F3EC' : '#F6EDD6';
   const rem = parseFloat(getComputedStyle(document.documentElement).fontSize) / 16;
-  const marca = (a, b) => `<polygon points="${estrella(a, b, 11)}" fill="#F2B705" stroke="#5B3A00" stroke-width="1.6" stroke-linejoin="round"/>`;
+  const marca = (a, b) => `<polygon points="${estrella(a, b, 11)}" fill="#8C2F20" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke"/>`;
   const rot = (x, y, t, o) => {
     const [a, b] = pantalla(x, y), z = o.z * rem, an = t.length * z * .5;
     if (a < -40 || a > w + 40 || b < -20 || b > h + 20) return;
-    const q = Math.max(11, (o.area || 0) + 5);
+    const q = Math.max(o.fijo ? 24 : 12, (o.area || 0) + (o.fijo ? 13 : 5)), arriba = [a - an / 2, b - q - 2 - (o.fijo ? z * .3 : 0)], abajo = [a - an / 2, b + q + 2 + z * .85];
     // A minor town whose dot would sit under another label is left out until the map is closer.
     if (!o.fijo && !o.zona && !o.fav && t !== 'Jerusalén' && usados.some((u) => a > u[0] - 3 && a < u[2] + 3 && b > u[1] - 3 && b < u[3] + 3)) return;
-    const pos = o.zona ? [[a - an / 2, b + z / 3]] : [[a + q, b + z / 3], [a - q - an, b + z / 3], [a - an / 2, b - q - 2], [a - an / 2, b + q + 2 + z * .8]];
-    const caja = (p) => [p[0] - 3, p[1] - z * .85, p[0] + an + 3, p[1] + z * .3];
+    const pos = o.zona ? [[a - an / 2, b + z / 3]] : o.fijo ? [arriba, abajo, [a + q, b + z / 3], [a - q - an, b + z / 3]] : [[a + q, b + z / 3], [a - q - an, b + z / 3], arriba, abajo];
+    const caja = (p) => o.fijo ? [p[0] - 10, p[1] - z * 1.02, p[0] + an + 10, p[1] + z * .44] : [p[0] - 3, p[1] - z * .85, p[0] + an + 3, p[1] + z * .3];
     const choca = (c) => usados.some((u) => c[0] < u[2] && c[2] > u[0] && c[1] < u[3] && c[3] > u[1]);
     const fuera = (c) => c[0] < 2 || c[2] > w - 2 || c[1] < 2 || c[3] > h - 2;
     let p = pos.find((c) => !choca(caja(c)) && !fuera(caja(c)));
@@ -107,31 +106,33 @@ function pintar() {
     if (!o.zona) usados.push([a - m, b - 6, a + m, b + 6]);
     let s = '';
     if (o.fav) s += marca(a, b);
-    else if (o.area) s += `<circle cx="${a}" cy="${b}" r="${o.area}" fill="#A81E3C" fill-opacity=".2" stroke="#A81E3C" stroke-width="2" stroke-dasharray="4 5"/>`;
-    else if (!o.zona) s += `<circle cx="${a}" cy="${b}" r="${o.fijo ? 7 : 4}" fill="${o.c}" stroke="#fff" stroke-width="2"/>`;
-    fin.push(s + `<text x="${p[0].toFixed(1)}" y="${p[1].toFixed(1)}" font-size="${z}" font-weight="${o.w}" ${o.zona ? 'font-style="italic" ' : ''}fill="${o.c}" stroke="${o.halo || halo}" stroke-width="4" stroke-linejoin="round" paint-order="stroke">${esc(t)}</text>`);
+    else if (o.area) s += `<circle cx="${a}" cy="${b}" r="${o.area}" fill="#8C2F20" fill-opacity=".2" stroke="#8C2F20" stroke-width="2" stroke-dasharray="4 5"/>`;
+    else if (!o.zona) { const d = o.fijo ? 10 : 5; s += `<rect x="${a - d}" y="${b - d}" width="${2 * d}" height="${2 * d}" fill="#fff" stroke="${o.c}" stroke-width="${o.fijo ? 4 : 3}"/>${o.fijo ? `<rect x="${a - 4}" y="${b - 4}" width="8" height="8" fill="${o.c}"/>` : ''}`; }
+    if (o.fijo) { const k = caja(p); fin.push(`${s}<rect x="${k[0]}" y="${k[1]}" width="${k[2] - k[0]}" height="${k[3] - k[1]}" fill="#fff" stroke="${o.c}" stroke-width="2.5"/><text x="${p[0] + an / 2}" y="${p[1]}" text-anchor="middle" font-size="${z}" font-weight="800" fill="${o.c}">${esc(t)}</text>`); return; }
+    fin.push(s + `<text x="${(p[0] + an / 2).toFixed(1)}" y="${p[1].toFixed(1)}" text-anchor="${o.zona || p === arriba || p === abajo ? 'middle' : p[0] < a ? 'end" dx="' + (an / 2).toFixed(1) : 'start" dx="' + (-an / 2).toFixed(1)}" font-size="${z}" font-weight="${o.w}" ${o.zona ? 'font-style="italic" ' : ''}fill="${o.c}" stroke="${o.halo || halo}" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">${esc(t)}</text>`);
   };
   // Reserve the corners taken by the buttons so labels do not hide under them.
   for (const id of ['#volver', '#epoca', '#zoom']) { const e = $(id); if (e.offsetWidth) usados.push([e.offsetLeft, e.offsetTop, e.offsetLeft + e.offsetWidth, e.offsetTop + e.offsetHeight]); }
   const dichos = new Set(); let extras = [];
   // Jerusalén is the landmark people look for: keep its dot clear of the main label.
   if (foco && foco.n !== 'Jerusalén') { const [a, b] = pantalla(...JER); usados.push([a - 7, b - 7, a + 7, b + 7]); }
-  if (foco) { dichos.add(foco.n); rot(foco.x, foco.y, foco.n, { z: 20, w: 800, c: '#A81E3C', fijo: 1, area: foco.t === 'r' ? 46 : foco.s === 'm' ? 34 : foco.s === 'd' ? 22 : 0 }); }
-  if (ruta) for (const [n, x, y] of ruta.paradas) { dichos.add(n); rot(x, y, n, { z: 18, w: 800, c: '#A81E3C', fijo: 1 }); }
-  for (const id of misLugares()) { const p = D.lugares[id]; if (!dichos.has(p.n)) { dichos.add(p.n); rot(p.x, p.y, p.n, { z: 16, w: 700, c: '#5B3A00', fav: 1, id }); } }
+  if (foco) { dichos.add(foco.n); rot(foco.x, foco.y, foco.n, { z: 20, w: 800, c: '#8C2F20', fijo: 1, area: foco.t === 'r' ? 46 : foco.s === 'm' ? 34 : foco.s === 'd' ? 22 : 0 }); }
+  if (ruta) for (const [n, x, y] of ruta.paradas) { dichos.add(n); rot(x, y, n, { z: 18, w: 800, c: '#8C2F20', fijo: 1 }); }
+  for (const id of misLugares()) { const p = D.lugares[id]; if (p.ll && !dichos.has(p.n)) { dichos.add(p.n); rot(p.x, p.y, p.n, { z: 18, w: 800, c: '#1B2F3A', fav: 1, id }); } }
   if (!hoy && cam.k > 1.2) extras = foco && foco.at || cam.k > 2.4 ? [...EXTRAS, ...ANTES] : EXTRAS;
-  if (hoy) for (const [n, lo, la, p] of [...HOY].sort((a, b) => b[3] - a[3])) { if (!dichos.has(n) && cam.k > [9, 1.5, .9, 0, 0][p]) rot(...xy(lo, la), n, { z: 16, w: 500, c: '#33454D' }); }
+  if (!hoy && cam.k > 3.5) extras = [...extras, ...MENORES.filter((i) => { const l = D.lugares[i]; return Math.abs(l.x - cam.x) * cam.k < w / 2 && Math.abs(l.y - cam.y) * cam.k < h / 2; })];
+  if (hoy) for (const [n, lo, la, p] of [...HOY].sort((a, b) => b[3] - a[3])) { if (!dichos.has(n) && cam.k > [9, 1.5, .9, 0, 0][p]) rot(...xy(lo, la), n, { z: 17, w: 700, c: '#33454D' }); }
   else {
     for (const id of ['jer', 'naz', 'bel', 'caf', 'jerico', 'tiro', 'sidon', 'ces', 'naim', 'cana', 'sicar', 'tib', 'coroz', 'betania', 'efr', 'golg', 'templo', 'olivos', 'siloe', 'maq', ...(lejos ? CIUDADES_LEJOS : [])]) {
       const p = D.lugares[id];
       if (lejos && id !== 'jer' && !CIUDADES_LEJOS.includes(id)) continue;
       if (dichos.has(p.n) || (['golg', 'templo', 'siloe', 'olivos'].includes(id) && cam.k < 8)) continue;
-      rot(p.x, p.y, p.n, { z: 16, w: 500, c: '#1C2B33' });
+      rot(p.x, p.y, p.n, { z: 17, w: 700, c: '#1B2F3A' });
     }
-    for (const id of extras) { const p = D.lugares[id]; if (!dichos.has(p.n)) rot(p.x, p.y, p.n, { z: 15, w: 500, c: '#1C2B33' }); }
-    if (ruta && !ruta.recta) for (const [n, x, y] of D.pueblos) if (!dichos.has(n) && n !== 'Siquem') rot(x, y, n, { z: 15, w: 500, c: '#1C2B33' });
+    for (const id of extras) { const p = D.lugares[id]; if (!dichos.has(p.n)) rot(p.x, p.y, p.n, { z: 17, w: 700, c: '#1B2F3A' }); }
+    if (ruta && !ruta.recta) for (const [n, x, y] of D.pueblos) if (!dichos.has(n) && n !== 'Siquem') rot(x, y, n, { z: 17, w: 700, c: '#1B2F3A' });
   }
-  for (const [n, lo, la] of (lejos ? ZONAS_LEJOS : ZONAS)[epoca]) if (!dichos.has(n) && cam.k < 6) { const mar = n.startsWith('Mar'); rot(...xy(lo, la), n, { z: 15, w: 700, zona: 1, c: mar ? (hoy ? '#1D5866' : '#fff') : hoy ? '#56656C' : '#6B4C14', halo: mar ? (hoy ? '#A9D3DE' : '#2F7F8C') : null }); }
+  for (const [n, lo, la] of (lejos ? ZONAS_LEJOS : ZONAS)[epoca]) if (!dichos.has(n) && cam.k < 6) { const mar = n.startsWith('Mar'); rot(...xy(lo, la), n, { z: 15, w: 700, zona: 1, c: mar ? '#fff' : hoy ? '#4B5B63' : '#6B4C14', halo: mar ? (hoy ? '#2C6A82' : '#17485F') : null }); }
   $('#rotulos').innerHTML = fin.reverse().join('');
 }
 function volar(x, y, k) {
@@ -156,7 +157,7 @@ function encuadrar(P) {
 }
 
 function enfocar(l) {
-  ruta = null; foco = l ? D.lugares[l] : null;
+  ruta = null; foco = l && D.lugares[l].ll ? D.lugares[l] : null;
   if (!foco) return volar(...xy(35.3, 32.2), Math.min(tam()[1] / 900, 1));
   // A far place is shown together with Jerusalén, so it is clear which way it lies.
   if (afuera(foco)) return encuadrar([JER, [foco.x, foco.y]]);
@@ -216,11 +217,13 @@ function mostrar(html, clase, titulo) {
   document.title = titulo ? `${titulo} · Mapa de los Evangelios` : 'Mapa de los Evangelios';
 }
 function hoyISO(d = new Date()) { return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; }
+const ICONO = {libro: 'M12 6c-2-1.5-5-2-8.5-2v14c3.5 0 6.5 .5 8.5 2 2-1.5 5-2 8.5-2V4c-3.5 0-6.5 .5-8.5 2zM12 6v14', pin: 'M12 21.5s-7-6.5-7-12a7 7 0 0114 0c0 5.5-7 12-7 12zM12 12a2.5 2.5 0 100-5 2.5 2.5 0 000 5z', camino: 'M6 19h8.5a3.5 3.5 0 000-7h-5a3.5 3.5 0 010-7H18M4 21a2 2 0 100-4 2 2 0 000 4zM20 7a2 2 0 100-4 2 2 0 000 4z', regla: 'M3 12h18M7 8l-4 4 4 4M17 8l4 4-4 4', cuatro: 'M3.5 4.5h3v15h-3zM8.200 4.5h3v15h-3zM12.900 4.5h3v15h-3zM17.600 4.5h3v15h-3z'};
+const icono = (n) => `<svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><path d="${ICONO[n]}"/></svg>`;
 function inicio() {
   const f = new Date(), iso = hoyISO(f), ref = D.lecturas[iso], ult = leer('ultimo');
   const fecha = f.toLocaleDateString('es-AR', { weekday: 'long', day: 'numeric', month: 'long' }), u = ult && ult.match(/^(\w+)\.(\d+)\.(\d+)$/);
   const seguir = u && NOMBRE[u[1]] ? `<a class="b" href="#leer/${ult}">Seguir en ${NOMBRE[u[1]]} ${u[2]}, ${u[3]}</a>` : '';
-  const pie = `<div class="dos"><a class="b" href="#buscar">Buscar versículo</a><a class="b" href="#lugares">Buscar lugar</a><a class="b" href="#viajes">Ver viajes</a><a class="b" href="#distancia">Medir distancia</a></div><a class="b guarda" href="#mis"><svg aria-hidden="true" viewBox="0 0 24 24"><polygon points="${estrella(12, 12.6, 10.5)}"/></svg>Mis lugares</a><a class="b" href="#comparar">Comparar los Evangelios</a><p class="s">También podés tocar un lugar en el mapa.</p>${seguir}<div class="acciones"><a href="${TEXTO}" target="_blank" rel="noopener">Leer la Biblia en vatican.va</a><a href="#acerca">Acerca de este mapa</a></div>`;
+  const pie = `<div class="dos"><a class="b m" href="#buscar">${icono('libro')}<span>Buscar versículo</span></a><a class="b m" href="#lugares">${icono('pin')}<span>Buscar lugar</span></a><a class="b m" href="#viajes">${icono('camino')}<span>Ver viajes</span></a><a class="b m" href="#distancia">${icono('regla')}<span>Medir distancia</span></a></div><a class="b m guarda" href="#mis"><svg aria-hidden="true" viewBox="0 0 24 24"><polygon points="${estrella(12, 12.6, 10.5)}"/></svg>Mis lugares</a><a class="b m" href="#comparar">${icono('cuatro')}<span>Comparar los Evangelios</span></a><p class="s">También podés tocar un lugar en el mapa.</p>${seguir}<div class="acciones"><a href="${TEXTO}" target="_blank" rel="noopener">Leer la Biblia en vatican.va</a><a href="#acerca">Acerca de este mapa</a></div>`;
   if (!ref) {
     mostrar(`<h1 tabindex="-1">¿Qué estás leyendo?</h1><p>No tengo la lectura de hoy. Buscá el pasaje en tu Biblia y te muestro dónde pasa.</p>${pie}`, 'inicio');
     return enfocar('');
@@ -237,7 +240,7 @@ function buscar(b, c) {
   if (!NOMBRE[b]) b = '';
   if (!b || !D.versiculos[b][c - 1]) c = 0;
   const n = (k, h) => `<div class="num">${Array.from({ length: k }, (_, i) => `<a class="b" href="${h(i + 1)}">${i + 1}</a>`).join('')}</div>`;
-  const cuerpo = !b ? `<h1 tabindex="-1">¿Qué estás leyendo?</h1><p>Elegí el Evangelio.</p><div class="dos">${LIBROS.map((x) => `<a class="b r" href="#buscar/${x}">${NOMBRE[x]}</a>`).join('')}</div>`
+  const cuerpo = !b ? `<h1 tabindex="-1">¿Qué estás leyendo?</h1><p>Elegí el Evangelio.</p><div class="dos">${LIBROS.map((x) => `<a class="b m" href="#buscar/${x}">${NOMBRE[x]}</a>`).join('')}</div>`
     : !c ? `<h1 tabindex="-1">${NOMBRE[b]}</h1><p>Elegí el capítulo.</p>${n(D.versiculos[b].length, (i) => `#buscar/${b}/${i}`)}`
       : `<h1 tabindex="-1">${NOMBRE[b]} ${c}</h1><p>Elegí el versículo.</p>${n(D.versiculos[b][c - 1], (i) => `#leer/${b}.${c}.${i}`)}`;
   mostrar(`<a class="volver" href="${!b ? '#' : !c ? '#buscar' : `#buscar/${b}`}">${flecha}${!b ? 'Inicio' : !c ? 'Evangelios' : NOMBRE[b]}</a>${cuerpo}`, 'sinmapa', 'Buscar');
@@ -262,24 +265,49 @@ ${si ? `<p class="s">Sigue: ${esc(si.t)} (${NOMBRE[si.b]} ${si.c}, ${si.v})</p>`
   enfocar(e.l);
 }
 const nombrado = (n) => idDe(n) ? `<a href="#lugar/${idDe(n)}">${esc(n)}</a>` : esc(n);
+const CLAVES = Object.fromEntries(LISTA.map((i) => [i, [D.lugares[i].n, ...D.lugares[i].o].map(plano)]));
+// Bibles spell the same name in several ways (Jesbón, Hesbón, Heshbon): letters that sound alike count as one.
+const suena = (s) => s.replace(/[^a-z]/g, '').replace(/ch|sh/g, 's').replace(/qu|[kq]/g, 'c').replace(/c(?=[ei])|z/g, 's').replace(/^[hj]|h/g, '').replace(/j|g(?=[ei])/g, '').replace(/v/g, 'b').replace(/y/g, 'i').replace(/ph/g, 'f').replace(/(.)\1+/g, '$1');
+function difiere(a, b) {
+  let f = Array.from({ length: b.length + 1 }, (_, j) => j);
+  for (let i = 1; i <= a.length; i++) { const g = [i]; for (let j = 1; j <= b.length; j++) g[j] = Math.min(f[j] + 1, g[j - 1] + 1, f[j - 1] + (a[i - 1] !== b[j - 1])); f = g; }
+  return f[b.length];
+}
+function parecidos(x) {
+  const s = suena(x);
+  return LISTA.map((i) => [i, Math.min(...CLAVES[i].map((n) => { const m = suena(n); return m === s ? 0 : Math.min(difiere(m, s) / Math.max(m.length, s.length, 1), difiere(n, x) / Math.max(n.length, x.length)); }))])
+    .filter((p) => p[1] <= .34).sort((a, b) => a[1] - b[1] || (D.lugares[b[0]].q || 0) - (D.lugares[a[0]].q || 0)).slice(0, 8).map((p) => p[0]);
+}
 // One list for looking up a place and for choosing either end of a distance.
-function listaLugares({ titulo, texto, volver, ir, sin }) {
+function listaLugares({ titulo, texto, volver, ir, sin, conPunto }) {
+  let todos = false;
   mostrar(`<a class="volver" href="${volver[0]}">${flecha}${volver[1]}</a><h1 tabindex="-1">${titulo}</h1>
 <label class="busca">${texto}<input id="q" type="search" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"></label>
-<div id="lista"></div><p id="nada" role="status"></p>`, 'sinmapa', titulo);
+<p id="nada" role="status"></p><div id="lista"></div>`, 'sinmapa', titulo);
   const q = $('#q'), pone = () => {
     const x = plano(q.value.trim()), r = LISTA.filter((i) => i !== sin).map((i) => {
-      const l = D.lugares[i], n = [l.n, ...l.o].map(plano);
-      return [i, !x || n.some((m) => m.startsWith(x)) ? 0 : n.some((m) => m.includes(x)) ? 1 : plano(l.hoy).includes(x) ? 2 : 3];
-    }).filter((p) => p[1] < 3).sort((a, b) => a[1] - b[1]);
-    $('#lista').innerHTML = r.map(([i]) => { const l = D.lugares[i]; return `<a class="fila" href="${ir(i)}"><span><strong>${esc(l.n)}</strong><span class="s">${esc(l.o.length && x ? `${l.o.join(', ')}. ${l.hoy}` : l.hoy)}</span></span></a>`; }).join('');
-    $('#nada').textContent = r.length ? '' : 'No encuentro ese lugar. Probá con otro nombre o con menos letras.';
+      const l = D.lugares[i], n = CLAVES[i];
+      return [i, !x ? (l.m && !todos ? 9 : 0) : n.includes(x) ? 0 : n.some((m) => m.startsWith(x)) ? 1 : n.some((m) => m.includes(x)) ? 2 : plano(l.hoy).includes(x) ? 3 : 9];
+    }).filter((p) => p[1] < 9 && (!conPunto || D.lugares[p[0]].ll)).sort((a, b) => a[1] - b[1] || (x ? (D.lugares[b[0]].q || 0) - (D.lugares[a[0]].q || 0) : 0));
+    // Nothing matches as written: offer the names that sound or look closest.
+    const cerca = !r.length && x.length > 2 ? parecidos(x).filter((i) => i !== sin && (!conPunto || D.lugares[i].ll)) : [];
+    r.push(...cerca.map((i) => [i]));
+    $('#lista').innerHTML = r.slice(0, x ? 60 : 2000).map(([i]) => { const l = D.lugares[i]; return `<a class="fila" href="${ir(i)}"><span><strong>${esc(l.n)}</strong><span class="s">${esc(l.o.length && x ? `${l.o.join(', ')}. ${l.hoy}` : l.hoy)}</span></span></a>`; }).join('') + (!x && !todos ? `<button class="b" id="todos">Ver todos los lugares (${LISTA.length})</button>` : '');
+    if ($('#todos')) $('#todos').onclick = () => { todos = true; pone(); };
+    $('#nada').textContent = cerca.length ? 'No encuentro ese nombre exacto. Quizás sea uno de estos:' : r.length ? '' : 'No encuentro ese lugar. Probá con otro nombre o con menos letras.';
   };
   q.oninput = pone;
   q.onkeydown = (e) => { if (e.key === 'Enter' && q.value.trim()) { const a = $('#lista a'); if (a) location.hash = a.getAttribute('href'); } };
   pone();
 }
 const lugares = () => listaLugares({ titulo: 'Lugares', texto: 'Escribí el nombre, de antes o de hoy', volver: ['#', 'Inicio'], ir: (i) => `#lugar/${i}` });
+// Every passage that names the place, by book.
+function citas(L) {
+  if (!L.c) return '';
+  const f = L.c.map(([b, v]) => `<p class="cita"><b>${D.libros[b]}</b> ${v}</p>`), aviso = L.cerca ? '<p class="s">En estos pasajes tu Biblia puede traer el nombre escrito de otra manera.</p>' : '';
+  if (L.m && f.length < 6) return `<h2>Dónde se nombra en la Biblia</h2>${f.join('')}${aviso}`;
+  return `<details class="citas"><summary>Dónde se nombra en la Biblia (${L.q})</summary>${f.join('')}${aviso}</details>`;
+}
 function lugar(id) {
   if (!LISTA.includes(id)) return lugares();
   const L = D.lugares[id], es = ESC.filter((e) => e.l === id), nombres = [L.n, ...L.o].map(plano);
@@ -289,12 +317,13 @@ function lugar(id) {
   const filas = es.length ? es : nom, resto = filas.slice(4);
   mostrar(`<h1 tabindex="-1">${esc(L.n)}</h1>${L.o.length ? `<p class="s">También: ${esc(L.o.join(', '))}</p>` : ''}
 <p>${esc(L.txt)}</p><p><b>Hoy:</b> ${esc(L.hoy)}.</p>
-${L.s === 's' ? '' : `<div class="cert d"><i></i><span>${SEG[L.s]}</span></div>`}${L.nota ? `<p class="s">${esc(L.nota)}</p>` : ''}
-<div class="dos"><button class="b guarda" id="fav"></button><a class="b" href="#distancia/${id}">Medir distancia</a></div>
+${L.s === 's' ? '' : `<div class="cert d"><i></i><span>${L.ll ? SEG[L.s] : 'No lo marco en el mapa porque no se sabe dónde quedaba.'}</span></div>`}${L.nota ? `<p class="s">${esc(L.nota)}</p>` : ''}
+<div class="dos"><button class="b guarda" id="fav"></button>${L.ll ? `<a class="b" href="#distancia/${id}">Medir distancia</a>` : '<a class="b" href="#lugares">Buscar otro</a>'}</div>
 <p class="s" id="favdice" role="status"></p>
 ${filas.length ? `<h2>${es.length ? 'Qué pasa en este lugar, en los Evangelios' : 'Dónde lo nombran los Evangelios'}</h2><div>${filas.slice(0, 4).map(fila).join('')}${resto.length ? `<details><summary>Ver ${resto.length} más</summary>${resto.map(fila).join('')}</details>` : ''}</div>` : ''}
 ${L.b ? `<h2>En otros libros de la Biblia</h2><div>${L.b.map(([r, t]) => `<div class="pasaje"><strong>${esc(t)}</strong><span class="s">${esc(r)}</span></div>`).join('')}</div>` : ''}
-<div class="acciones"><a href="#lugares">Buscar otro lugar</a>${L.t !== 'r' && L.s !== 'm' ? `<a href="https://www.google.com/maps/search/?api=1&query=${L.ll[1]},${L.ll[0]}" target="_blank" rel="noopener">Ver en Google Maps</a>` : ''}<button data-compartir="${esc(L.n)}">Compartir</button></div>`, '', L.n);
+${citas(L)}
+<div class="acciones"><a href="#lugares">Buscar otro lugar</a>${L.ll && L.t !== 'r' && L.s !== 'm' ? `<a href="https://www.google.com/maps/search/?api=1&query=${L.ll[1]},${L.ll[0]}" target="_blank" rel="noopener">Ver en Google Maps</a>` : ''}<button data-compartir="${esc(L.n)}">Compartir</button></div>`, '', L.n);
   const fav = $('#fav'), pone = (si) => { fav.setAttribute('aria-pressed', si); fav.innerHTML = `<svg aria-hidden="true" viewBox="0 0 24 24"><polygon points="${estrella(12, 12.6, 10.5)}"/></svg>${si ? 'Guardado' : 'Guardar'}`; };
   pone(misLugares().includes(id));
   fav.onclick = () => {
@@ -311,14 +340,15 @@ function mis() {
     : '<p>Todavía no guardaste ningún lugar.</p><p>Abrí un lugar y tocá “Guardar”. Después lo encontrás acá, y en el mapa aparece con una estrella.</p>'}
 <a class="b" href="#lugares">Buscar un lugar</a>`, l.length ? '' : 'sinmapa', 'Mis lugares');
   if (!l.length) return;
-  const P = l.map((i) => D.lugares[i]);
-  if (P.length === 1) return enfocar(l[0]);
-  foco = null; ruta = null; encuadrar(P.map((p) => [p.x, p.y]));
+  const P = l.map((i) => D.lugares[i]).filter((p) => p.ll);
+  foco = null; ruta = null;
+  if (P.length < 2) return enfocar(P.length ? D.lugares[l[0]].ll ? l[0] : l.find((i) => D.lugares[i].ll) : '');
+  encuadrar(P.map((p) => [p.x, p.y]));
 }
 function distancia(a, b) {
-  if (!LISTA.includes(a)) return listaLugares({ titulo: '¿Desde dónde?', texto: 'Escribí el primer lugar', volver: ['#', 'Inicio'], ir: (i) => `#distancia/${i}` });
+  if (!LISTA.includes(a) || !D.lugares[a].ll) return listaLugares({ titulo: '¿Desde dónde?', texto: 'Escribí el primer lugar', volver: ['#', 'Inicio'], ir: (i) => `#distancia/${i}`, conPunto: true });
   const A = D.lugares[a], B = D.lugares[b];
-  if (!LISTA.includes(b) || a === b) return listaLugares({ titulo: '¿Hasta dónde?', texto: `Primer lugar: ${esc(A.n)}. Escribí el segundo`, volver: ['#distancia', 'Cambiar el primer lugar'], ir: (i) => `#distancia/${a}/${i}`, sin: a });
+  if (!LISTA.includes(b) || !D.lugares[b].ll || a === b) return listaLugares({ titulo: '¿Hasta dónde?', texto: `Primer lugar: ${esc(A.n)}. Escribí el segundo`, volver: ['#distancia', 'Cambiar el primer lugar'], ir: (i) => `#distancia/${a}/${i}`, sin: a, conPunto: true });
   const km = recta(A.ll, B.ll), cam = D.km[`${a}-${b}`] || D.km[`${b}-${a}`], lejos = afuera(A) || afuera(B), centro = [a, b].filter(extenso), dudoso = [A, B].filter((l) => l.s === 'm' || l.s === 'd');
   const largo = (k) => k < 1 ? `${Math.max(50, Math.round(k * 20) * 50)} m` : k < 3 ? `${k.toFixed(1).replace('.', ',')} km` : `${redondo(Math.round(k)).toLocaleString('es-AR')} km`;
   // Without a recorded road, a walk is taken as a third longer than the straight line.
@@ -395,13 +425,13 @@ ${t.v.length > 1 ? `<div class="par" id="var">${t.v.map((x, i) => `<button data-
     const pos = [mez(v.pts[i][0], v.pts[i + 1][0]), mez(v.pts[i][1], v.pts[i + 1][1])], h = Math.round(mez(v.h[i], v.h[i + 1]) / 10) * 10;
     ruta.hecho = [...v.pts.slice(0, i + 1), pos]; pintar();
     const [px, py] = pantalla(...pos);
-    $('#ruta').insertAdjacentHTML('beforeend', `<circle cx="${px}" cy="${py}" r="10" fill="#fff" stroke="#A81E3C" stroke-width="5"/>`);
+    $('#ruta').insertAdjacentHTML('beforeend', `<circle cx="${px}" cy="${py}" r="10" fill="#fff" stroke="#8C2F20" stroke-width="5"/>`);
     const cerca = CONOCIDOS.map((p) => [Math.hypot(p[1] - pos[0], p[2] - pos[1]), p[0]]).sort((a, b) => a[0] - b[0])[0], P = paradas();
     const lugar = cerca[0] < 25 ? `cerca de ${cerca[1]}` : 'en camino', largo = v.km > A_PIE;
     $('#dia').textContent = u <= 0 ? `Salida: ${P[0][0]}` : u >= 1 ? `Llegada: ${P.at(-1)[0]}` : largo ? `Día ${Math.floor(v.km * u / A_PIE) + 1}, ${lugar}` : lugar[0].toUpperCase() + lugar.slice(1);
     $('#km').textContent = `${Math.round(redondo(v.km) * u)} de ${redondo(v.km)} km, ${h < 0 ? `${-h} m bajo el nivel del mar` : `a ${h} m de altura`}`;
     const lo = Math.min(...v.h), hi = Math.max(...v.h, lo + 300), y = (q) => 62 - (q - lo) / (hi - lo) * 54;
-    $('#perfil').innerHTML = `<path d="M0 66${v.h.map((q, j) => `L${(j / n * 350).toFixed(1)} ${y(q).toFixed(1)}`).join('')}L350 66Z" fill="#DDBB74"/><path d="M${2 + u * 346} 0V66" stroke="#A81E3C" stroke-width="3" vector-effect="non-scaling-stroke"/>`;
+    $('#perfil').innerHTML = `<path d="M0 66${v.h.map((q, j) => `L${(j / n * 350).toFixed(1)} ${y(q).toFixed(1)}`).join('')}L350 66Z" fill="#EACDA0"/><path d="M${2 + u * 346} 0V66" stroke="#8C2F20" stroke-width="3" vector-effect="non-scaling-stroke"/>`;
     $('#av').value = u;
     const b = $('#play'), et = on ? 'Pausar' : 'Reproducir el viaje';
     if (b.getAttribute('aria-label') !== et) { b.setAttribute('aria-label', et); b.innerHTML = `<svg aria-hidden="true" viewBox="0 0 24 24"><path d="${on ? 'M6 4h4v16H6zM14 4h4v16h-4z' : 'M7 4l13 8-13 8z'}"/></svg>`; }
@@ -436,7 +466,7 @@ function acerca() {
 <p>Muestra dónde pasa cada pasaje de los cuatro Evangelios. Sirve para seguir la lectura con tu Biblia al lado.</p>
 <p>La mayoría de los versículos no nombra un lugar. En esos casos, el lugar se deduce del relato o viene de la tradición, y la página lo aclara.</p>
 <p>Cuando dos Evangelios cuentan el mismo hecho en lugares distintos, el mapa respeta a cada uno. Las diferencias están en <a href="#comparar">Comparar los Evangelios</a>.</p>
-<p>También hay lugares del Antiguo Testamento, de los Hechos, de las cartas y del Apocalipsis, con algunos pasajes de cada uno. No están todos.</p>
+<p>También hay lugares del Antiguo Testamento, de los Hechos, de las cartas y del Apocalipsis: en total, ${LISTA.length}. La lista de pasajes de cada lugar sigue los números de El Libro del Pueblo de Dios. En otras Biblias pueden variar un poco.</p>
 <p>Los caminos siguen la red de rutas romanas. En algunos tramos el trazado es una suposición, y ningún Evangelio describe el camino exacto.</p>
 <p>Las distancias son aproximadas, sobre todo cuando no se sabe bien dónde quedaba un lugar. Los tiempos no cuentan descansos ni desvíos.</p>
 <p>El Evangelio del día sigue el calendario de Estados Unidos, así que puede variar en otros países. Está cargado hasta el ${+ult[2]}/${+ult[1]}/${ult[0]}.</p>

@@ -17,9 +17,10 @@ Para cambiar un título, un lugar o una nota: editar `data/` y volver a correr `
 
 Las distancias por camino (`km` en `web/data.js`) salen del paso 2. Los pares sin un camino razonable quedan afuera, y la página muestra solo la línea recta.
 
-## Reconstruir (numpy y Pillow)
-1. `python tools/build_map.py RAW` (teselas Terrarium zoom 9 en `RAW/tiles`, Natural Earth 10m en `RAW/ne`)
-   `python tools/build_world.py RAW` para el mapa amplio (teselas Terrarium zoom 6 en `RAW/mundo`)
+## Reconstruir (numpy, Pillow y scipy)
+1. `python tools/build_map.py RAW` (alturas para los caminos, con las teselas Terrarium zoom 9 en `RAW/tiles`)
+   `python tools/build_world.py RAW` (teselas Terrarium zoom 6 en `RAW/mundo`, Natural Earth 10m en `RAW/ne`)
+   `python tools/build_mosaic.py RAW`: suelo, costas y textura del mosaico. `web/mosaico.js` los dibuja en el teléfono
 2. `python tools/build_routes.py RAW itinere.gpkg ancient.jsonl`
 3. `python tools/build_data.py RAW ancient.jsonl` (lecturas en `RAW/lect/AAAA-MM-DD.json`)
 
