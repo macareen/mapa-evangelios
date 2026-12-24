@@ -1,0 +1,34 @@
+# For Judit, Tobías, Macabeos and the other books OpenBible has no references for.
+# id, or name in lower case without accents | where it is not the place: book, book chapter:verse, or *
+b-kue|*
+b-thebes|*
+b-misgab|*
+b-myra|*
+b-parah|*
+b-addon|*
+b-zimri|*
+b-hazar-addar|*
+b-geba-1|*
+b-libnah-2|*
+betania|*
+sicar|*
+sin|*
+david|*
+santo|*
+jebuseos|*
+ama|*
+sira|*
+agar|*
+la bendicion|*
+cana|Sir
+efraim|Sir
+mgrande|*
+llanura|*
+# =name shared by several places|the one meant in these books
+=libano|b-lebanon
+=galaad|galaad
+=samaria|sam
+=judea|judea
+=sion|jer
+=grecia|b-greece
+=jamat|b-hamath-1

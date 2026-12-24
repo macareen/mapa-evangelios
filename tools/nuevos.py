@@ -122,6 +122,11 @@ def nuevos(anc,paises):
         else:
             q.update(s='m',hoy='Nadie sabe dónde quedaba' if d=='unknown location' else 'No se sabe dónde quedaba, ni si era el nombre de un lugar')
         o.append(q)
+    for i,n,otros,txt,w,s,ty,hoy in rows('otros.txt'):
+        q=dict(id='o-'+i,n=n,o=[x for x in otros.split(';') if x],m=1,t=ty,txt=txt)
+        if w: ll=[float(c) for c in w.split(',')];q.update(ll=ll,s='r' if ty=='r' else s,hoy=', '.join(x for x in(hoy,rumbo(ll)) if x))
+        else: q.update(s='m',hoy=hoy)
+        o.append(q)
     return o
 if __name__=='__main__':
     import collections

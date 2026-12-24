@@ -1,0 +1,76 @@
+# Lugares que OpenBible no trae con versículos: los libros de Tobías, Judit y Macabeos.
+# id | nombre | otros nombres ; | qué es | lon,lat (vacío: no se sabe) | s=seguro d=discutido | p=pueblo r=región a=agua | hoy
+modin|Modín||Pueblo de Matatías y sus hijos, los Macabeos. Acá empezó la rebelión contra el rey Antíoco.|34.99,31.93|d|p|Cerca de Modiín, en Israel
+adasa|Adasá|Adasa|Acá Judas Macabeo venció a Nicanor.|35.1636,31.8488|s|p|Khirbet Adasa, al norte de Jerusalén
+acrabatena|Acrabatena|Acrabatén|Región donde Judas Macabeo peleó contra los edomitas.||d|r|No se sabe bien. Quizás al sur del Mar Muerto
+alema|Alemá||Ciudad de Galaad donde había judíos prisioneros. Los liberó Judas Macabeo.|36.25,32.77|d|p|Quizás Ilma, en el sur de Siria
+arados|Arados|Arvad|Isla y puerto de Fenicia. A sus habitantes les llegó una carta de Roma a favor de los judíos.|35.858,34.856|s|p|Isla de Arwad, en Siria
+arbata|Arbatá||Zona de donde Simón Macabeo llevó a los judíos a Judea, para protegerlos.||d|r|No se sabe bien. Quizás entre Galilea y Samaría
+arbela|Arbela||Zona de Galilea por donde pasó el ejército de Báquides.|35.4838,32.8151|s|p|Arbel, junto al lago de Galilea, en Israel
+mesalot|Mesalot||Lugar en la zona de Arbela que tomó el ejército de Báquides.||d|p|No se sabe. Quizás las cuevas de Arbel, en Israel
+asfar|Cisterna de Asfar|Asfar|Pozo en el desierto de Técoa donde acamparon Jonatán y Simón Macabeo.||d|a|No se sabe. Al sudeste de Belén
+bascama|Bascamá|Bascama|Lugar donde Trifón mató a Jonatán Macabeo.||d|p|No se sabe. En Galaad o cerca del lago de Galilea
+bean|Beán||Grupo que atacaba a los viajeros. Judas Macabeo destruyó sus torres.||d|p|No se sabe
+berzet|Berzet||Lugar donde acampó el ejército de Báquides antes de la batalla en que murió Judas Macabeo.|35.215,31.905|d|p|Quizás Al-Bireh, al norte de Jerusalén
+elasa|Elasá|Elasa|Lugar donde acampó Judas Macabeo antes de su última batalla.|35.19,31.895|d|p|Cerca de Ramala, en Cisjordania (Palestina)
+betbasi|Betbasí|Betbasi|Fortaleza en el desierto que reconstruyeron Jonatán y Simón Macabeo.|35.225,31.69|s|p|Ruinas cerca de Belén, en Cisjordania (Palestina)
+betzacaria|Betzacaría|Bet Zacaría|Lugar de la batalla contra los elefantes del rey, donde murió Eleazar, hermano de Judas Macabeo.|35.125,31.665|s|p|Beit Zakariya, al sudoeste de Belén
+betzet|Betzet||Lugar donde acampó Báquides cuando salió de Jerusalén.|35.12,31.63|d|p|Quizás Beit Zeita, al sur de Belén
+bosora|Bosorá|Bosora|Ciudad de Galaad que tomó Judas Macabeo para liberar a los judíos.|36.482,32.518|s|p|Bosra, en el sur de Siria
+bosor2|Bosor de Galaad|Bosor|Ciudad donde había judíos prisioneros. Los liberó Judas Macabeo.|36.34,32.84|d|p|Quizás Busr al-Harir, en el sur de Siria
+casfo|Casfó|Caspín|Ciudad fortificada que tomó Judas Macabeo.|35.81,32.85|d|p|Quizás Khisfin, en los Altos del Golán
+maqued|Maqued||Ciudad de Galaad donde había judíos prisioneros. Los liberó Judas Macabeo.||d|p|No se sabe. En el sur de Siria
+datema|Datemá|Datema|Fortaleza donde se refugiaron los judíos de Galaad.||d|p|No se sabe. En el sur de Siria o el norte de Jordania
+rafon|Rafón||Lugar junto a un torrente donde Judas Macabeo venció a Timoteo.|35.99,32.88|d|p|Quizás Al-Rafah, en el sur de Siria
+efrongalaad|Efrón de Galaad|Efrón|Ciudad fuerte que no dejó pasar a Judas Macabeo y a los que volvían a Judea.|35.72,32.55|d|p|Quizás At-Taiyiba, en el norte de Jordania
+jaraca|Járaca||Lugar donde vivían los judíos llamados tubienos.||d|p|No se sabe. Al este del Jordán
+cafarsalama|Cafarsalamá|Cafarsalama|Lugar donde Judas Macabeo venció a Nicanor por primera vez.|35.17,31.87|d|p|Quizás cerca de Gabaón, al norte de Jerusalén
+cafenata|Cafenatá|Cafenata|Parte de la muralla de Jerusalén que arregló Jonatán Macabeo.||d|p|No se sabe qué parte era. En Jerusalén
+asaramel|Asaramel||Lugar donde el pueblo honró a Simón Macabeo. Quizás era un patio del Templo.||d|p|No se sabe. Quizás en Jerusalén
+doc|Fortaleza de Doc|Doc|Fortaleza donde mataron a Simón Macabeo durante un banquete.|35.43,31.875|s|p|Monte de la Tentación, junto a Jericó
+eleutero|Río Eléutero|Eléutero;Eléuteros|Río que marcaba el límite norte de Fenicia.|35.97,34.63|s|a|Río Nahr al-Kabir, entre el Líbano y Siria
+escaleratiro|Escalera de Tiro||Montaña que llega hasta el mar, al sur de Tiro.|35.104,33.093|s|p|Rosh Hanikra, en la frontera entre Israel y el Líbano
+ortosia|Ortosia|Ortosía|Puerto de Fenicia adonde escapó Trifón.|35.96,34.51|s|p|Al norte de Trípoli, en el Líbano
+tripoli|Trípoli||Puerto donde desembarcó Demetrio con su ejército.|35.83,34.435|s|p|Trípoli, en el Líbano
+celesiria|Celesiria||Provincia griega que abarcaba el Líbano, Palestina y el sur de Siria.|35.95,33.85|s|r|Partes del Líbano, Siria, Jordania, Israel y Palestina
+antilibano|Antilíbano||Cadena de montañas al este del Líbano.|36.25,33.85|s|r|Montañas entre el Líbano y Siria
+dafne|Dafne||Lugar cerca de Antioquía donde se refugió el sumo sacerdote Onías.|36.137,36.13|s|p|Harbiye, en el sur de Turquía
+malos|Malos||Ciudad de Cilicia que se rebeló contra el rey Antíoco.|35.48,36.77|d|p|Cerca de Karataş, en el sur de Turquía
+nabata|Nabatá|Nabata|Lugar de donde venía la novia en la boda de los jambritas.||d|p|No se sabe. Quizás cerca de Madaba, en Jordania
+desau|Desau||Poblado donde pelearon los soldados de Nicanor y los de Simón Macabeo.||d|p|No se sabe. En Judea
+persepolis|Persépolis||Ciudad de Persia. El rey Antíoco quiso saquearla y tuvo que huir.|52.891,29.935|s|p|Ruinas de Persépolis, en Irán
+esparta|Esparta|Lacedemonia|Ciudad griega que hizo un pacto de amistad con los judíos.|22.4236,37.0819|s|p|Esparta, en el sur de Grecia
+delos|Delos||Isla griega adonde llegó una carta de Roma a favor de los judíos.|25.268,37.397|s|p|Isla de Delos, en Grecia
+mindos|Mindos||Ciudad adonde llegó una carta de Roma a favor de los judíos.|27.24,37.05|s|p|Gümüşlük, en la costa oeste de Turquía
+sicion|Sición||Ciudad griega adonde llegó una carta de Roma a favor de los judíos.|22.72,37.98|s|p|Sición, cerca de Corinto (Grecia)
+caria|Caria||Región adonde llegó una carta de Roma a favor de los judíos.|28.2,37.4|s|r|Sudoeste de Turquía
+halicarnaso|Halicarnaso||Ciudad adonde llegó una carta de Roma a favor de los judíos.|27.43,37.04|s|p|Bodrum, en Turquía
+faselida|Fasélida||Puerto adonde llegó una carta de Roma a favor de los judíos.|30.55,36.525|s|p|Ruinas cerca de Antalya, en Turquía
+side|Side||Puerto adonde llegó una carta de Roma a favor de los judíos.|31.39,36.77|s|p|Side, en la costa sur de Turquía
+gortina|Gortina||Ciudad de Creta adonde llegó una carta de Roma a favor de los judíos.|24.947,35.063|s|p|Ruinas de Gortina, en Creta (Grecia)
+sampsamo|Sámpsamo||Lugar adonde llegó una carta de Roma a favor de los judíos.||d|p|No se sabe. Quizás Samsun, en el norte de Turquía
+betulia|Betulia||Ciudad de Judit, que la salvó del general Holofernes.||d|p|No se sabe. El relato la pone cerca de Dotán, en el norte de Cisjordania
+betomestaim|Betomestaim||Pueblo vecino a Betulia.||d|p|No se sabe. Cerca de Dotán, en el norte de Cisjordania
+belmain|Belmain|Belbaim;Belamón|Pueblo cerca de Dotán y de Betulia.|35.29,32.447|d|p|Quizás Ibleam, junto a Yenín, en Cisjordania (Palestina)
+ciamon|Ciamón||Lugar frente a la llanura de Esdrelón hasta donde llegaba el campamento de Holofernes.|35.108,32.664|d|p|Quizás Yokneam, en Israel
+egrebel|Egrebel||Pueblo hasta donde llegaron las tropas que rodeaban Betulia.|35.344,32.127|d|p|Quizás Aqraba, en Cisjordania (Palestina)
+cus2|Cus (cerca de Egrebel)|Cus|Pueblo junto al torrente Mocmur.|35.25,32.135|d|p|Quizás Quza, al sur de Nablus, en Cisjordania (Palestina)
+mocmur|Torrente Mocmur|Mocmur|Arroyo cerca de Egrebel.||d|a|No se sabe. Al sur de Nablus, en Cisjordania
+cona|Coná||Pueblo al que avisaron que venía el ejército de Holofernes.||d|p|No se sabe
+joba|Jobá|Jobai|Pueblo al que avisaron que venía el ejército de Holofernes.||d|p|No se sabe
+esora|Esorá||Pueblo al que avisaron que venía el ejército de Holofernes.||d|p|No se sabe
+bebai|Bebai||Pueblo al que avisaron de la victoria de Judit.||d|p|No se sabe
+cola|Colá||Pueblo al que avisaron de la victoria de Judit.||d|p|No se sabe
+betane|Betané||Pueblo cerca de Jerusalén que nombra el libro de Judit.||d|p|No se sabe. Al sur de Jerusalén
+jelus|Jelús||Pueblo del sur que nombra el libro de Judit.|34.652,31.097|d|p|Quizás Halutza, en el Néguev (Israel)
+jeleon|Jeleón||Pueblo junto al desierto que nombra el libro de Judit.||d|p|No se sabe
+sur2|Sur (en la costa)|Sur|Pueblo de la costa que se asustó al ver llegar a Holofernes.||d|p|No se sabe. Quizás Dor, en la costa de Israel
+bectilet|Llanura de Bectilet|Bectilet|Llanura donde acampó el ejército de Holofernes.||d|r|No se sabe. En el norte de Siria o el sur de Turquía
+hidaspes|Río Hidaspes|Hidaspes|Río que nombra el libro de Judit, junto con el Éufrates y el Tigris.||d|a|No se sabe. Quizás el río Karkheh, en Irán
+ragues|Ragués|Ragau|Ciudad de Media donde vivía Gabael, el que le guardaba la plata a Tobit.|51.43,35.59|s|p|Ciudad de Rey, junto a Teherán, en Irán
+caserin|Caserín||Lugar frente a Nínive, donde Tobías y Rafael se adelantaron para llegar a casa.||d|p|No se sabe. Cerca de Mosul, en Irak
+tisbe2|Tisbé de Galilea|Tisbé|Pueblo de Tobit, antes de que lo llevaran a Nínive.|35.5397,33.0286|d|p|Quizás al sur de Cades de Neftalí, en el norte de Israel
+sefet|Sefet||Pueblo de Galilea cercano al de Tobit.|35.496,32.966|d|p|Quizás Safed, en el norte de Israel
+tamnata|Tamnatá||Ciudad de Judea que fortificó Báquides.||d|p|No se sabe. En Judea
+tefon|Tefón||Ciudad de Judea que fortificó Báquides.||d|p|No se sabe. En Judea
+oquina|Oquina||Lugar de la costa que se asustó al ver llegar a Holofernes.||d|p|No se sabe. Quizás Tolemaida (Acre), en Israel

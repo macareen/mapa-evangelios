@@ -12,7 +12,7 @@ ascalon|Ascalón|p|Ashkelon|s|Ashkelon, en la costa de Israel||Puerto de los fil
 ecron|Ecrón|p|Ekron|s|Tel Miqne, en el centro de Israel|Acarón|Ciudad filistea desde donde devolvieron el Arca.|1Sam 5:10=El Arca llega a Ecrón;2Re 1:2=El rey enfermo consulta a otro dios
 laquis|Laquis|p|Lachish|s|Tel Lakhish, en el sur de Israel||Ciudad fortificada de Judá. La tomó el rey de Asiria.|Jos 10:31=Josué toma Laquis;2Re 18:14=Ezequías le paga al rey de Asiria
 meguido|Meguido|p|Megiddo|s|Tel Megiddo, en el norte de Israel|Armagedón;Harmagedón|Ciudad que cuidaba el paso entre la costa y el norte. El Apocalipsis usa su nombre, Harmagedón.|2Re 23:29=La muerte del rey Josías;Ap 16:16=Harmagedón
-jasor|Jasor|p|Hazor 1|s|Tel Hazor, en el norte de Israel|Hasor|La ciudad más grande de Canaán en tiempos de Josué.|Jos 11:10=Josué conquista Jasor;Jue 4:2=Débora y Barac
+jasor|Jasor|p|Hazor 1|s|Tel Hazor, en el norte de Israel|Hasor;Asor|La ciudad más grande de Canaán en tiempos de Josué.|Jos 11:10=Josué conquista Jasor;Jue 4:2=Débora y Barac
 dan|Dan|p|Dan|s|Tel Dan, en el norte de Israel|Lais|Ciudad del extremo norte. "De Dan a Berseba" quiere decir todo el país.|Jue 18:29=La tribu de Dan se instala;1Re 12:29=El ternero de oro en Dan
 izreel|Izreel|p|Jezreel 2|s|Tel Yizreel, en el norte de Israel|Jezrael|Ciudad donde el rey Ajab tenía un palacio, junto a la viña de Nabot.|1Re 21:1=La viña de Nabot;2Re 9:30=La muerte de Jezabel
 carmelo|Monte Carmelo|p|Mount Carmel|s|Monte Carmelo, junto a Haifa, en Israel|Carmelo|Monte frente al mar. Acá Elías desafió a los profetas de Baal.|1Re 18:19=Elías y los profetas de Baal;2Re 4:25=La mujer de Sunám busca a Eliseo
@@ -47,7 +47,7 @@ tisbe|Tisbé|p|35.72,32.37|m|Al-Istib, en Jordania||Pueblo del profeta Elías.|1
 quison|Torrente Quisón|a|Kishon|s|Río Kishon, en el norte de Israel|Quisón;Cisón|Arroyo donde fue vencido el ejército de Sísara.|Jue 4:7=Débora y Barac;1Re 18:40=El fin de los profetas de Baal
 jesbon|Jesbón|p|Heshbon|s|Hisban, en Jordania|Hesebón|Capital del rey amorreo Sijón.|Nm 21:26=La victoria sobre Sijón
 lidda|Lida|p|Lod|s|Lod, en Israel|Lod;Lydda|Acá Pedro sanó a Eneas, que era paralítico.|Hch 9:32=Pedro sana a Eneas
-gosen|Gosen|r|31.9,30.75|r|Delta oriental del Nilo, en Egipto|Goshen|Región de Egipto donde vivió la familia de Jacob.|Gn 47:1=Jacob y sus hijos en Egipto;Ex 8:18=Las plagas no llegan a Gosen
+gosen|Gosen|r|31.9,30.75|r|Delta oriental del Nilo, en Egipto|Goshen;Gesén|Región de Egipto donde vivió la familia de Jacob.|Gn 47:1=Jacob y sus hijos en Egipto;Ex 8:18=Las plagas no llegan a Gosen
 ramses|Ramsés|p|Rameses|d|Qantir, en Egipto|Rameses|Ciudad que construyeron los israelitas esclavos. De ahí salió el Éxodo.|Ex 1:11=Los israelitas, esclavos en Egipto;Ex 12:37=La salida de Egipto
 menfis|Menfis|p|Memphis|s|Mit Rahina, cerca de El Cairo, en Egipto|Nof|Antigua capital de Egipto.|Jr 44:1=Los judíos que viven en Egipto
 marrojo|Mar Rojo|a|Red Sea 1|d|Entre Egipto y Arabia|Mar de las Cañas;Mar de los Juncos|El mar que cruzó Israel al salir de Egipto. El lugar del cruce es discutido.|Ex 14:21=El paso del mar;Ex 15:22=Del mar al desierto

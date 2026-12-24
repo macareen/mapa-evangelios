@@ -34,7 +34,7 @@ Negeb|=neguev||
 Jordan Valley|Valle del Jordán|Llanura del Jordán;Distrito del Jordán|Valle bajo y con agua que Lot eligió para vivir.
 Zoar|Soar|Segor;Belá|Pueblo chico donde se refugió Lot cuando Sodoma fue destruida.
 Hebron|=hebron||
-Elam|Elam|Elamitas|País al este de Babilonia, con capital en Susa.
+Elam|Elam|Elamitas;Elimaida;Elimeos|País al este de Babilonia, con capital en Susa.
 Ellasar|Elasar|Elasar|Reino de uno de los reyes que pelearon contra Sodoma en tiempos de Abraham.
 Goiim 1|Goím|Goim|Pueblo de uno de los reyes que pelearon contra Sodoma en tiempos de Abraham.
 Salt Sea|=mmuerto|Mar de la Sal;Mar Salado|
@@ -91,7 +91,7 @@ River 3|>Rehoboth 2||
 Mezahab|Mezahab|Mé Zahab|Nombre que aparece en la lista de los reyes de Edóm.
 Pau|Pau|Paí|Ciudad de un rey de Edóm.
 Valley of Hebron|Valle de Hebrón||Valle desde donde Jacob mandó a José a buscar a sus hermanos.
-Dothan|Dotán|Dotain|Lugar donde los hermanos de José lo vendieron.
+Dothan|Dotán|Dotain;Dotaim|Lugar donde los hermanos de José lo vendieron.
 Chezib|>Achzib 1|Quezib|
 Timnah 3|>Timnah 2||
 Enaim|Enaim|Enaím;Enam|Lugar en el camino a Timná donde Judá encontró a Tamar.
@@ -269,7 +269,7 @@ Beth-horon|Bet Jorón|Bet Jorón de Abajo;Bet Jorón de Arriba;Bet Horón|Dos pu
 Makkedah|Maquedá|Maceda|Lugar con la cueva donde se escondieron cinco reyes.
 Valley of Aijalon|Valle de Aialón|Aialón;Ayalón;Valle de Ayalón|Valle donde Josué pidió que se detuviera la luna.
 Libnah 1|Libná|Libna|Ciudad cananea que conquistó Josué.
-Gezer|Guézer|Gazara;Gézer;Gezer|Ciudad que el Faraón le regaló a la hija cuando se casó con Salomón. En Macabeos se llama Gazara.
+Gezer|Guézer|Gazara;Gézer;Gezer;Guéser|Ciudad que el Faraón le regaló a la hija cuando se casó con Salomón. En Macabeos se llama Gazara.
 Debir 1|Debir|Quiriat Séfer;Quiriat Saná|Ciudad que conquistó Otniel.
 Goshen 2|Región de Gosen|Gosen|Zona del sur de Judá. No es la Gosen de Egipto.
 Achshaph|Acsaf|Axaf|Ciudad cananea que conquistó Josué.
@@ -295,7 +295,7 @@ Shimron-meron|>Shimron||
 Taanach|Taanac|Tanac|Ciudad cananea de la llanura de Izreel.
 Jokneam|Iocneam|Iocneám;Iocmeam|Ciudad cerca del monte Carmelo.
 Kedesh 1|Quédes de Neftalí|Quedes;Cadés de Galilea;Quedés|Ciudad de refugio en Galilea. De ahí era Barac.
-Dor|Dor|Nafat Dor|Puerto al sur del monte Carmelo.
+Dor|Dor|Nafat Dor;Dora|Puerto al sur del monte Carmelo.
 Galilee 2|=gal|Galilea de los paganos|
 Goiim 2|=gal||
 Tirzah|Tirsá|Tirsa|Primera capital del reino del norte, antes de Samaría.
@@ -987,7 +987,7 @@ Javan|Iaván|Javán;Grecia|Nombre antiguo de Grecia.
 Lud 1|Lud|Lidia;Ludim|Región del oeste de la actual Turquía. Holofernes la atacó, según el libro de Judit.
 Put|>Libya|Put|
 Tubal|Tubal||Pueblo lejano, al norte.
-Tahpanhes|Tafnis|Tajpanjés;Tafnes|Ciudad de Egipto adonde llevaron a Jeremías.
+Tahpanhes|Tafnis|Tajpanjés;Tafnes;Tafne|Ciudad de Egipto adonde llevaron a Jeremías.
 Mount Ephraim|Montaña de Efraím|Montañas de Efraím|Zona de montañas en el centro del país.
 Uphaz|>Ophir|Ufaz|
 People’s Gate|Puerta de los Hijos del Pueblo|Puerta del Pueblo;Puerta de Benjamín|Puerta de Jerusalén donde habló Jeremías.
@@ -1042,7 +1042,7 @@ Raamah|Raamá|Ramá;Regma|Lugar de Arabia que comerciaba con Tiro.
 Canneh|>Calneh 2|Cané|
 Chilmad|Quilmad||Lugar que comerciaba con Tiro.
 Migdol 3|>Migdol 2||
-Libya|Libia|Put;Libios|País al oeste de Egipto.
+Libya|Libia|Put;Libios;Fud|País al oeste de Egipto.
 Pelusium|=pelusio|Sin|
 Pi-beseth|Pi Béset|Bubastis;Bubaste|Ciudad del norte de Egipto.
 Magog|Magog|Gog;Gog y Magog|País de Gog, el enemigo del pueblo de Dios en Ezequiel y en el Apocalipsis.
@@ -1072,7 +1072,7 @@ Valley of Shittim|Valle de las Acacias|Valle de Sitím;Torrente de las Acacias|V
 Beth-eden|>Eden 2||
 Valley of Aven|Valle de Avén|Bicat Aven;Bicat Avén|Valle de Siria.
 Harmon|=hermon|Harmón|
-Karnaim|Carnaim|Carnaím;Carnain;Carnáin|Ciudad al este del Jordán. En Macabeos tenía un templo pagano.
+Karnaim|Carnaim|Carnaím;Carnain;Carnáin;Carnión|Ciudad al este del Jordán. En Macabeos tenía un templo pagano.
 Brook of the Arabah|Torrente de la Arabá||Arroyo que marcaba el límite sur, según Amós.
 Mount Esau|=edom|Montaña de Esaú|
 Sepharad|=sardes|Sefarad|

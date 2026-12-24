@@ -1,124 +1,192 @@
-bel|Gen 35:16;Gen 35:19;Gen 48:7;Judg 17:7;Judg 17:8;Judg 17:9;Judg 19:1;Judg 19:2;Judg 19:18;1Sam 16:1;1Sam 16:4;1Sam 16:18;1Sam 17:12;1Sam 17:15;1Sam 17:58;1Sam 20:6;1Sam 20:28;2Sam 2:32;2Sam 21:19;2Sam 23:14;2Sam 23:15;2Sam 23:16;2Sam 23:24;Jer 41:17
-jer|Gen 14:18;Josh 10:1;Josh 10:3;Josh 10:5;Josh 10:23;Josh 12:10;Josh 15:63;Josh 18:28;Judg 1:7;Judg 1:8;Judg 1:21;Judg 19:10;Judg 19:11;1Sam 17:54;2Sam 5:5;2Sam 5:6;2Sam 5:7;2Sam 5:9;2Sam 5:13;2Sam 5:14;2Sam 6:10;2Sam 6:12;2Sam 6:16;2Sam 8:7;2Sam 9:13;2Sam 10:14;2Sam 11:1;2Sam 11:12;2Sam 11:22;2Sam 12:31;2Sam 13:30;2Sam 13:32;2Sam 14:23;2Sam 14:28;2Sam 15:8;2Sam 15:11;2Sam 15:13;2Sam 15:14;2Sam 15:29;2Sam 15:33;2Sam 15:37;2Sam 16:3;2Sam 16:15;2Sam 17:20;2Sam 19:17;2Sam 19:20;2Sam 19:25;2Sam 19:34;2Sam 20:2;2Sam 20:3;2Sam 20:7;2Sam 20:22;2Sam 24:8;2Sam 24:16;1Kgs 1:38;1Kgs 2:10;1Kgs 2:11;1Kgs 2:36;1Kgs 2:38;1Kgs 2:41;1Kgs 3:1;1Kgs 3:15;1Kgs 8:2;1Kgs 9:15;1Kgs 9:19;1Kgs 9:24;1Kgs 10:2;1Kgs 10:26;1Kgs 10:27;1Kgs 11:7;1Kgs 11:13;1Kgs 11:27;1Kgs 11:29;1Kgs 11:32;1Kgs 11:36;1Kgs 11:43;1Kgs 12:18;1Kgs 12:21;1Kgs 12:27;1Kgs 12:28;1Kgs 14:21;1Kgs 14:25;1Kgs 14:31;1Kgs 15:2;1Kgs 15:4;1Kgs 15:8;1Kgs 15:10;1Kgs 15:24;1Kgs 22:42;1Kgs 22:51;2Kgs 8:17;2Kgs 8:24;2Kgs 8:26;2Kgs 9:28;2Kgs 12:2;2Kgs 12:18;2Kgs 12:22;2Kgs 14:2;2Kgs 14:13;2Kgs 14:19;2Kgs 14:20;2Kgs 15:2;2Kgs 15:7;2Kgs 15:33;2Kgs 15:38;2Kgs 16:2;2Kgs 16:5;2Kgs 16:20;2Kgs 18:2;2Kgs 18:17;2Kgs 18:22;2Kgs 18:35;2Kgs 19:10;2Kgs 19:21;2Kgs 19:31;2Kgs 21:2;2Kgs 21:4;2Kgs 21:7;2Kgs 21:12;2Kgs 21:13;2Kgs 21:16;2Kgs 21:19;2Kgs 22:2;2Kgs 22:14;2Kgs 23:2;2Kgs 23:4;2Kgs 23:5;2Kgs 23:6;2Kgs 23:9;2Kgs 23:13;2Kgs 23:20;2Kgs 23:23;2Kgs 23:24;2Kgs 23:27;2Kgs 23:30;2Kgs 23:31;2Kgs 23:33;2Kgs 23:36;2Kgs 24:4;2Kgs 24:8;2Kgs 24:10;2Kgs 24:14;2Kgs 24:15;2Kgs 24:18;2Kgs 24:20;2Kgs 25:1;2Kgs 25:8;2Kgs 25:9;2Kgs 25:10;Isa 1:1;Isa 1:27;Isa 2:1;Isa 2:3;Isa 3:1;Isa 3:8;Isa 4:3;Isa 4:4;Isa 4:5;Isa 5:3;Isa 7:1;Isa 8:14;Isa 8:18;Isa 10:10;Isa 10:11;Isa 10:12;Isa 10:32;Isa 18:7;Isa 22:1;Isa 22:5;Isa 22:9;Isa 22:10;Isa 22:21;Isa 24:23;Isa 27:13;Isa 28:14;Isa 29:1;Isa 29:2;Isa 29:3;Isa 29:7;Isa 29:8;Isa 30:19;Isa 31:4;Isa 31:5;Isa 31:9;Isa 33:20;Isa 36:2;Isa 36:7;Isa 36:20;Isa 37:10;Isa 37:22;Isa 37:32;Isa 40:2;Isa 40:9;Isa 41:27;Isa 44:26;Isa 44:28;Isa 49:14;Isa 51:17;Isa 52:1;Isa 52:2;Isa 52:9;Isa 59:20;Isa 60:14;Isa 62:1;Isa 62:6;Isa 62:7;Isa 62:11;Isa 64:9;Isa 65:18;Isa 65:19;Isa 66:8;Isa 66:10;Isa 66:13;Isa 66:20;Jer 1:3;Jer 1:15;Jer 2:2;Jer 3:17;Jer 4:3;Jer 4:4;Jer 4:5;Jer 4:10;Jer 4:11;Jer 4:14;Jer 4:16;Jer 4:17;Jer 5:1;Jer 6:1;Jer 6:6;Jer 6:8;Jer 7:17;Jer 7:34;Jer 8:1;Jer 8:5;Jer 9:10;Jer 11:2;Jer 11:6;Jer 11:9;Jer 11:12;Jer 11:13;Jer 13:9;Jer 13:13;Jer 13:20;Jer 13:27;Jer 14:2;Jer 14:16;Jer 14:19;Jer 15:4;Jer 15:5;Jer 17:19;Jer 17:20;Jer 17:21;Jer 17:25;Jer 17:26;Jer 17:27;Jer 18:11;Jer 19:3;Jer 19:7;Jer 19:13;Jer 21:12;Jer 22:2;Jer 22:4;Jer 22:19;Jer 23:14;Jer 23:15;Jer 24:1;Jer 24:8;Jer 25:2;Jer 25:18;Jer 26:18;Jer 27:3;Jer 27:18;Jer 27:20;Jer 27:21;Jer 29:1;Jer 29:2;Jer 29:4;Jer 29:16;Jer 29:20;Jer 29:25;Jer 30:17;Jer 32:2;Jer 32:32;Jer 32:44;Jer 33:9;Jer 33:10;Jer 33:13;Jer 33:16;Jer 34:1;Jer 34:6;Jer 34:7;Jer 34:8;Jer 34:19;Jer 35:11;Jer 35:13;Jer 35:17;Jer 36:9;Jer 36:31;Jer 37:5;Jer 37:11;Jer 37:12;Jer 38:28;Jer 39:1;Jer 39:8;Jer 40:1;Jer 42:18;Jer 44:2;Jer 44:6;Jer 44:9;Jer 44:13;Jer 44:17;Jer 44:21;Jer 51:35;Jer 51:50;Jer 52:1;Jer 52:3;Jer 52:4;Jer 52:12;Jer 52:13;Jer 52:14;Jer 52:29;Ezek 4:1;Ezek 4:7;Ezek 4:16;Ezek 5:5;Ezek 8:3;Ezek 9:4;Ezek 9:8;Ezek 11:15;Ezek 12:10;Ezek 12:19;Ezek 13:16;Ezek 14:21;Ezek 14:22;Ezek 15:6;Ezek 16:2;Ezek 16:3;Ezek 17:12;Ezek 21:7;Ezek 21:25;Ezek 22:19;Ezek 23:4;Ezek 24:2;Ezek 26:2;Ezek 33:21;Ezek 36:38;Ezek 48:35
-templo|Exod 26:33;Exod 26:34;1Kgs 6:16;1Kgs 7:50;1Kgs 8:6;1Kgs 8:8;1Kgs 8:10;Ezek 41:4;Ezek 41:21;Ezek 41:23
-lago|1Kgs 15:20
-gal|Josh 12:24;Josh 20:7;Josh 21:32;1Kgs 9:11;2Kgs 15:29
-jordan|Gen 32:11;Gen 50:10;Gen 50:11;Num 13:29;Num 22:1;Num 26:3;Num 26:63;Num 31:12;Num 32:5;Num 32:19;Num 32:21;Num 32:29;Num 32:32;Num 33:48;Num 33:49;Num 33:50;Num 33:51;Num 34:12;Num 34:15;Num 35:1;Num 35:10;Num 35:14;Num 36:13;Deut 1:1;Deut 1:5;Deut 2:29;Deut 3:17;Deut 3:20;Deut 3:25;Deut 3:27;Deut 4:21;Deut 4:22;Deut 4:26;Deut 4:41;Deut 4:46;Deut 4:49;Deut 9:1;Deut 11:30;Deut 11:31;Deut 12:10;Deut 27:2;Deut 27:4;Deut 27:12;Deut 30:18;Deut 31:2;Deut 31:13;Deut 32:47;Josh 1:2;Josh 1:11;Josh 1:14;Josh 1:15;Josh 2:7;Josh 2:10;Josh 3:1;Josh 3:8;Josh 3:11;Josh 3:13;Josh 3:14;Josh 3:15;Josh 3:17;Josh 4:1;Josh 4:3;Josh 4:5;Josh 4:7;Josh 4:8;Josh 4:9;Josh 4:10;Josh 4:16;Josh 4:17;Josh 4:18;Josh 4:19;Josh 4:20;Josh 4:22;Josh 4:23;Josh 5:1;Josh 7:7;Josh 9:1;Josh 9:10;Josh 12:1;Josh 12:7;Josh 13:8;Josh 13:23;Josh 13:27;Josh 13:32;Josh 14:3;Josh 15:5;Josh 16:1;Josh 16:7;Josh 17:5;Josh 18:7;Josh 18:12;Josh 18:19;Josh 18:20;Josh 19:22;Josh 19:33;Josh 19:34;Josh 20:8;Josh 22:4;Josh 22:7;Josh 22:10;Josh 22:11;Josh 22:25;Josh 23:4;Josh 24:8;Josh 24:11;Judg 3:28;Judg 5:17;Judg 6:33;Judg 7:24;Judg 7:25;Judg 8:4;Judg 10:8;Judg 10:9;Judg 11:13;Judg 11:22;Judg 12:1;Judg 12:5;Judg 12:6;1Sam 13:7;1Sam 31:7;2Sam 2:29;2Sam 10:17;2Sam 17:22;2Sam 17:24;2Sam 19:16;2Sam 19:18;2Sam 19:32;2Sam 19:37;2Sam 19:40;2Sam 19:42;2Sam 20:2;2Sam 24:5;1Kgs 2:8;1Kgs 7:46;1Kgs 17:3;1Kgs 17:5;2Kgs 2:6;2Kgs 2:7;2Kgs 2:13;2Kgs 5:10;2Kgs 5:14;2Kgs 6:2;2Kgs 6:4;2Kgs 7:15;2Kgs 10:33;Isa 8:23;Jer 12:5;Jer 49:19;Jer 50:44;Ezek 47:18
-egi|Gen 12:10;Gen 12:11;Gen 12:14;Gen 13:1;Gen 13:10;Gen 15:18;Gen 25:18;Gen 26:2;Gen 37:25;Gen 37:28;Gen 37:36;Gen 39:1;Gen 40:1;Gen 40:5;Gen 41:8;Gen 41:19;Gen 41:29;Gen 41:30;Gen 41:33;Gen 41:36;Gen 41:41;Gen 41:43;Gen 41:44;Gen 41:45;Gen 41:46;Gen 41:53;Gen 41:54;Gen 41:57;Gen 42:1;Gen 42:2;Gen 42:3;Gen 43:2;Gen 43:15;Gen 45:8;Gen 45:9;Gen 45:13;Gen 45:18;Gen 45:19;Gen 45:20;Gen 45:23;Gen 45:25;Gen 45:26;Gen 46:3;Gen 46:4;Gen 46:6;Gen 46:8;Gen 46:20;Gen 46:26;Gen 46:27;Gen 47:6;Gen 47:11;Gen 47:13;Gen 47:14;Gen 47:15;Gen 47:20;Gen 47:26;Gen 47:27;Gen 47:28;Gen 47:29;Gen 47:30;Gen 48:5;Gen 50:7;Gen 50:14;Gen 50:22;Gen 50:26;Exod 1:1;Exod 1:5;Exod 1:8;Exod 1:15;Exod 1:17;Exod 2:23;Exod 3:7;Exod 3:10;Exod 3:11;Exod 3:12;Exod 3:17;Exod 3:18;Exod 3:19;Exod 3:20;Exod 4:18;Exod 4:19;Exod 4:20;Exod 4:21;Exod 5:4;Exod 5:12;Exod 6:7;Exod 6:11;Exod 6:13;Exod 6:26;Exod 6:27;Exod 6:28;Exod 6:29;Exod 7:3;Exod 7:4;Exod 7:5;Exod 7:11;Exod 7:19;Exod 7:21;Exod 8:3;Exod 8:20;Exod 9:4;Exod 9:6;Exod 9:9;Exod 9:18;Exod 9:22;Exod 9:23;Exod 9:24;Exod 9:25;Exod 10:7;Exod 10:12;Exod 10:13;Exod 10:14;Exod 10:15;Exod 10:19;Exod 10:21;Exod 10:22;Exod 11:1;Exod 11:3;Exod 11:4;Exod 11:6;Exod 11:7;Exod 11:9;Exod 12:1;Exod 12:12;Exod 12:13;Exod 12:17;Exod 12:23;Exod 12:27;Exod 12:29;Exod 12:30;Exod 12:39;Exod 12:40;Exod 12:41;Exod 12:42;Exod 12:51;Exod 13:3;Exod 13:8;Exod 13:9;Exod 13:14;Exod 13:16;Exod 13:17;Exod 13:18;Exod 14:5;Exod 14:7;Exod 14:8;Exod 14:11;Exod 14:12;Exod 14:25;Exod 14:31;Exod 15:26;Exod 16:1;Exod 16:3;Exod 16:6;Exod 16:32;Exod 17:3;Exod 18:1;Exod 18:9;Exod 19:1;Exod 19:4;Exod 20:2;Exod 22:20;Exod 23:9;Exod 23:15;Exod 29:46;Exod 32:1;Exod 32:4;Exod 32:7;Exod 32:8;Exod 32:11;Exod 32:23;Exod 33:1;Exod 34:18;Lev 11:45;Lev 18:3;Lev 19:34;Lev 19:36;Lev 22:33;Lev 23:43;Lev 25:38;Lev 25:42;Lev 25:55;Lev 26:13;Lev 26:45;Num 1:1;Num 3:13;Num 8:17;Num 9:1;Num 11:5;Num 11:18;Num 11:20;Num 13:22;Num 14:2;Num 14:3;Num 14:4;Num 14:19;Num 14:22;Num 15:41;Num 20:5;Num 20:15;Num 20:16;Num 21:5;Num 22:5;Num 22:11;Num 23:22;Num 24:8;Num 26:4;Num 26:59;Num 32:11;Num 33:1;Num 33:3;Num 33:38;Deut 1:27;Deut 1:30;Deut 4:20;Deut 4:34;Deut 4:37;Deut 4:45;Deut 4:46;Deut 5:6;Deut 5:15;Deut 6:12;Deut 6:21;Deut 6:22;Deut 7:8;Deut 7:15;Deut 7:18;Deut 7:19;Deut 8:14;Deut 9:7;Deut 9:12;Deut 9:26;Deut 10:19;Deut 10:22;Deut 11:3;Deut 11:10;Deut 13:6;Deut 13:11;Deut 15:15;Deut 16:1;Deut 16:3;Deut 16:6;Deut 16:12;Deut 17:16;Deut 20:1;Deut 23:5;Deut 24:9;Deut 24:18;Deut 24:22;Deut 25:17;Deut 26:5;Deut 26:8;Deut 28:27;Deut 28:60;Deut 28:68;Deut 29:1;Deut 29:15;Deut 29:24;Deut 34:11;Josh 2:10;Josh 5:4;Josh 5:5;Josh 5:6;Josh 5:9;Josh 9:9;Josh 13:3;Josh 24:4;Josh 24:5;Josh 24:7;Josh 24:14;Josh 24:17;Josh 24:32;Judg 2:1;Judg 2:12;Judg 6:8;Judg 6:13;Judg 11:13;Judg 11:16;Judg 19:30;1Sam 2:27;1Sam 8:8;1Sam 10:18;1Sam 12:6;1Sam 12:8;1Sam 15:2;1Sam 15:6;1Sam 15:7;1Sam 27:8;2Sam 7:6;2Sam 7:23;1Kgs 3:1;1Kgs 5:1;1Kgs 6:2;1Kgs 8:9;1Kgs 8:16;1Kgs 8:21;1Kgs 8:51;1Kgs 8:53;1Kgs 9:9;1Kgs 11:17;1Kgs 11:18;1Kgs 11:21;1Kgs 11:40;1Kgs 12:2;1Kgs 12:28;1Kgs 14:25;2Kgs 17:4;2Kgs 17:7;2Kgs 17:36;2Kgs 18:21;2Kgs 18:24;2Kgs 19:24;2Kgs 21:15;2Kgs 23:29;2Kgs 23:34;2Kgs 24:7;2Kgs 25:26;Isa 7:18;Isa 10:24;Isa 10:26;Isa 11:11;Isa 11:16;Isa 19:1;Isa 19:3;Isa 19:6;Isa 19:12;Isa 19:13;Isa 19:14;Isa 19:15;Isa 19:17;Isa 19:18;Isa 19:19;Isa 19:20;Isa 19:22;Isa 19:23;Isa 20:3;Isa 20:4;Isa 20:5;Isa 23:5;Isa 27:13;Isa 30:2;Isa 30:3;Isa 30:7;Isa 31:1;Isa 36:6;Isa 36:9;Isa 37:25;Isa 43:3;Isa 45:14;Isa 52:4;Jer 2:6;Jer 2:18;Jer 2:36;Jer 7:22;Jer 7:25;Jer 9:25;Jer 11:4;Jer 11:7;Jer 16:14;Jer 23:7;Jer 24:8;Jer 25:19;Jer 26:21;Jer 26:22;Jer 26:23;Jer 31:32;Jer 32:20;Jer 32:21;Jer 34:13;Jer 37:5;Jer 37:7;Jer 41:17;Jer 42:14;Jer 42:15;Jer 42:16;Jer 42:17;Jer 42:18;Jer 42:19;Jer 43:2;Jer 43:7;Jer 43:11;Jer 43:12;Jer 43:13;Jer 44:1;Jer 44:8;Jer 44:12;Jer 44:13;Jer 44:14;Jer 44:15;Jer 44:24;Jer 44:26;Jer 44:27;Jer 44:28;Jer 44:30;Jer 46:2;Jer 46:8;Jer 46:11;Jer 46:13;Jer 46:14;Jer 46:17;Jer 46:19;Jer 46:20;Jer 46:24;Jer 46:25;Jer 46:26;Ezek 17:15;Ezek 19:4;Ezek 20:5;Ezek 20:6;Ezek 20:7;Ezek 20:8;Ezek 20:9;Ezek 20:10;Ezek 20:14;Ezek 20:36;Ezek 23:3;Ezek 23:19;Ezek 23:27;Ezek 27:7;Ezek 29:2;Ezek 29:3;Ezek 29:6;Ezek 29:9;Ezek 29:10;Ezek 29:12;Ezek 29:14;Ezek 29:15;Ezek 29:19;Ezek 29:20;Ezek 30:4;Ezek 30:6;Ezek 30:8;Ezek 30:9;Ezek 30:10;Ezek 30:13;Ezek 30:15;Ezek 30:16;Ezek 30:18;Ezek 30:19;Ezek 30:21;Ezek 30:22;Ezek 30:25;Ezek 31:2;Ezek 32:2;Ezek 32:12;Ezek 32:15;Ezek 32:16;Ezek 32:18;Ezek 32:20;Hos 2:17
-tiro|Josh 19:29;2Sam 5:11;2Sam 24:7;1Kgs 5:15;1Kgs 7:13;1Kgs 7:14;1Kgs 9:11;1Kgs 9:12;Isa 23:1;Isa 23:5;Isa 23:8;Isa 23:15;Isa 23:17;Jer 25:22;Jer 27:3;Jer 47:4;Ezek 26:2;Ezek 26:3;Ezek 26:4;Ezek 26:5;Ezek 26:7;Ezek 26:15;Ezek 27:2;Ezek 27:3;Ezek 27:8;Ezek 27:32;Ezek 28:2;Ezek 28:12;Ezek 29:18;Ezek 29:20
-sidon|Gen 10:19;Gen 49:13;Josh 11:8;Josh 19:28;Judg 1:31;Judg 10:6;Judg 18:28;2Sam 24:6;1Kgs 17:9;Isa 23:2;Isa 23:4;Isa 23:12;Jer 25:22;Jer 27:3;Jer 47:4;Ezek 27:8;Ezek 28:21
-tabor|Josh 19:22;Judg 4:6;Judg 4:12;Judg 4:14;Judg 8:18;Jer 46:18;Hos 5:1
-jerico|Num 22:1;Num 26:3;Num 26:63;Num 31:12;Num 33:48;Num 33:50;Num 34:15;Num 35:1;Num 36:13;Deut 32:49;Deut 34:1;Deut 34:3;Josh 2:1;Josh 2:2;Josh 3:16;Josh 4:13;Josh 4:19;Josh 5:10;Josh 5:13;Josh 6:1;Josh 6:2;Josh 6:25;Josh 6:26;Josh 7:2;Josh 8:2;Josh 9:3;Josh 10:1;Josh 10:28;Josh 10:30;Josh 12:9;Josh 13:32;Josh 16:1;Josh 16:7;Josh 18:12;Josh 18:21;Josh 20:8;Josh 24:11;Judg 1:16;Judg 3:13;2Sam 10:5;1Kgs 16:34;2Kgs 2:4;2Kgs 2:5;2Kgs 2:15;2Kgs 2:18;2Kgs 25:5;Jer 39:5;Jer 52:8
-olivos|2Sam 15:30
-siloe|Isa 8:6
-efr|2Sam 13:23
-sarepta|1Kgs 17:9;1Kgs 17:10
-cedron|2Sam 15:23;1Kgs 2:37;1Kgs 15:13;2Kgs 23:4;2Kgs 23:6;2Kgs 23:12;Jer 31:40
-rama|Josh 18:25;Judg 4:5;Judg 19:13;1Kgs 15:17;1Kgs 15:21;1Kgs 15:22;Isa 10:29;Jer 31:15;Jer 40:1;Hos 5:8
-ninive|Gen 10:11;Gen 10:12;2Kgs 19:36;Isa 37:37
-babilonia|Gen 10:10;Gen 11:2;Gen 11:9;Gen 14:1;Gen 14:9;Josh 7:21;2Kgs 17:24;2Kgs 17:30;2Kgs 20:12;2Kgs 20:14;2Kgs 20:17;2Kgs 20:18;2Kgs 24:2;2Kgs 24:7;2Kgs 24:10;2Kgs 24:11;2Kgs 24:12;2Kgs 24:15;2Kgs 24:16;2Kgs 24:17;2Kgs 24:20;2Kgs 25:1;2Kgs 25:6;2Kgs 25:7;2Kgs 25:8;2Kgs 25:11;2Kgs 25:13;2Kgs 25:20;2Kgs 25:21;2Kgs 25:22;2Kgs 25:23;2Kgs 25:24;2Kgs 25:27;2Kgs 25:28;Isa 11:11;Isa 13:1;Isa 13:19;Isa 14:4;Isa 14:22;Isa 21:9;Isa 39:1;Isa 39:3;Isa 39:6;Isa 39:7;Isa 43:14;Isa 47:1;Isa 48:14;Isa 48:20;Jer 20:4;Jer 20:5;Jer 20:6;Jer 21:2;Jer 21:4;Jer 21:7;Jer 21:10;Jer 22:25;Jer 24:1;Jer 25:1;Jer 25:9;Jer 25:11;Jer 25:12;Jer 25:26;Jer 27:6;Jer 27:8;Jer 27:9;Jer 27:11;Jer 27:12;Jer 27:13;Jer 27:14;Jer 27:16;Jer 27:17;Jer 27:18;Jer 27:20;Jer 27:22;Jer 28:2;Jer 28:3;Jer 28:4;Jer 28:6;Jer 28:11;Jer 28:14;Jer 29:1;Jer 29:3;Jer 29:4;Jer 29:10;Jer 29:20;Jer 29:21;Jer 29:22;Jer 29:28;Jer 32:2;Jer 32:4;Jer 32:5;Jer 32:28;Jer 32:36;Jer 34:1;Jer 34:2;Jer 34:3;Jer 34:7;Jer 34:21;Jer 35:11;Jer 36:29;Jer 37:1;Jer 37:17;Jer 37:19;Jer 38:3;Jer 38:17;Jer 38:18;Jer 38:23;Jer 39:1;Jer 39:3;Jer 39:5;Jer 39:6;Jer 39:7;Jer 39:9;Jer 39:11;Jer 39:13;Jer 40:1;Jer 40:4;Jer 40:5;Jer 40:7;Jer 40:9;Jer 40:11;Jer 41:2;Jer 41:18;Jer 42:11;Jer 43:3;Jer 43:10;Jer 44:30;Jer 46:2;Jer 46:13;Jer 46:26;Jer 49:28;Jer 49:30;Jer 50:1;Jer 50:8;Jer 50:9;Jer 50:13;Jer 50:14;Jer 50:16;Jer 50:17;Jer 50:18;Jer 50:21;Jer 50:23;Jer 50:24;Jer 50:28;Jer 50:29;Jer 50:34;Jer 50:35;Jer 50:42;Jer 50:43;Jer 50:45;Jer 50:46;Jer 51:1;Jer 51:2;Jer 51:6;Jer 51:7;Jer 51:8;Jer 51:9;Jer 51:12;Jer 51:24;Jer 51:29;Jer 51:30;Jer 51:31;Jer 51:33;Jer 51:34;Jer 51:35;Jer 51:37;Jer 51:41;Jer 51:42;Jer 51:44;Jer 51:47;Jer 51:48;Jer 51:49;Jer 51:52;Jer 51:53;Jer 51:54;Jer 51:55;Jer 51:56;Jer 51:58;Jer 51:59;Jer 51:60;Jer 51:61;Jer 51:64;Jer 52:3;Jer 52:4;Jer 52:9;Jer 52:10;Jer 52:11;Jer 52:12;Jer 52:15;Jer 52:17;Jer 52:26;Jer 52:27;Jer 52:31;Jer 52:32;Jer 52:34;Ezek 12:13;Ezek 17:12;Ezek 17:16;Ezek 17:20;Ezek 19:9;Ezek 21:24;Ezek 24:2;Ezek 26:7;Ezek 29:18;Ezek 29:19;Ezek 30:10;Ezek 30:24;Ezek 30:25;Ezek 32:11
-siria|1Kgs 22:4;2Kgs 16:7
-canaan|Gen 9:27;Gen 11:31;Gen 12:5;Gen 13:12;Gen 16:3;Gen 17:8;Gen 23:2;Gen 23:19;Gen 31:18;Gen 33:18;Gen 35:6;Gen 36:5;Gen 36:6;Gen 37:1;Gen 42:5;Gen 42:7;Gen 42:13;Gen 42:29;Gen 42:32;Gen 44:8;Gen 45:17;Gen 45:25;Gen 46:6;Gen 46:12;Gen 46:31;Gen 47:1;Gen 47:4;Gen 47:13;Gen 47:14;Gen 47:15;Gen 48:3;Gen 48:7;Gen 49:30;Gen 50:5;Gen 50:13;Exod 6:4;Exod 15:15;Exod 16:35;Lev 14:34;Lev 18:3;Lev 25:38;Num 13:2;Num 13:17;Num 26:19;Num 32:30;Num 32:32;Num 33:40;Num 33:51;Num 34:2;Num 34:29;Num 35:10;Num 35:14;Deut 1:7;Deut 32:49;Josh 5:12;Josh 14:1;Josh 21:2;Josh 22:9;Josh 22:10;Josh 22:11;Josh 22:32;Josh 24:3;Judg 3:1;Judg 4:2;Judg 4:23;Judg 4:24;Judg 5:19;Judg 21:12;Isa 19:18;Isa 23:11;Ezek 16:3
-siquem|Gen 12:6;Gen 33:18;Gen 35:4;Gen 37:12;Gen 37:13;Gen 37:14;Josh 17:7;Josh 20:7;Josh 21:21;Josh 24:1;Josh 24:25;Josh 24:32;Judg 8:31;Judg 9:1;Judg 9:2;Judg 9:3;Judg 9:6;Judg 9:7;Judg 9:18;Judg 9:20;Judg 9:23;Judg 9:24;Judg 9:25;Judg 9:26;Judg 9:28;Judg 9:31;Judg 9:34;Judg 9:39;Judg 9:41;Judg 9:42;Judg 9:46;Judg 9:57;Judg 21:19;1Kgs 12:2;1Kgs 12:25;Jer 41:5
-betel|Gen 12:8;Gen 13:3;Gen 28:19;Gen 31:13;Gen 35:1;Gen 35:3;Gen 35:6;Gen 35:7;Gen 35:8;Gen 35:15;Gen 35:16;Gen 48:3;Josh 7:2;Josh 8:9;Josh 8:12;Josh 8:17;Josh 12:9;Josh 12:16;Josh 16:1;Josh 16:2;Josh 18:13;Josh 18:22;Judg 1:22;Judg 1:23;Judg 4:5;Judg 20:18;Judg 20:26;Judg 20:31;Judg 21:2;Judg 21:19;1Sam 7:16;1Sam 10:3;1Sam 13:2;1Kgs 12:29;1Kgs 12:32;1Kgs 12:33;1Kgs 13:1;1Kgs 13:4;1Kgs 13:10;1Kgs 13:11;1Kgs 13:32;1Kgs 16:34;2Kgs 2:2;2Kgs 2:3;2Kgs 2:23;2Kgs 10:29;2Kgs 17:28;2Kgs 23:4;2Kgs 23:15;2Kgs 23:17;2Kgs 23:19;Jer 48:13
-escit|Josh 17:11;Josh 17:16;Judg 1:27;1Sam 31:10;1Sam 31:12;2Sam 21:12;1Kgs 4:12
-hebron|Gen 13:18;Gen 23:2;Gen 35:27;Num 13:22;Josh 10:3;Josh 10:5;Josh 10:23;Josh 10:36;Josh 10:39;Josh 11:21;Josh 12:10;Josh 14:13;Josh 14:14;Josh 14:15;Josh 15:13;Josh 15:54;Josh 20:7;Josh 21:11;Josh 21:13;Judg 1:10;Judg 1:20;Judg 16:3;1Sam 30:31;2Sam 2:1;2Sam 2:3;2Sam 2:11;2Sam 2:32;2Sam 3:2;2Sam 3:5;2Sam 3:19;2Sam 3:20;2Sam 3:22;2Sam 3:27;2Sam 3:32;2Sam 4:1;2Sam 4:8;2Sam 4:12;2Sam 5:1;2Sam 5:3;2Sam 5:5;2Sam 5:13;2Sam 15:7;2Sam 15:8;2Sam 15:9;2Sam 15:10;1Kgs 2:11
-jope|Josh 19:46
-gaza|Gen 10:19;Deut 2:23;Josh 10:41;Josh 11:22;Josh 13:3;Josh 15:47;Judg 1:18;Judg 6:4;Judg 16:1;Judg 16:2;Judg 16:21;1Sam 6:17;1Kgs 5:4;2Kgs 18:8;Jer 25:20;Jer 47:1;Jer 47:5
-berseba|Gen 21:14;Gen 21:31;Gen 21:33;Gen 22:19;Gen 26:23;Gen 26:33;Gen 28:10;Gen 46:1;Gen 46:5;Josh 15:28;Josh 19:2;Judg 20:1;1Sam 3:20;1Sam 8:2;2Sam 3:10;2Sam 17:11;2Sam 24:2;2Sam 24:7;2Sam 24:15;1Kgs 5:5;1Kgs 19:3;2Kgs 12:2;2Kgs 23:8
-filad|Deut 3:11;Josh 13:25;2Sam 11:1;2Sam 12:26;2Sam 12:27;2Sam 12:29;2Sam 17:27;Jer 49:2;Jer 49:3;Ezek 21:25;Ezek 25:5
-damasco|Gen 14:15;Gen 15:2;2Sam 8:5;2Sam 8:6;1Kgs 11:24;1Kgs 15:18;1Kgs 19:15;1Kgs 20:34;2Kgs 5:12;2Kgs 8:7;2Kgs 8:9;2Kgs 14:28;2Kgs 16:9;2Kgs 16:10;2Kgs 16:11;2Kgs 16:12;Isa 7:8;Isa 8:4;Isa 10:9;Isa 17:1;Isa 17:3;Jer 49:23;Jer 49:24;Jer 49:27;Ezek 27:18;Ezek 47:16;Ezek 47:17;Ezek 47:18;Ezek 48:1
+naz|Matt 2:23;Matt 4:13;Matt 21:11;Matt 26:71;Mark 1:9;Mark 1:24;Mark 10:47;Mark 14:67;Mark 16:6;Luke 1:26;Luke 2:4;Luke 2:39;Luke 2:51;Luke 4:16;Luke 4:34;Luke 18:37;Luke 24:19;John 1:45;John 1:46;John 18:5;John 18:7;John 19:19;Acts 2:22;Acts 3:6;Acts 4:10;Acts 6:14;Acts 10:38;Acts 22:8;Acts 26:9
+bel|Gen 35:16;Gen 35:19;Gen 48:7;Judg 17:7;Judg 17:8;Judg 17:9;Judg 19:1;Judg 19:2;Judg 19:18;1Sam 16:1;1Sam 16:4;1Sam 16:18;1Sam 17:12;1Sam 17:15;1Sam 17:58;1Sam 20:6;1Sam 20:28;2Sam 2:32;2Sam 21:19;2Sam 23:14;2Sam 23:15;2Sam 23:16;2Sam 23:24;Jer 41:17;Mic 5:1;Ps 132:6;Ruth 1:1;Ruth 1:2;Ruth 1:19;Ruth 1:22;Ruth 2:4;Ruth 4:11;1Chr 2:24;1Chr 2:51;1Chr 2:54;1Chr 4:4;1Chr 11:16;1Chr 11:17;1Chr 11:18;1Chr 11:26;2Chr 11:6;Ezra 2:21;Neh 7:26;Matt 2:1;Matt 2:5;Matt 2:6;Matt 2:8;Matt 2:16;Luke 2:4;Luke 2:15;John 7:42
+jer|Gen 14:18;Josh 10:1;Josh 10:3;Josh 10:5;Josh 10:23;Josh 12:10;Josh 15:63;Josh 18:28;Judg 1:7;Judg 1:8;Judg 1:21;Judg 19:10;Judg 19:11;1Sam 17:54;2Sam 5:5;2Sam 5:6;2Sam 5:7;2Sam 5:9;2Sam 5:13;2Sam 5:14;2Sam 6:10;2Sam 6:12;2Sam 6:16;2Sam 8:7;2Sam 9:13;2Sam 10:14;2Sam 11:1;2Sam 11:12;2Sam 11:22;2Sam 12:31;2Sam 13:30;2Sam 13:32;2Sam 14:23;2Sam 14:28;2Sam 15:8;2Sam 15:11;2Sam 15:13;2Sam 15:14;2Sam 15:29;2Sam 15:33;2Sam 15:37;2Sam 16:3;2Sam 16:15;2Sam 17:20;2Sam 19:17;2Sam 19:20;2Sam 19:25;2Sam 19:34;2Sam 20:2;2Sam 20:3;2Sam 20:7;2Sam 20:22;2Sam 24:8;2Sam 24:16;1Kgs 1:38;1Kgs 2:10;1Kgs 2:11;1Kgs 2:36;1Kgs 2:38;1Kgs 2:41;1Kgs 3:1;1Kgs 3:15;1Kgs 8:2;1Kgs 9:15;1Kgs 9:19;1Kgs 9:24;1Kgs 10:2;1Kgs 10:26;1Kgs 10:27;1Kgs 11:7;1Kgs 11:13;1Kgs 11:27;1Kgs 11:29;1Kgs 11:32;1Kgs 11:36;1Kgs 11:43;1Kgs 12:18;1Kgs 12:21;1Kgs 12:27;1Kgs 12:28;1Kgs 14:21;1Kgs 14:25;1Kgs 14:31;1Kgs 15:2;1Kgs 15:4;1Kgs 15:8;1Kgs 15:10;1Kgs 15:24;1Kgs 22:42;1Kgs 22:51;2Kgs 8:17;2Kgs 8:24;2Kgs 8:26;2Kgs 9:28;2Kgs 12:2;2Kgs 12:18;2Kgs 12:22;2Kgs 14:2;2Kgs 14:13;2Kgs 14:19;2Kgs 14:20;2Kgs 15:2;2Kgs 15:7;2Kgs 15:33;2Kgs 15:38;2Kgs 16:2;2Kgs 16:5;2Kgs 16:20;2Kgs 18:2;2Kgs 18:17;2Kgs 18:22;2Kgs 18:35;2Kgs 19:10;2Kgs 19:21;2Kgs 19:31;2Kgs 21:2;2Kgs 21:4;2Kgs 21:7;2Kgs 21:12;2Kgs 21:13;2Kgs 21:16;2Kgs 21:19;2Kgs 22:2;2Kgs 22:14;2Kgs 23:2;2Kgs 23:4;2Kgs 23:5;2Kgs 23:6;2Kgs 23:9;2Kgs 23:13;2Kgs 23:20;2Kgs 23:23;2Kgs 23:24;2Kgs 23:27;2Kgs 23:30;2Kgs 23:31;2Kgs 23:33;2Kgs 23:36;2Kgs 24:4;2Kgs 24:8;2Kgs 24:10;2Kgs 24:14;2Kgs 24:15;2Kgs 24:18;2Kgs 24:20;2Kgs 25:1;2Kgs 25:8;2Kgs 25:9;2Kgs 25:10;Isa 1:1;Isa 1:27;Isa 2:1;Isa 2:3;Isa 3:1;Isa 3:8;Isa 4:3;Isa 4:4;Isa 4:5;Isa 5:3;Isa 7:1;Isa 8:14;Isa 8:18;Isa 10:10;Isa 10:11;Isa 10:12;Isa 10:32;Isa 18:7;Isa 22:9;Isa 22:10;Isa 22:21;Isa 24:23;Isa 27:13;Isa 28:14;Isa 29:1;Isa 29:2;Isa 29:3;Isa 29:7;Isa 29:8;Isa 30:19;Isa 31:4;Isa 31:5;Isa 31:9;Isa 33:20;Isa 36:2;Isa 36:7;Isa 36:20;Isa 37:10;Isa 37:22;Isa 37:32;Isa 40:2;Isa 40:9;Isa 41:27;Isa 44:26;Isa 44:28;Isa 49:14;Isa 51:17;Isa 52:1;Isa 52:2;Isa 52:9;Isa 59:20;Isa 60:14;Isa 62:1;Isa 62:6;Isa 62:7;Isa 62:11;Isa 64:9;Isa 65:18;Isa 65:19;Isa 66:8;Isa 66:10;Isa 66:13;Isa 66:20;Jer 1:3;Jer 1:15;Jer 2:2;Jer 3:17;Jer 4:3;Jer 4:4;Jer 4:5;Jer 4:10;Jer 4:11;Jer 4:14;Jer 4:16;Jer 4:17;Jer 5:1;Jer 6:1;Jer 6:6;Jer 6:8;Jer 7:17;Jer 7:34;Jer 8:1;Jer 8:5;Jer 9:10;Jer 11:2;Jer 11:6;Jer 11:9;Jer 11:12;Jer 11:13;Jer 13:9;Jer 13:13;Jer 13:20;Jer 13:27;Jer 14:2;Jer 14:16;Jer 14:19;Jer 15:4;Jer 15:5;Jer 17:19;Jer 17:20;Jer 17:21;Jer 17:25;Jer 17:26;Jer 17:27;Jer 18:11;Jer 19:3;Jer 19:7;Jer 19:13;Jer 21:12;Jer 22:2;Jer 22:4;Jer 22:19;Jer 23:14;Jer 23:15;Jer 24:1;Jer 24:8;Jer 25:2;Jer 25:18;Jer 26:18;Jer 27:3;Jer 27:18;Jer 27:20;Jer 27:21;Jer 29:1;Jer 29:2;Jer 29:4;Jer 29:16;Jer 29:20;Jer 29:25;Jer 30:17;Jer 32:2;Jer 32:32;Jer 32:44;Jer 33:9;Jer 33:10;Jer 33:13;Jer 33:16;Jer 34:1;Jer 34:6;Jer 34:7;Jer 34:8;Jer 34:19;Jer 35:11;Jer 35:13;Jer 35:17;Jer 36:9;Jer 36:31;Jer 37:5;Jer 37:11;Jer 37:12;Jer 38:28;Jer 39:1;Jer 39:8;Jer 40:1;Jer 42:18;Jer 44:2;Jer 44:6;Jer 44:9;Jer 44:13;Jer 44:17;Jer 44:21;Jer 51:35;Jer 51:50;Jer 52:1;Jer 52:3;Jer 52:4;Jer 52:12;Jer 52:13;Jer 52:14;Jer 52:29;Ezek 4:1;Ezek 4:7;Ezek 4:16;Ezek 5:5;Ezek 8:3;Ezek 9:4;Ezek 9:8;Ezek 11:15;Ezek 12:10;Ezek 12:19;Ezek 13:16;Ezek 14:21;Ezek 14:22;Ezek 15:6;Ezek 16:2;Ezek 16:3;Ezek 17:12;Ezek 21:7;Ezek 21:25;Ezek 22:19;Ezek 23:4;Ezek 24:2;Ezek 26:2;Ezek 33:21;Ezek 36:38;Ezek 48:35;Joel 2:23;Joel 3:5;Amos 1:2;Amos 2:5;Obad 1:11;Obad 1:17;Obad 1:20;Obad 1:21;Mic 1:1;Mic 1:5;Mic 1:9;Mic 1:12;Mic 3:10;Mic 3:12;Mic 4:2;Mic 4:7;Mic 4:8;Mic 4:10;Mic 4:11;Mic 4:13;Zeph 1:4;Zeph 1:12;Zeph 3:14;Zeph 3:16;Zech 1:12;Zech 1:14;Zech 1:16;Zech 1:17;Zech 2:2;Zech 2:6;Zech 2:11;Zech 3:2;Zech 7:7;Zech 8:2;Zech 8:3;Zech 8:4;Zech 8:8;Zech 8:15;Zech 8:22;Zech 9:9;Zech 9:10;Zech 12:2;Zech 12:3;Zech 12:5;Zech 12:6;Zech 12:7;Zech 12:8;Zech 12:9;Zech 12:10;Zech 12:11;Zech 13:1;Zech 14:2;Zech 14:4;Zech 14:8;Zech 14:10;Zech 14:11;Zech 14:12;Zech 14:14;Zech 14:16;Zech 14:17;Zech 14:21;Mal 2:11;Mal 3:4;Ps 48:3;Ps 48:12;Ps 51:20;Ps 68:30;Ps 69:1;Ps 74:2;Ps 76:3;Ps 78:68;Ps 79:1;Ps 79:3;Ps 87:5;Ps 116:19;Ps 122:1;Ps 122:2;Ps 122:3;Ps 122:6;Ps 124:1;Ps 125:1;Ps 125:2;Ps 128:5;Ps 129:5;Ps 131:1;Ps 132:1;Ps 133:1;Ps 134:3;Ps 135:21;Ps 137:5;Ps 137:6;Ps 137:7;Ps 147:2;Ps 147:12;Song 1:5;Song 2:7;Song 3:5;Song 3:10;Song 5:8;Song 5:16;Song 6:4;Song 8:4;Eccl 1:1;Eccl 1:12;Eccl 1:16;Eccl 2:7;Eccl 2:9;Lam 1:4;Lam 1:6;Lam 1:7;Lam 1:8;Lam 1:17;Lam 2:1;Lam 2:6;Lam 2:8;Lam 2:10;Lam 2:13;Lam 2:15;Lam 2:18;Lam 4:2;Lam 4:12;Lam 5:18;Esth 2:6;Dan 1:1;Dan 5:2;Dan 5:3;Dan 6:11;Dan 9:2;Dan 9:7;Dan 9:12;Dan 9:16;Dan 9:25;1Chr 3:4;1Chr 3:5;1Chr 6:16;1Chr 6:17;1Chr 8:28;1Chr 8:32;1Chr 9:3;1Chr 9:34;1Chr 9:38;1Chr 11:4;1Chr 11:5;1Chr 11:7;1Chr 11:9;1Chr 13:13;1Chr 14:3;1Chr 14:4;1Chr 15:1;1Chr 15:3;1Chr 15:16;1Chr 15:25;1Chr 15:29;1Chr 18:7;1Chr 19:15;1Chr 20:1;1Chr 20:3;1Chr 21:4;1Chr 21:15;1Chr 21:16;1Chr 23:25;1Chr 26:31;1Chr 28:1;1Chr 29:27;2Chr 1:4;2Chr 1:13;2Chr 1:14;2Chr 1:15;2Chr 2:6;2Chr 2:16;2Chr 3:1;2Chr 5:2;2Chr 6:6;2Chr 8:6;2Chr 8:11;2Chr 9:1;2Chr 9:25;2Chr 9:27;2Chr 9:30;2Chr 9:31;2Chr 10:18;2Chr 11:1;2Chr 11:5;2Chr 11:14;2Chr 11:16;2Chr 12:2;2Chr 12:4;2Chr 12:5;2Chr 12:7;2Chr 12:9;2Chr 12:13;2Chr 12:16;2Chr 13:2;2Chr 13:23;2Chr 14:14;2Chr 15:10;2Chr 16:14;2Chr 17:13;2Chr 19:1;2Chr 19:4;2Chr 19:8;2Chr 20:5;2Chr 20:15;2Chr 20:17;2Chr 20:18;2Chr 20:20;2Chr 20:27;2Chr 20:28;2Chr 20:31;2Chr 21:1;2Chr 21:5;2Chr 21:11;2Chr 21:13;2Chr 21:20;2Chr 22:1;2Chr 22:2;2Chr 23:2;2Chr 24:1;2Chr 24:6;2Chr 24:9;2Chr 24:16;2Chr 24:18;2Chr 24:23;2Chr 24:25;2Chr 25:1;2Chr 25:23;2Chr 25:27;2Chr 25:28;2Chr 26:3;2Chr 26:9;2Chr 26:15;2Chr 27:1;2Chr 27:8;2Chr 27:9;2Chr 28:1;2Chr 28:10;2Chr 28:24;2Chr 28:27;2Chr 29:1;2Chr 29:8;2Chr 30:1;2Chr 30:2;2Chr 30:3;2Chr 30:5;2Chr 30:11;2Chr 30:13;2Chr 30:14;2Chr 30:21;2Chr 30:26;2Chr 31:4;2Chr 32:2;2Chr 32:5;2Chr 32:9;2Chr 32:10;2Chr 32:12;2Chr 32:18;2Chr 32:19;2Chr 32:22;2Chr 32:23;2Chr 32:25;2Chr 32:26;2Chr 32:30;2Chr 32:33;2Chr 33:1;2Chr 33:4;2Chr 33:7;2Chr 33:9;2Chr 33:13;2Chr 33:14;2Chr 33:15;2Chr 33:21;2Chr 34:1;2Chr 34:3;2Chr 34:5;2Chr 34:7;2Chr 34:9;2Chr 34:22;2Chr 34:29;2Chr 34:30;2Chr 34:32;2Chr 35:1;2Chr 35:18;2Chr 35:24;2Chr 36:1;2Chr 36:2;2Chr 36:3;2Chr 36:4;2Chr 36:5;2Chr 36:9;2Chr 36:10;2Chr 36:11;2Chr 36:14;2Chr 36:19;2Chr 36:23;Ezra 1:2;Ezra 1:3;Ezra 1:4;Ezra 1:5;Ezra 1:7;Ezra 1:10;Ezra 2:1;Ezra 2:68;Ezra 2:70;Ezra 3:1;Ezra 3:8;Ezra 4:6;Ezra 4:8;Ezra 4:12;Ezra 4:20;Ezra 4:23;Ezra 4:24;Ezra 5:1;Ezra 5:2;Ezra 5:14;Ezra 5:15;Ezra 5:16;Ezra 5:17;Ezra 6:3;Ezra 6:5;Ezra 6:9;Ezra 6:12;Ezra 6:18;Ezra 7:7;Ezra 7:8;Ezra 7:9;Ezra 7:13;Ezra 7:14;Ezra 7:15;Ezra 7:16;Ezra 7:17;Ezra 7:19;Ezra 7:27;Ezra 8:2;Ezra 8:16;Ezra 8:29;Ezra 8:30;Ezra 8:31;Ezra 8:32;Ezra 9:9;Ezra 10:7;Ezra 10:9;Neh 1:2;Neh 1:3;Neh 2:11;Neh 2:12;Neh 2:13;Neh 2:17;Neh 2:20;Neh 3:8;Neh 3:9;Neh 3:12;Neh 3:15;Neh 4:2;Neh 4:16;Neh 6:7;Neh 7:2;Neh 7:3;Neh 7:6;Neh 8:15;Neh 11:1;Neh 11:2;Neh 11:3;Neh 11:4;Neh 11:6;Neh 11:22;Neh 12:27;Neh 12:28;Neh 12:29;Neh 12:37;Neh 12:43;Neh 13:6;Neh 13:7;Neh 13:15;Neh 13:16;Neh 13:19;Neh 13:20;EsG 1:3;EsG 10:11;Jdt 1:9;Jdt 4:2;Jdt 4:4;Jdt 4:6;Jdt 4:8;Jdt 4:11;Jdt 4:13;Jdt 5:19;Jdt 9:1;Jdt 9:13;Jdt 10:8;Jdt 11:13;Jdt 11:14;Jdt 11:19;Jdt 13:4;Jdt 15:5;Jdt 15:8;Jdt 15:9;Jdt 16:18;Tob 1:4;Tob 1:6;Tob 1:7;Tob 5:14;Tob 13:10;Tob 13:17;Tob 13:18;Tob 14:4;Tob 14:5;Tob 14:7;1Macc 1:14;1Macc 1:20;1Macc 1:29;1Macc 1:33;1Macc 1:35;1Macc 1:38;1Macc 1:44;1Macc 2:1;1Macc 2:6;1Macc 2:18;1Macc 2:31;1Macc 3:34;1Macc 3:35;1Macc 3:45;1Macc 3:46;1Macc 4:37;1Macc 4:60;1Macc 5:54;1Macc 6:7;1Macc 6:12;1Macc 6:26;1Macc 6:48;1Macc 6:62;1Macc 7:17;1Macc 7:19;1Macc 7:27;1Macc 7:32;1Macc 7:33;1Macc 7:39;1Macc 7:47;1Macc 8:22;1Macc 9:3;1Macc 9:50;1Macc 9:53;1Macc 10:7;1Macc 10:10;1Macc 10:11;1Macc 10:31;1Macc 10:32;1Macc 10:45;1Macc 10:66;1Macc 10:74;1Macc 10:87;1Macc 11:7;1Macc 11:20;1Macc 11:34;1Macc 11:41;1Macc 11:51;1Macc 11:62;1Macc 11:74;1Macc 12:25;1Macc 12:36;1Macc 13:2;1Macc 13:10;1Macc 13:39;1Macc 13:49;1Macc 14:19;1Macc 14:26;1Macc 14:36;1Macc 14:37;1Macc 15:7;1Macc 15:28;1Macc 15:32;1Macc 16:20;2Macc 1:1;2Macc 1:10;2Macc 3:6;2Macc 3:9;2Macc 3:37;2Macc 4:9;2Macc 4:19;2Macc 4:21;2Macc 5:22;2Macc 5:25;2Macc 8:31;2Macc 8:36;2Macc 9:4;2Macc 10:15;2Macc 11:5;2Macc 11:8;2Macc 12:9;2Macc 12:29;2Macc 12:31;2Macc 12:43;2Macc 14:23;2Macc 14:37;2Macc 15:30;Sir 24:10;Sir 24:11;Sir 36:12;Sir 36:13;Sir 48:18;Sir 48:24;Sir 50:27;Sir 51:12;Bar 1:2;Bar 1:7;Bar 1:9;Bar 1:15;Bar 2:2;Bar 2:23;Bar 4:8;Bar 4:9;Bar 4:14;Bar 4:24;Bar 4:30;Bar 4:36;Bar 5:1;Bar 5:5;Matt 2:1;Matt 2:3;Matt 3:5;Matt 4:25;Matt 5:35;Matt 15:1;Matt 16:21;Matt 20:17;Matt 20:18;Matt 21:1;Matt 21:10;Matt 21:15;Matt 23:37;Mark 1:5;Mark 3:8;Mark 3:22;Mark 7:1;Mark 10:32;Mark 10:33;Mark 11:1;Mark 11:11;Mark 11:15;Mark 11:27;Mark 15:41;Luke 2:22;Luke 2:25;Luke 2:38;Luke 2:41;Luke 2:43;Luke 2:45;Luke 4:9;Luke 5:17;Luke 6:17;Luke 9:31;Luke 9:51;Luke 9:53;Luke 10:30;Luke 13:4;Luke 13:22;Luke 13:33;Luke 13:34;Luke 17:11;Luke 18:31;Luke 18:39;Luke 19:11;Luke 19:28;Luke 21:20;Luke 21:24;Luke 23:7;Luke 23:28;Luke 24:13;Luke 24:18;Luke 24:33;Luke 24:47;Luke 24:52;John 1:19;John 2:13;John 2:23;John 4:20;John 4:21;John 4:45;John 5:1;John 5:2;John 7:25;John 10:22;John 11:18;John 11:55;John 12:12;Acts 1:4;Acts 1:8;Acts 1:12;Acts 1:19;Acts 2:5;Acts 2:14;Acts 4:5;Acts 4:16;Acts 5:16;Acts 5:28;Acts 6:7;Acts 8:1;Acts 8:14;Acts 8:25;Acts 8:26;Acts 8:27;Acts 9:2;Acts 9:13;Acts 9:21;Acts 9:26;Acts 9:28;Acts 10:39;Acts 11:2;Acts 11:22;Acts 11:27;Acts 12:25;Acts 13:13;Acts 13:27;Acts 13:31;Acts 15:2;Acts 15:4;Acts 16:4;Acts 19:21;Acts 20:16;Acts 20:22;Acts 21:4;Acts 21:11;Acts 21:12;Acts 21:13;Acts 21:15;Acts 21:17;Acts 21:31;Acts 22:5;Acts 22:17;Acts 22:18;Acts 23:11;Acts 24:11;Acts 25:1;Acts 25:3;Acts 25:7;Acts 25:9;Acts 25:15;Acts 25:20;Acts 25:24;Acts 26:4;Acts 26:10;Acts 26:20;Acts 28:17;Rom 15:19;Rom 15:25;Rom 15:26;Rom 15:31;1Cor 16:1;1Cor 16:3;2Cor 8:4;2Cor 9:1;Gal 1:17;Gal 1:18;Gal 2:1;Gal 4:25;Gal 4:26;Heb 7:1;Heb 7:2;Heb 12:22;Rev 3:12;Rev 14:1;Rev 21:2;Rev 21:10
+templo|Exod 26:33;Exod 26:34;1Kgs 6:16;1Kgs 7:50;1Kgs 8:6;1Kgs 8:8;1Kgs 8:10;Ezek 41:4;Ezek 41:21;Ezek 41:23;Dan 9:24;2Chr 3:1;2Chr 3:8;2Chr 3:10;2Chr 4:22;2Chr 5:7;2Chr 5:9;2Chr 5:11;Jdt 16:20;1Macc 1:37;1Macc 10:39;1Macc 10:43;2Macc 2:18;2Macc 6:2;2Macc 10:7;2Macc 13:23;2Macc 15:34;Matt 24:15;Heb 9:2;Heb 9:3;Heb 9:8
+caf|Matt 4:13;Matt 8:5;Matt 11:23;Matt 17:24;Mark 1:21;Mark 2:1;Mark 9:33;Luke 4:23;Luke 4:31;Luke 7:1;Luke 10:15;John 2:12;John 4:46;John 6:17;John 6:24;John 6:59
+lago|1Kgs 15:20;Matt 4:18;Matt 15:29;Mark 1:16;Mark 7:31;John 6:1;John 21:1
+gal|Josh 12:24;Josh 20:7;Josh 21:32;1Kgs 9:11;2Kgs 15:29;1Chr 6:61;Jdt 1:8;Jdt 15:5;Tob 1:2;Tob 1:5;1Macc 5:14;1Macc 5:15;1Macc 5:17;1Macc 5:20;1Macc 5:21;1Macc 5:23;1Macc 5:55;1Macc 10:30;1Macc 11:63;1Macc 12:47;1Macc 12:49;Matt 2:22;Matt 3:13;Matt 4:12;Matt 4:15;Matt 4:23;Matt 4:25;Matt 17:22;Matt 19:1;Matt 21:11;Matt 26:32;Matt 26:69;Matt 27:55;Matt 28:7;Matt 28:10;Matt 28:16;Mark 1:9;Mark 1:14;Mark 1:28;Mark 1:39;Mark 3:7;Mark 6:21;Mark 9:30;Mark 14:28;Mark 15:41;Mark 16:7;Luke 1:26;Luke 2:4;Luke 2:39;Luke 3:1;Luke 4:14;Luke 4:31;Luke 5:17;Luke 8:26;Luke 17:11;Luke 23:5;Luke 23:49;Luke 23:55;Luke 24:6;John 1:43;John 2:1;John 2:11;John 4:3;John 4:43;John 4:46;John 4:47;John 4:54;John 7:1;John 7:9;John 7:41;John 7:52;John 12:21;John 21:2;Acts 1:11;Acts 5:37;Acts 9:31;Acts 10:37;Acts 13:31
+sam|Jdt 1:9;Jdt 4:4;Tob 14:4;1Macc 3:10;1Macc 10:30;1Macc 10:38;1Macc 11:28;1Macc 11:34;2Macc 15:1;Luke 17:11;John 4:4;John 4:5;John 4:7;Acts 1:8;Acts 8:1;Acts 8:5;Acts 9:31;Acts 15:3
+judea|Ezra 5:8;Ezra 9:9;EsG 1:3;Jdt 1:12;Jdt 3:9;Jdt 4:1;Jdt 4:3;Jdt 4:7;Jdt 4:13;Jdt 8:21;Jdt 11:19;Jdt 14:7;Tob 1:18;1Macc 1:29;1Macc 1:44;1Macc 1:51;1Macc 1:54;1Macc 2:6;1Macc 2:18;1Macc 3:8;1Macc 3:34;1Macc 3:39;1Macc 4:35;1Macc 5:8;1Macc 5:18;1Macc 5:23;1Macc 5:45;1Macc 5:53;1Macc 5:60;1Macc 5:68;1Macc 6:5;1Macc 6:12;1Macc 6:48;1Macc 6:53;1Macc 7:10;1Macc 7:22;1Macc 7:24;1Macc 7:50;1Macc 9:1;1Macc 9:50;1Macc 9:57;1Macc 9:60;1Macc 9:63;1Macc 9:72;1Macc 10:30;1Macc 10:33;1Macc 10:37;1Macc 10:38;1Macc 10:45;1Macc 11:20;1Macc 11:28;1Macc 11:34;1Macc 12:4;1Macc 12:35;1Macc 12:46;1Macc 12:52;1Macc 13:1;1Macc 13:12;1Macc 13:33;1Macc 14:4;1Macc 14:33;1Macc 15:30;1Macc 15:39;1Macc 15:40;1Macc 15:41;1Macc 16:10;2Macc 1:1;2Macc 1:10;2Macc 5:11;2Macc 8:9;2Macc 10:24;2Macc 11:5;2Macc 13:1;2Macc 13:13;2Macc 14:12;2Macc 14:14;2Macc 15:22;Sir 45:25;Sir 49:4;Bar 1:3;Bar 1:8;Bar 1:15;Bar 2:1;Bar 2:23;Bar 2:26;DanG 13:56;DanG 13:57;DanG 14:33;Matt 2:1;Matt 2:5;Matt 2:22;Matt 3:1;Matt 3:5;Matt 4:25;Matt 19:1;Matt 24:16;Mark 1:5;Mark 3:8;Mark 10:1;Mark 13:14;Luke 1:5;Luke 1:39;Luke 1:65;Luke 2:4;Luke 3:1;Luke 4:44;Luke 5:17;Luke 6:17;Luke 7:17;Luke 21:21;Luke 23:5;Luke 23:51;John 3:22;John 4:3;John 4:47;John 4:54;John 7:1;John 7:3;John 11:7;John 12:4;Acts 1:8;Acts 2:9;Acts 2:14;Acts 8:1;Acts 9:31;Acts 10:37;Acts 11:1;Acts 11:29;Acts 12:19;Acts 15:1;Acts 21:10;Acts 26:20;Acts 28:21;Rom 15:31;2Cor 1:16;Gal 1:22;1Thess 2:14
+jordan|Gen 32:11;Gen 50:10;Gen 50:11;Num 13:29;Num 22:1;Num 26:3;Num 26:63;Num 31:12;Num 32:5;Num 32:19;Num 32:21;Num 32:29;Num 32:32;Num 33:48;Num 33:49;Num 33:50;Num 33:51;Num 34:12;Num 34:15;Num 35:1;Num 35:10;Num 35:14;Num 36:13;Deut 1:1;Deut 1:5;Deut 2:29;Deut 3:17;Deut 3:20;Deut 3:25;Deut 3:27;Deut 4:21;Deut 4:22;Deut 4:26;Deut 4:41;Deut 4:46;Deut 4:49;Deut 9:1;Deut 11:30;Deut 11:31;Deut 12:10;Deut 27:2;Deut 27:4;Deut 27:12;Deut 30:18;Deut 31:2;Deut 31:13;Deut 32:47;Josh 1:2;Josh 1:11;Josh 1:14;Josh 1:15;Josh 2:7;Josh 2:10;Josh 3:1;Josh 3:8;Josh 3:11;Josh 3:13;Josh 3:14;Josh 3:15;Josh 3:17;Josh 4:1;Josh 4:3;Josh 4:5;Josh 4:7;Josh 4:8;Josh 4:9;Josh 4:10;Josh 4:16;Josh 4:17;Josh 4:18;Josh 4:19;Josh 4:20;Josh 4:22;Josh 4:23;Josh 5:1;Josh 7:7;Josh 9:1;Josh 9:10;Josh 12:1;Josh 12:7;Josh 13:8;Josh 13:23;Josh 13:27;Josh 13:32;Josh 14:3;Josh 15:5;Josh 16:1;Josh 16:7;Josh 17:5;Josh 18:7;Josh 18:12;Josh 18:19;Josh 18:20;Josh 19:22;Josh 19:33;Josh 19:34;Josh 20:8;Josh 22:4;Josh 22:7;Josh 22:10;Josh 22:11;Josh 22:25;Josh 23:4;Josh 24:8;Josh 24:11;Judg 3:28;Judg 5:17;Judg 6:33;Judg 7:24;Judg 7:25;Judg 8:4;Judg 10:8;Judg 10:9;Judg 11:13;Judg 11:22;Judg 12:1;Judg 12:5;Judg 12:6;1Sam 13:7;1Sam 31:7;2Sam 2:29;2Sam 10:17;2Sam 17:22;2Sam 17:24;2Sam 19:16;2Sam 19:18;2Sam 19:32;2Sam 19:37;2Sam 19:40;2Sam 19:42;2Sam 20:2;2Sam 24:5;1Kgs 2:8;1Kgs 7:46;1Kgs 17:3;1Kgs 17:5;2Kgs 2:6;2Kgs 2:7;2Kgs 2:13;2Kgs 5:10;2Kgs 5:14;2Kgs 6:2;2Kgs 6:4;2Kgs 7:15;2Kgs 10:33;Isa 8:23;Jer 12:5;Jer 49:19;Jer 50:44;Ezek 47:18;Zech 11:3;Ps 42:7;Ps 114:3;Ps 114:5;Job 40:23;1Chr 6:63;1Chr 12:16;1Chr 19:17;1Chr 26:30;2Chr 4:17;Jdt 1:9;Jdt 5:15;1Macc 5:24;1Macc 5:52;1Macc 9:34;1Macc 9:42;1Macc 9:43;1Macc 9:45;1Macc 9:48;Sir 24:26;Matt 3:5;Matt 3:6;Matt 3:13;Matt 19:1;Mark 1:5;Mark 1:9;Mark 10:1;Luke 3:3;Luke 4:1;John 1:28;John 3:26;John 10:40
+betj|John 1:28
+egi|Gen 12:10;Gen 12:11;Gen 12:14;Gen 13:1;Gen 13:10;Gen 15:18;Gen 25:18;Gen 26:2;Gen 37:25;Gen 37:28;Gen 37:36;Gen 39:1;Gen 40:1;Gen 40:5;Gen 41:8;Gen 41:19;Gen 41:29;Gen 41:30;Gen 41:33;Gen 41:36;Gen 41:41;Gen 41:43;Gen 41:44;Gen 41:45;Gen 41:46;Gen 41:53;Gen 41:54;Gen 41:57;Gen 42:1;Gen 42:2;Gen 42:3;Gen 43:2;Gen 43:15;Gen 45:8;Gen 45:9;Gen 45:13;Gen 45:18;Gen 45:19;Gen 45:20;Gen 45:23;Gen 45:25;Gen 45:26;Gen 46:3;Gen 46:4;Gen 46:6;Gen 46:8;Gen 46:20;Gen 46:26;Gen 46:27;Gen 47:6;Gen 47:11;Gen 47:13;Gen 47:14;Gen 47:15;Gen 47:20;Gen 47:26;Gen 47:27;Gen 47:28;Gen 47:29;Gen 47:30;Gen 48:5;Gen 50:7;Gen 50:14;Gen 50:22;Gen 50:26;Exod 1:1;Exod 1:5;Exod 1:8;Exod 1:15;Exod 1:17;Exod 2:23;Exod 3:7;Exod 3:10;Exod 3:11;Exod 3:12;Exod 3:17;Exod 3:18;Exod 3:19;Exod 3:20;Exod 4:18;Exod 4:19;Exod 4:20;Exod 4:21;Exod 5:4;Exod 5:12;Exod 6:7;Exod 6:11;Exod 6:13;Exod 6:26;Exod 6:27;Exod 6:28;Exod 6:29;Exod 7:3;Exod 7:4;Exod 7:5;Exod 7:11;Exod 7:19;Exod 7:21;Exod 8:3;Exod 8:20;Exod 9:4;Exod 9:6;Exod 9:9;Exod 9:18;Exod 9:22;Exod 9:23;Exod 9:24;Exod 9:25;Exod 10:7;Exod 10:12;Exod 10:13;Exod 10:14;Exod 10:15;Exod 10:19;Exod 10:21;Exod 10:22;Exod 11:1;Exod 11:3;Exod 11:4;Exod 11:6;Exod 11:7;Exod 11:9;Exod 12:1;Exod 12:12;Exod 12:13;Exod 12:17;Exod 12:23;Exod 12:27;Exod 12:29;Exod 12:30;Exod 12:39;Exod 12:40;Exod 12:41;Exod 12:42;Exod 12:51;Exod 13:3;Exod 13:8;Exod 13:9;Exod 13:14;Exod 13:16;Exod 13:17;Exod 13:18;Exod 14:5;Exod 14:7;Exod 14:8;Exod 14:11;Exod 14:12;Exod 14:25;Exod 14:31;Exod 15:26;Exod 16:1;Exod 16:3;Exod 16:6;Exod 16:32;Exod 17:3;Exod 18:1;Exod 18:9;Exod 19:1;Exod 19:4;Exod 20:2;Exod 22:20;Exod 23:9;Exod 23:15;Exod 29:46;Exod 32:1;Exod 32:4;Exod 32:7;Exod 32:8;Exod 32:11;Exod 32:23;Exod 33:1;Exod 34:18;Lev 11:45;Lev 18:3;Lev 19:34;Lev 19:36;Lev 22:33;Lev 23:43;Lev 25:38;Lev 25:42;Lev 25:55;Lev 26:13;Lev 26:45;Num 1:1;Num 3:13;Num 8:17;Num 9:1;Num 11:5;Num 11:18;Num 11:20;Num 13:22;Num 14:2;Num 14:3;Num 14:4;Num 14:19;Num 14:22;Num 15:41;Num 20:5;Num 20:15;Num 20:16;Num 21:5;Num 22:5;Num 22:11;Num 23:22;Num 24:8;Num 26:4;Num 26:59;Num 32:11;Num 33:1;Num 33:3;Num 33:38;Deut 1:27;Deut 1:30;Deut 4:20;Deut 4:34;Deut 4:37;Deut 4:45;Deut 4:46;Deut 5:6;Deut 5:15;Deut 6:12;Deut 6:21;Deut 6:22;Deut 7:8;Deut 7:15;Deut 7:18;Deut 7:19;Deut 8:14;Deut 9:7;Deut 9:12;Deut 9:26;Deut 10:19;Deut 10:22;Deut 11:3;Deut 11:10;Deut 13:6;Deut 13:11;Deut 15:15;Deut 16:1;Deut 16:3;Deut 16:6;Deut 16:12;Deut 17:16;Deut 20:1;Deut 23:5;Deut 24:9;Deut 24:18;Deut 24:22;Deut 25:17;Deut 26:5;Deut 26:8;Deut 28:27;Deut 28:60;Deut 28:68;Deut 29:1;Deut 29:15;Deut 29:24;Deut 34:11;Josh 2:10;Josh 5:4;Josh 5:5;Josh 5:6;Josh 5:9;Josh 9:9;Josh 13:3;Josh 24:4;Josh 24:5;Josh 24:7;Josh 24:14;Josh 24:17;Josh 24:32;Judg 2:1;Judg 2:12;Judg 6:8;Judg 6:13;Judg 11:13;Judg 11:16;Judg 19:30;1Sam 2:27;1Sam 8:8;1Sam 10:18;1Sam 12:6;1Sam 12:8;1Sam 15:2;1Sam 15:6;1Sam 15:7;1Sam 27:8;2Sam 7:6;2Sam 7:23;1Kgs 3:1;1Kgs 5:1;1Kgs 6:2;1Kgs 8:9;1Kgs 8:16;1Kgs 8:21;1Kgs 8:51;1Kgs 8:53;1Kgs 9:9;1Kgs 11:17;1Kgs 11:18;1Kgs 11:21;1Kgs 11:40;1Kgs 12:2;1Kgs 12:28;1Kgs 14:25;2Kgs 17:4;2Kgs 17:7;2Kgs 17:36;2Kgs 18:21;2Kgs 18:24;2Kgs 19:24;2Kgs 21:15;2Kgs 23:29;2Kgs 23:34;2Kgs 24:7;2Kgs 25:26;Isa 7:18;Isa 10:24;Isa 10:26;Isa 11:11;Isa 11:16;Isa 19:1;Isa 19:3;Isa 19:6;Isa 19:12;Isa 19:13;Isa 19:14;Isa 19:15;Isa 19:17;Isa 19:18;Isa 19:19;Isa 19:20;Isa 19:22;Isa 19:23;Isa 20:3;Isa 20:4;Isa 20:5;Isa 23:5;Isa 27:13;Isa 30:2;Isa 30:3;Isa 30:7;Isa 31:1;Isa 36:6;Isa 36:9;Isa 37:25;Isa 43:3;Isa 45:14;Isa 52:4;Jer 2:6;Jer 2:18;Jer 2:36;Jer 7:22;Jer 7:25;Jer 9:25;Jer 11:4;Jer 11:7;Jer 16:14;Jer 23:7;Jer 24:8;Jer 25:19;Jer 26:21;Jer 26:22;Jer 26:23;Jer 31:32;Jer 32:20;Jer 32:21;Jer 34:13;Jer 37:5;Jer 37:7;Jer 41:17;Jer 42:14;Jer 42:15;Jer 42:16;Jer 42:17;Jer 42:18;Jer 42:19;Jer 43:2;Jer 43:7;Jer 43:11;Jer 43:12;Jer 43:13;Jer 44:1;Jer 44:8;Jer 44:12;Jer 44:13;Jer 44:14;Jer 44:15;Jer 44:24;Jer 44:26;Jer 44:27;Jer 44:28;Jer 44:30;Jer 46:2;Jer 46:8;Jer 46:11;Jer 46:13;Jer 46:14;Jer 46:17;Jer 46:19;Jer 46:20;Jer 46:24;Jer 46:25;Jer 46:26;Ezek 17:15;Ezek 19:4;Ezek 20:5;Ezek 20:6;Ezek 20:7;Ezek 20:8;Ezek 20:9;Ezek 20:10;Ezek 20:14;Ezek 20:36;Ezek 23:3;Ezek 23:19;Ezek 23:27;Ezek 27:7;Ezek 29:2;Ezek 29:3;Ezek 29:6;Ezek 29:9;Ezek 29:10;Ezek 29:12;Ezek 29:14;Ezek 29:15;Ezek 29:19;Ezek 29:20;Ezek 30:4;Ezek 30:6;Ezek 30:8;Ezek 30:9;Ezek 30:10;Ezek 30:13;Ezek 30:15;Ezek 30:16;Ezek 30:18;Ezek 30:19;Ezek 30:21;Ezek 30:22;Ezek 30:25;Ezek 31:2;Ezek 32:2;Ezek 32:12;Ezek 32:15;Ezek 32:16;Ezek 32:18;Ezek 32:20;Hos 2:17;Hos 7:11;Hos 7:16;Hos 8:13;Hos 9:3;Hos 9:6;Hos 11:1;Hos 11:5;Hos 11:11;Hos 12:2;Hos 12:10;Hos 12:14;Hos 13:4;Amos 2:10;Amos 3:1;Amos 3:9;Amos 4:10;Amos 8:8;Amos 9:5;Amos 9:7;Mic 6:4;Mic 7:12;Mic 7:15;Nah 3:9;Hag 2:5;Zech 10:11;Zech 14:18;Zech 14:19;Ps 68:32;Ps 78:12;Ps 78:43;Ps 78:51;Ps 80:9;Ps 81:6;Ps 81:11;Ps 87:4;Ps 105:23;Ps 105:27;Ps 106:7;Ps 106:21;Ps 106:22;Ps 114:1;Ps 135:8;Ps 135:9;Ps 136:10;Prov 7:16;Lam 5:6;Dan 9:15;Dan 11:8;Dan 11:17;Dan 11:42;Dan 11:43;1Chr 13:5;1Chr 17:21;2Chr 5:10;2Chr 6:5;2Chr 7:22;2Chr 9:26;2Chr 10:2;2Chr 12:2;2Chr 12:3;2Chr 12:9;2Chr 20:10;2Chr 26:8;2Chr 35:20;2Chr 36:3;2Chr 36:4;Neh 9:9;Neh 9:17;Neh 9:18;EsG 4:9;Jdt 1:10;Jdt 1:12;Jdt 5:10;Jdt 5:11;Jdt 5:12;Jdt 6:5;Tob 8:3;1Macc 1:16;1Macc 1:17;1Macc 1:18;1Macc 1:19;1Macc 1:20;1Macc 2:53;1Macc 3:32;1Macc 10:51;1Macc 10:57;1Macc 11:1;1Macc 11:13;1Macc 11:59;2Macc 1:1;2Macc 1:10;2Macc 4:21;2Macc 5:1;2Macc 5:8;2Macc 5:11;2Macc 9:29;Bar 1:19;Bar 1:20;Bar 2:11;Matt 2:13;Matt 2:14;Matt 2:15;Matt 2:19;Acts 2:10;Acts 7:9;Acts 7:10;Acts 7:11;Acts 7:12;Acts 7:15;Acts 7:17;Acts 7:34;Acts 7:36;Acts 7:39;Acts 7:40;Acts 13:17;Heb 3:16;Heb 8:9;Heb 11:26;Heb 11:27;Jude 1:5;Rev 11:8
+bet|Matt 11:21;Mark 6:45;Mark 8:22;Luke 9:10;Luke 10:13;John 1:44;John 12:21
+gen|1Macc 11:67;Matt 14:34;Mark 6:53;Luke 5:1
+tiro|Josh 19:29;2Sam 5:11;2Sam 24:7;1Kgs 5:15;1Kgs 7:13;1Kgs 7:14;1Kgs 9:11;1Kgs 9:12;Isa 23:1;Isa 23:5;Isa 23:8;Isa 23:15;Isa 23:17;Jer 25:22;Jer 27:3;Jer 47:4;Ezek 26:2;Ezek 26:3;Ezek 26:4;Ezek 26:5;Ezek 26:7;Ezek 26:15;Ezek 27:2;Ezek 27:3;Ezek 27:8;Ezek 27:32;Ezek 28:2;Ezek 28:12;Ezek 29:18;Ezek 29:20;Amos 1:9;Amos 1:10;Zech 9:2;Zech 9:3;Ps 45:13;Ps 83:8;1Chr 14:1;2Chr 2:2;2Chr 2:10;2Chr 2:13;Jdt 2:28;1Macc 5:15;2Macc 4:18;2Macc 4:32;2Macc 4:44;Matt 11:21;Matt 11:22;Matt 15:21;Mark 3:8;Mark 7:24;Mark 7:31;Luke 6:17;Luke 10:13;Luke 10:14;Acts 12:20;Acts 21:3;Acts 21:7
+sidon|Gen 10:19;Gen 49:13;Josh 11:8;Josh 19:28;Judg 1:31;Judg 10:6;Judg 18:28;2Sam 24:6;1Kgs 17:9;Isa 23:2;Isa 23:4;Isa 23:12;Jer 25:22;Jer 27:3;Jer 47:4;Ezek 27:8;Ezek 28:21;Zech 9:2;Jdt 2:28;1Macc 5:15;Matt 11:21;Matt 11:22;Matt 15:21;Mark 3:8;Mark 7:31;Luke 4:26;Luke 6:17;Luke 10:13;Luke 10:14;Acts 12:20;Acts 27:3
+mag|Matt 15:39
+ces|Matt 16:13;Mark 8:27
+tabor|Josh 19:22;Judg 4:6;Judg 4:12;Judg 4:14;Judg 8:18;Jer 46:18;Hos 5:1;Ps 89:13
+jerico|Num 22:1;Num 26:3;Num 26:63;Num 31:12;Num 33:48;Num 33:50;Num 34:15;Num 35:1;Num 36:13;Deut 32:49;Deut 34:1;Deut 34:3;Josh 2:1;Josh 2:2;Josh 3:16;Josh 4:13;Josh 4:19;Josh 5:10;Josh 5:13;Josh 6:1;Josh 6:2;Josh 6:25;Josh 6:26;Josh 7:2;Josh 8:2;Josh 9:3;Josh 10:1;Josh 10:28;Josh 10:30;Josh 12:9;Josh 13:32;Josh 16:1;Josh 16:7;Josh 18:12;Josh 18:21;Josh 20:8;Josh 24:11;Judg 1:16;Judg 3:13;2Sam 10:5;1Kgs 16:34;2Kgs 2:4;2Kgs 2:5;2Kgs 2:15;2Kgs 2:18;2Kgs 25:5;Jer 39:5;Jer 52:8;1Chr 6:63;1Chr 19:5;2Chr 28:15;Ezra 2:34;Neh 3:2;Neh 7:36;Jdt 4:4;1Macc 9:50;1Macc 16:11;1Macc 16:14;2Macc 12:15;Sir 24:14;Matt 20:29;Mark 10:46;Luke 10:30;Luke 18:35;Luke 19:1;Heb 11:30
+betf|Matt 21:1;Mark 11:1;Luke 19:29
+betania|Matt 21:17;Matt 26:6;Mark 11:1;Mark 11:11;Mark 11:12;Mark 14:3;Luke 19:29;Luke 24:50;John 11:1;John 11:18;John 12:1
+olivos|2Sam 15:30;Zech 14:4;Matt 21:1;Matt 24:3;Matt 26:30;Mark 11:1;Mark 13:3;Mark 14:26;Luke 19:29;Luke 19:37;Luke 21:37;Luke 22:39;John 8:1;Acts 1:12
+get|Matt 26:36;Mark 14:32
+akel|Matt 27:8;Acts 1:19
+gab|John 19:13
+decap|Matt 4:25;Mark 5:20;Mark 7:31
+naim|Luke 7:11
+emaus|1Macc 3:40;1Macc 3:57;1Macc 4:3;1Macc 9:50;Luke 24:13
+cana|John 2:1;John 2:11;John 4:46;John 21:2
+enon|John 3:23
+sicar|John 4:5
+betesda|John 5:2
+siloe|Isa 8:6;Luke 13:4;John 9:7;John 9:11
+efr|2Sam 13:23;Jdt 6:2;1Macc 11:34;John 11:54
+coroz|Matt 11:21;Luke 10:13
+tib|John 6:23
+arim|Matt 27:57;Mark 15:43;Luke 23:51;John 19:38
+sarepta|1Kgs 17:9;1Kgs 17:10;Obad 1:20;Luke 4:26
+gadara|Matt 8:28?
+gerasa|Mark 5:1?;Luke 8:26?;Luke 8:37?
+cedron|2Sam 15:23;1Kgs 2:37;1Kgs 15:13;2Kgs 23:4;2Kgs 23:6;2Kgs 23:12;Jer 31:40;2Chr 15:16;2Chr 29:16;2Chr 30:14;Neh 2:15;1Macc 15:39;1Macc 15:41;1Macc 16:9;John 18:1
+rama|Josh 18:25;Judg 4:5;Judg 19:13;1Kgs 15:17;1Kgs 15:21;1Kgs 15:22;Isa 10:29;Jer 31:15;Jer 40:1;Hos 5:8;1Chr 27:27;2Chr 16:1;2Chr 16:5;2Chr 16:6;Ezra 2:26;Neh 7:30;Neh 11:33;Matt 2:18
+ninive|Gen 10:11;Gen 10:12;2Kgs 19:36;Isa 37:37;Jonah 1:2;Jonah 3:2;Jonah 3:3;Jonah 3:4;Jonah 3:6;Jonah 3:7;Jonah 4:11;Nah 1:1;Nah 2:9;Nah 3:7;Zeph 2:13;Jdt 1:1;Jdt 2:21;Tob 1:3;Tob 1:10;Tob 1:17;Tob 1:22;Tob 2:2;Tob 7:3;Tob 11:1;Tob 11:15;Tob 11:16;Tob 11:18;Tob 14:2;Tob 14:4;Tob 14:9;Tob 14:15;Matt 12:41;Luke 11:32
+babilonia|Gen 10:10;Gen 11:2;Gen 11:9;Gen 14:1;Gen 14:9;Josh 7:21;2Kgs 17:24;2Kgs 17:30;2Kgs 20:12;2Kgs 20:14;2Kgs 20:17;2Kgs 20:18;2Kgs 24:2;2Kgs 24:7;2Kgs 24:10;2Kgs 24:11;2Kgs 24:12;2Kgs 24:15;2Kgs 24:16;2Kgs 24:17;2Kgs 24:20;2Kgs 25:1;2Kgs 25:6;2Kgs 25:7;2Kgs 25:8;2Kgs 25:11;2Kgs 25:13;2Kgs 25:20;2Kgs 25:21;2Kgs 25:22;2Kgs 25:23;2Kgs 25:24;2Kgs 25:27;2Kgs 25:28;Isa 11:11;Isa 13:1;Isa 13:19;Isa 14:4;Isa 14:22;Isa 21:9;Isa 39:1;Isa 39:3;Isa 39:6;Isa 39:7;Isa 43:14;Isa 47:1;Isa 48:14;Isa 48:20;Jer 20:4;Jer 20:5;Jer 20:6;Jer 21:2;Jer 21:4;Jer 21:7;Jer 21:10;Jer 22:25;Jer 24:1;Jer 25:1;Jer 25:9;Jer 25:11;Jer 25:12;Jer 25:26;Jer 27:6;Jer 27:8;Jer 27:9;Jer 27:11;Jer 27:12;Jer 27:13;Jer 27:14;Jer 27:16;Jer 27:17;Jer 27:18;Jer 27:20;Jer 27:22;Jer 28:2;Jer 28:3;Jer 28:4;Jer 28:6;Jer 28:11;Jer 28:14;Jer 29:1;Jer 29:3;Jer 29:4;Jer 29:10;Jer 29:20;Jer 29:21;Jer 29:22;Jer 29:28;Jer 32:2;Jer 32:4;Jer 32:5;Jer 32:28;Jer 32:36;Jer 34:1;Jer 34:2;Jer 34:3;Jer 34:7;Jer 34:21;Jer 35:11;Jer 36:29;Jer 37:1;Jer 37:17;Jer 37:19;Jer 38:3;Jer 38:17;Jer 38:18;Jer 38:23;Jer 39:1;Jer 39:3;Jer 39:5;Jer 39:6;Jer 39:7;Jer 39:9;Jer 39:11;Jer 39:13;Jer 40:1;Jer 40:4;Jer 40:5;Jer 40:7;Jer 40:9;Jer 40:11;Jer 41:2;Jer 41:18;Jer 42:11;Jer 43:3;Jer 43:10;Jer 44:30;Jer 46:2;Jer 46:13;Jer 46:26;Jer 49:28;Jer 49:30;Jer 50:1;Jer 50:8;Jer 50:9;Jer 50:13;Jer 50:14;Jer 50:16;Jer 50:17;Jer 50:18;Jer 50:21;Jer 50:23;Jer 50:24;Jer 50:28;Jer 50:29;Jer 50:34;Jer 50:35;Jer 50:42;Jer 50:43;Jer 50:45;Jer 50:46;Jer 51:1;Jer 51:2;Jer 51:6;Jer 51:7;Jer 51:8;Jer 51:9;Jer 51:12;Jer 51:24;Jer 51:29;Jer 51:30;Jer 51:31;Jer 51:33;Jer 51:34;Jer 51:35;Jer 51:37;Jer 51:41;Jer 51:42;Jer 51:44;Jer 51:47;Jer 51:48;Jer 51:49;Jer 51:52;Jer 51:53;Jer 51:54;Jer 51:55;Jer 51:56;Jer 51:58;Jer 51:59;Jer 51:60;Jer 51:61;Jer 51:64;Jer 52:3;Jer 52:4;Jer 52:9;Jer 52:10;Jer 52:11;Jer 52:12;Jer 52:15;Jer 52:17;Jer 52:26;Jer 52:27;Jer 52:31;Jer 52:32;Jer 52:34;Ezek 12:13;Ezek 17:12;Ezek 17:16;Ezek 17:20;Ezek 19:9;Ezek 21:24;Ezek 24:2;Ezek 26:7;Ezek 29:18;Ezek 29:19;Ezek 30:10;Ezek 30:24;Ezek 30:25;Ezek 32:11;Mic 4:10;Zech 5:11;Zech 6:10;Ps 87:4;Ps 137:1;Ps 137:8;Esth 2:6;Dan 1:1;Dan 1:2;Dan 2:12;Dan 2:14;Dan 2:18;Dan 2:24;Dan 2:48;Dan 2:49;Dan 3:1;Dan 3:12;Dan 3:30;Dan 4:3;Dan 4:27;Dan 5:7;Dan 7:1;1Chr 9:1;2Chr 32:31;2Chr 33:11;2Chr 36:6;2Chr 36:7;2Chr 36:10;2Chr 36:18;2Chr 36:20;Ezra 1:10;Ezra 2:1;Ezra 4:9;Ezra 5:12;Ezra 5:13;Ezra 5:14;Ezra 5:17;Ezra 6:1;Ezra 6:5;Ezra 7:1;Ezra 7:9;Ezra 7:16;Ezra 8:1;Neh 7:6;Neh 13:6;EsG 1:3;Tob 14:4;1Macc 6:4;2Macc 8:20;Bar 1:1;Bar 1:4;Bar 1:9;Bar 1:11;Bar 1:12;Bar 2:21;Bar 2:22;Bar 2:24;EpJ 1:1;EpJ 1:2;EpJ 1:3;DanG 13:1;DanG 13:5;DanG 14:3;DanG 14:34;DanG 14:35;DanG 14:36;Matt 1:11;Matt 1:12;Matt 1:17;Acts 7:43
+cirene|1Macc 15:23;2Macc 2:23;Matt 27:32;Mark 15:21;Luke 23:26;Acts 6:9;Acts 11:20;Acts 13:1
+idumea|1Macc 4:15;1Macc 4:29;1Macc 4:61;1Macc 5:3;1Macc 6:31;2Macc 12:32;Mark 3:8
+iturea|Luke 3:1
+tracon|Luke 3:1
+abil|Luke 3:1
+fenicia|2Macc 3:5;2Macc 3:8;2Macc 4:4;2Macc 4:22;2Macc 8:8;2Macc 10:11;Acts 11:19;Acts 15:3;Acts 21:2
+siria|Jdt 1:12;Jdt 8:26;1Macc 3:13;1Macc 3:41;1Macc 7:39;1Macc 11:2;Matt 4:24;Luke 2:2;Acts 15:23;Acts 15:41;Acts 18:18;Acts 20:3;Acts 21:3;Gal 1:21
+canaan|Gen 9:27;Gen 11:31;Gen 12:5;Gen 13:12;Gen 16:3;Gen 17:8;Gen 23:2;Gen 23:19;Gen 31:18;Gen 33:18;Gen 35:6;Gen 36:5;Gen 36:6;Gen 37:1;Gen 42:5;Gen 42:7;Gen 42:13;Gen 42:29;Gen 42:32;Gen 44:8;Gen 45:17;Gen 45:25;Gen 46:6;Gen 46:12;Gen 46:31;Gen 47:1;Gen 47:4;Gen 47:13;Gen 47:14;Gen 47:15;Gen 48:3;Gen 48:7;Gen 49:30;Gen 50:5;Gen 50:13;Exod 6:4;Exod 15:15;Exod 16:35;Lev 14:34;Lev 18:3;Lev 25:38;Num 13:2;Num 13:17;Num 26:19;Num 32:30;Num 32:32;Num 33:40;Num 33:51;Num 34:2;Num 34:29;Num 35:10;Num 35:14;Deut 1:7;Deut 32:49;Josh 5:12;Josh 14:1;Josh 21:2;Josh 22:9;Josh 22:10;Josh 22:11;Josh 22:32;Josh 24:3;Judg 3:1;Judg 4:2;Judg 4:23;Judg 4:24;Judg 5:19;Judg 21:12;Isa 19:18;Isa 23:11;Ezek 16:3;Zeph 2:5;Ps 105:11;Ps 135:11;1Chr 16:18;Jdt 5:9;Jdt 5:10;1Macc 9:37;Bar 3:22;DanG 13:56;Acts 7:11;Acts 13:19
+siquem|Gen 12:6;Gen 33:18;Gen 35:4;Gen 37:12;Gen 37:13;Gen 37:14;Josh 17:7;Josh 20:7;Josh 21:21;Josh 24:1;Josh 24:25;Josh 24:32;Judg 8:31;Judg 9:1;Judg 9:2;Judg 9:3;Judg 9:6;Judg 9:7;Judg 9:18;Judg 9:20;Judg 9:23;Judg 9:24;Judg 9:25;Judg 9:26;Judg 9:28;Judg 9:31;Judg 9:34;Judg 9:39;Judg 9:41;Judg 9:42;Judg 9:46;Judg 9:57;Judg 21:19;1Kgs 12:2;1Kgs 12:25;Jer 41:5;Hos 6:9;Ps 60:8;Ps 108:8;1Chr 6:52;1Chr 7:28;2Chr 10:1;Sir 50:26;Acts 7:16
+betel|Gen 12:8;Gen 13:3;Gen 28:19;Gen 31:13;Gen 35:1;Gen 35:3;Gen 35:6;Gen 35:7;Gen 35:8;Gen 35:15;Gen 35:16;Gen 48:3;Josh 7:2;Josh 8:9;Josh 8:12;Josh 8:17;Josh 12:9;Josh 12:16;Josh 16:1;Josh 16:2;Josh 18:13;Josh 18:22;Judg 1:22;Judg 1:23;Judg 4:5;Judg 20:18;Judg 20:26;Judg 20:31;Judg 21:2;Judg 21:19;1Sam 7:16;1Sam 10:3;1Sam 13:2;1Kgs 12:29;1Kgs 12:32;1Kgs 12:33;1Kgs 13:1;1Kgs 13:4;1Kgs 13:10;1Kgs 13:11;1Kgs 13:32;1Kgs 16:34;2Kgs 2:2;2Kgs 2:3;2Kgs 2:23;2Kgs 10:29;2Kgs 17:28;2Kgs 23:4;2Kgs 23:15;2Kgs 23:17;2Kgs 23:19;Jer 48:13;Hos 10:15;Hos 12:5;Amos 3:14;Amos 4:4;Amos 5:5;Amos 5:6;Amos 7:10;Amos 7:13;Zech 7:2;1Chr 7:28;2Chr 13:19;Ezra 2:28;Neh 7:32;Neh 11:31;Tob 2:6;1Macc 9:50
+escit|Josh 17:11;Josh 17:16;Judg 1:27;1Sam 31:10;1Sam 31:12;2Sam 21:12;1Kgs 4:12;1Chr 7:29;Jdt 3:10;1Macc 5:52;1Macc 12:40;1Macc 12:41;2Macc 12:29
+hebron|Gen 13:18;Gen 23:2;Gen 35:27;Num 13:22;Josh 10:3;Josh 10:5;Josh 10:23;Josh 10:36;Josh 10:39;Josh 11:21;Josh 12:10;Josh 14:13;Josh 14:14;Josh 14:15;Josh 15:13;Josh 15:54;Josh 20:7;Josh 21:11;Josh 21:13;Judg 1:10;Judg 1:20;Judg 16:3;1Sam 30:31;2Sam 2:1;2Sam 2:3;2Sam 2:11;2Sam 2:32;2Sam 3:2;2Sam 3:5;2Sam 3:19;2Sam 3:20;2Sam 3:22;2Sam 3:27;2Sam 3:32;2Sam 4:1;2Sam 4:8;2Sam 4:12;2Sam 5:1;2Sam 5:3;2Sam 5:5;2Sam 5:13;2Sam 15:7;2Sam 15:8;2Sam 15:9;2Sam 15:10;1Kgs 2:11;1Chr 3:1;1Chr 3:4;1Chr 6:42;1Chr 11:1;1Chr 11:3;1Chr 12:24;1Chr 12:39;1Chr 29:27;2Chr 11:10;1Macc 5:65
+jope|Josh 19:46;Jonah 1:3;2Chr 2:15;Ezra 3:7;1Macc 10:75;1Macc 10:76;1Macc 11:6;1Macc 12:33;1Macc 13:11;1Macc 14:5;1Macc 14:34;1Macc 15:28;1Macc 15:35;2Macc 4:21;2Macc 12:3;2Macc 12:7;Acts 9:36;Acts 9:38;Acts 9:42;Acts 9:43;Acts 10:5;Acts 10:8;Acts 10:23;Acts 10:32;Acts 11:5;Acts 11:13
+cesmar|Acts 8:40;Acts 9:30;Acts 10:1;Acts 10:24;Acts 11:11;Acts 12:19;Acts 18:22;Acts 21:8;Acts 21:16;Acts 23:23;Acts 23:33;Acts 25:1;Acts 25:4;Acts 25:6;Acts 25:13
+gaza|Gen 10:19;Deut 2:23;Josh 10:41;Josh 11:22;Josh 13:3;Josh 15:47;Judg 1:18;Judg 6:4;Judg 16:1;Judg 16:2;Judg 16:21;1Sam 6:17;1Kgs 5:4;2Kgs 18:8;Jer 25:20;Jer 47:1;Jer 47:5;Amos 1:6;Amos 1:7;Zeph 2:4;Zech 9:5;1Macc 11:61;1Macc 11:62;Acts 8:26
+berseba|Gen 21:14;Gen 21:31;Gen 21:33;Gen 22:19;Gen 26:23;Gen 26:33;Gen 28:10;Gen 46:1;Gen 46:5;Josh 15:28;Josh 19:2;Judg 20:1;1Sam 3:20;1Sam 8:2;2Sam 3:10;2Sam 17:11;2Sam 24:2;2Sam 24:7;2Sam 24:15;1Kgs 5:5;1Kgs 19:3;2Kgs 12:2;2Kgs 23:8;Amos 5:5;Amos 8:14;1Chr 4:28;1Chr 21:2;2Chr 19:4;2Chr 24:1;2Chr 30:5;Neh 11:27;Neh 11:30
+filad|Deut 3:11;Josh 13:25;2Sam 11:1;2Sam 12:26;2Sam 12:27;2Sam 12:29;2Sam 17:27;Jer 49:2;Jer 49:3;Ezek 21:25;Ezek 25:5;Amos 1:14;1Chr 20:1
+damasco|Gen 14:15;Gen 15:2;2Sam 8:5;2Sam 8:6;1Kgs 11:24;1Kgs 15:18;1Kgs 19:15;1Kgs 20:34;2Kgs 5:12;2Kgs 8:7;2Kgs 8:9;2Kgs 14:28;2Kgs 16:9;2Kgs 16:10;2Kgs 16:11;2Kgs 16:12;Isa 7:8;Isa 8:4;Isa 10:9;Isa 17:1;Isa 17:3;Jer 49:23;Jer 49:24;Jer 49:27;Ezek 27:18;Ezek 47:16;Ezek 47:17;Ezek 47:18;Ezek 48:1;Amos 1:3;Amos 1:5;Amos 5:27;Zech 9:1;Song 7:5;1Chr 18:5;1Chr 18:6;2Chr 16:2;2Chr 24:23;2Chr 28:5;2Chr 28:23;Jdt 1:7;Jdt 1:12;Jdt 2:27;Jdt 15:5;1Macc 11:62;1Macc 12:32;Acts 9:2;Acts 9:3;Acts 9:8;Acts 9:10;Acts 9:19;Acts 9:22;Acts 9:27;Acts 22:5;Acts 22:6;Acts 22:10;Acts 26:12;Acts 26:20;2Cor 11:32;Gal 1:17
 pelusio|Ezek 30:15;Ezek 30:16
 heliop|Gen 41:45;Gen 41:50;Gen 46:20;Isa 19:18;Ezek 30:17
-hermon|Deut 3:8;Deut 3:9;Deut 4:48;Josh 11:3;Josh 11:17;Josh 12:1;Josh 12:5;Josh 13:5;Josh 13:11;Judg 3:3;Jer 18:13;Ezek 27:5
+hermon|Deut 3:8;Deut 3:9;Deut 4:48;Josh 11:3;Josh 11:17;Josh 12:1;Josh 12:5;Josh 13:5;Josh 13:11;Judg 3:3;Ezek 27:5;Amos 4:3;Ps 29:6;Ps 42:7;Ps 89:13;Ps 133:3;Song 4:8;1Chr 5:23;Sir 24:13
 mmuerto|Gen 14:3;Num 34:3;Num 34:12;Deut 3:17;Deut 4:49;Josh 3:16;Josh 12:3;Josh 15:2;Josh 15:5;Josh 18:19;2Kgs 14:25
 mgrande|Num 34:6;Josh 1:4;Josh 15:12;Josh 15:47;Josh 19:28;Ezek 47:10;Ezek 47:15;Ezek 47:19;Ezek 47:20;Ezek 48:28
-silo|Josh 18:1;Josh 18:8;Josh 18:9;Josh 19:51;Josh 21:2;Josh 22:9;Josh 22:12;Judg 18:31;Judg 21:12;Judg 21:19;Judg 21:21;1Sam 1:3;1Sam 1:9;1Sam 1:24;1Sam 2:14;1Sam 3:21;1Sam 4:3;1Sam 4:4;1Sam 4:12;1Sam 14:3;1Kgs 2:27;1Kgs 11:29;1Kgs 12:15;1Kgs 14:2;1Kgs 14:4;1Kgs 15:29;Jer 7:12;Jer 7:14;Jer 26:6;Jer 26:9;Jer 41:5
-gabaon|Josh 9:3;Josh 9:17;Josh 10:2;Josh 10:4;Josh 10:5;Josh 10:10;Josh 10:12;Josh 10:41;Josh 11:19;Josh 18:25;Josh 21:17;2Sam 2:12;2Sam 2:13;2Sam 2:16;2Sam 2:24;2Sam 3:30;2Sam 5:25;2Sam 20:8;2Sam 21:6;1Kgs 3:4;1Kgs 3:5;1Kgs 9:2;Jer 28:1;Jer 41:12;Jer 41:16
-guibea|Josh 18:28;Judg 19:12;Judg 19:13;Judg 19:14;Judg 19:15;Judg 19:16;Judg 20:4;Judg 20:5;Judg 20:9;Judg 20:10;Judg 20:13;Judg 20:14;Judg 20:15;Judg 20:19;Judg 20:21;Judg 20:25;Judg 20:29;Judg 20:30;Judg 20:34;Judg 20:36;Judg 20:37;1Sam 10:5;1Sam 10:10;1Sam 10:26;1Sam 11:4;1Sam 13:2;1Sam 13:15;1Sam 14:2;1Sam 14:16;1Sam 15:34;1Sam 22:6;1Sam 23:19;1Sam 26:1;2Sam 23:29;Isa 10:29;Hos 5:8
-guilgal|Deut 11:30;Josh 4:19;Josh 4:20;Josh 5:9;Josh 5:10;Josh 9:6;Josh 10:6;Josh 10:7;Josh 10:9;Josh 10:15;Josh 10:43;Josh 14:6;Judg 2:1;Judg 3:19;1Sam 7:16;1Sam 10:8;1Sam 11:14;1Sam 11:15;1Sam 13:4;1Sam 13:7;1Sam 13:8;1Sam 13:12;1Sam 13:15;1Sam 15:12;1Sam 15:21;1Sam 15:33;2Sam 19:16;2Sam 19:41;Hos 4:15
-ai|Gen 12:8;Gen 13:3;Josh 7:2;Josh 7:3;Josh 7:4;Josh 8:1;Josh 8:3;Josh 8:9;Josh 8:10;Josh 8:11;Josh 8:12;Josh 8:14;Josh 8:17;Josh 8:18;Josh 8:20;Josh 8:21;Josh 8:22;Josh 8:23;Josh 8:24;Josh 8:25;Josh 8:26;Josh 8:28;Josh 8:29;Josh 9:3;Josh 10:1;Josh 10:2;Josh 12:9;Josh 18:23;Isa 10:28
-mispa|Josh 18:26;Judg 10:17;Judg 11:11;Judg 11:29;Judg 11:34;Judg 20:1;Judg 20:3;Judg 21:1;Judg 21:5;Judg 21:8;1Sam 7:5;1Sam 7:6;1Sam 7:7;1Sam 7:11;1Sam 7:12;1Sam 7:16;1Sam 10:17;1Kgs 15:22;2Kgs 25:23;2Kgs 25:25;Jer 40:6;Jer 40:8;Jer 40:10;Jer 40:12;Jer 40:13;Jer 40:15;Jer 41:1;Jer 41:3;Jer 41:6;Jer 41:10;Jer 41:14;Jer 41:16;Hos 5:1
-gat|Josh 13:3;1Sam 5:8;1Sam 6:17;1Sam 7:14;1Sam 17:4;1Sam 17:23;1Sam 17:52;1Sam 21:11;1Sam 21:13;1Sam 27:2;1Sam 27:3;1Sam 27:11;2Sam 1:20;2Sam 6:10;2Sam 15:18;2Sam 15:19;2Sam 15:22;2Sam 18:2;2Sam 21:19;2Sam 21:20;2Sam 21:22;1Kgs 2:39;1Kgs 2:40;1Kgs 2:41;2Kgs 12:18
-asdod|Josh 11:22;Josh 13:3;Josh 15:46;Josh 15:47;1Sam 5:1;1Sam 5:5;1Sam 5:6;1Sam 6:17;Isa 20:1;Jer 25:20
-ascalon|Josh 13:3;Judg 1:18;Judg 14:19;1Sam 6:17;2Sam 1:20;Jer 25:20;Jer 47:5;Jer 47:7
-ecron|Josh 13:3;Josh 15:11;Josh 15:45;Josh 15:46;Josh 19:43;Judg 1:18;1Sam 5:10;1Sam 6:16;1Sam 6:17;1Sam 7:14;1Sam 17:52;2Kgs 1:2;2Kgs 1:3;2Kgs 1:6;2Kgs 1:16;Jer 25:20
-laquis|Josh 10:3;Josh 10:5;Josh 10:23;Josh 10:31;Josh 10:32;Josh 10:33;Josh 10:35;Josh 12:11;Josh 15:39;2Kgs 14:19;2Kgs 18:14;2Kgs 18:17;2Kgs 19:9;Isa 36:2;Isa 37:8;Jer 34:7
-meguido|Josh 12:21;Josh 17:11;Judg 1:27;Judg 5:19;1Kgs 4:12;1Kgs 9:15;2Kgs 9:27;2Kgs 23:29;2Kgs 23:30
-jasor|Josh 11:1;Josh 11:10;Josh 11:11;Josh 11:13;Josh 12:19;Josh 19:36;Judg 4:2;Judg 4:17;1Sam 12:9;1Kgs 9:15;2Kgs 15:29
-dan|Gen 14:14;Josh 19:47;Judg 18:7;Judg 18:14;Judg 18:27;Judg 18:29;Judg 20:1;1Sam 3:20;2Sam 3:10;2Sam 17:11;2Sam 24:2;2Sam 24:6;2Sam 24:15;1Kgs 5:5;1Kgs 12:29;1Kgs 12:30;1Kgs 15:20;2Kgs 10:29;Jer 4:15;Jer 8:16
-izreel|Josh 19:18;1Sam 29:1;1Sam 29:11;2Sam 2:9;2Sam 4:4;1Kgs 4:12;1Kgs 18:45;1Kgs 18:46;1Kgs 21:1;1Kgs 21:23;2Kgs 8:29;2Kgs 9:10;2Kgs 9:15;2Kgs 9:16;2Kgs 9:17;2Kgs 9:21;2Kgs 9:30;2Kgs 9:36;2Kgs 10:6;2Kgs 10:7;2Kgs 10:11;Hos 1:4;Hos 2:2;Hos 2:24
-carmelo|Josh 12:22;Josh 19:26;1Kgs 18:19;1Kgs 18:20;1Kgs 18:42;2Kgs 2:25;2Kgs 4:25;Isa 33:9;Isa 35:2;Jer 46:18;Jer 50:19
-galaad|Gen 31:21;Gen 31:23;Gen 31:25;Gen 37:25;Num 32:1;Num 32:26;Num 32:29;Num 32:39;Num 32:40;Deut 2:36;Deut 3:10;Deut 3:12;Deut 3:13;Deut 3:15;Deut 3:16;Deut 4:43;Deut 34:1;Josh 12:2;Josh 12:5;Josh 13:11;Josh 13:25;Josh 13:31;Josh 17:1;Josh 17:5;Josh 17:6;Josh 20:8;Josh 21:38;Josh 22:9;Josh 22:14;Josh 22:15;Josh 22:32;Judg 5:17;Judg 10:3;Judg 10:4;Judg 10:8;Judg 10:17;Judg 10:18;Judg 11:5;Judg 11:8;Judg 11:10;Judg 11:11;Judg 11:29;Judg 12:4;Judg 12:5;Judg 12:7;Judg 20:1;1Sam 13:7;2Sam 2:9;2Sam 17:26;2Sam 19:32;2Sam 24:6;1Kgs 4:13;1Kgs 4:19;1Kgs 17:1;2Kgs 10:33;2Kgs 15:29;Jer 8:22;Jer 22:6;Jer 46:11;Jer 50:19;Ezek 47:18
-moab|Gen 36:35;Exod 15:15;Num 21:11;Num 21:13;Num 21:15;Num 21:20;Num 21:26;Num 21:28;Num 21:29;Num 22:4;Num 22:7;Num 22:8;Num 22:10;Num 22:14;Num 22:21;Num 23:6;Num 23:7;Num 23:17;Num 24:17;Num 26:3;Num 33:44;Deut 1:5;Deut 2:8;Deut 2:9;Deut 2:18;Deut 28:69;Deut 32:49;Deut 34:5;Deut 34:6;Josh 24:9;Judg 3:12;Judg 3:14;Judg 3:15;Judg 3:17;Judg 3:28;Judg 3:30;Judg 10:6;Judg 11:15;Judg 11:17;Judg 11:18;Judg 11:25;1Sam 12:9;1Sam 14:47;1Sam 22:3;1Sam 22:4;2Sam 8:12;2Sam 23:20;1Kgs 11:7;1Kgs 11:33;2Kgs 1:1;2Kgs 3:4;2Kgs 3:5;2Kgs 3:7;2Kgs 3:10;2Kgs 3:13;2Kgs 3:18;2Kgs 3:23;2Kgs 3:24;2Kgs 3:26;2Kgs 23:13;Isa 11:14;Isa 15:1;Isa 15:2;Isa 15:4;Isa 15:5;Isa 15:8;Isa 15:9;Isa 16:2;Isa 16:4;Isa 16:6;Isa 16:7;Isa 16:11;Isa 16:12;Isa 16:13;Isa 16:14;Isa 25:10;Jer 9:25;Jer 25:21;Jer 27:3;Jer 40:11;Jer 48:1;Jer 48:2;Jer 48:4;Jer 48:9;Jer 48:11;Jer 48:13;Jer 48:15;Jer 48:16;Jer 48:18;Jer 48:20;Jer 48:24;Jer 48:25;Jer 48:26;Jer 48:28;Jer 48:29;Jer 48:31;Jer 48:33;Jer 48:35;Jer 48:36;Jer 48:38;Jer 48:39;Jer 48:40;Jer 48:41;Jer 48:42;Jer 48:43;Jer 48:44;Jer 48:45;Jer 48:46;Jer 48:47;Ezek 25:8;Ezek 25:9;Ezek 25:11
-edom|Gen 14:6;Gen 32:4;Gen 33:14;Gen 33:16;Gen 36:8;Gen 36:9;Gen 36:16;Gen 36:17;Gen 36:20;Gen 36:21;Gen 36:30;Gen 36:31;Gen 36:32;Gen 36:40;Gen 36:43;Exod 15:15;Num 20:14;Num 20:18;Num 20:20;Num 20:21;Num 20:23;Num 21:4;Num 24:18;Num 33:37;Num 34:3;Deut 1:2;Deut 1:44;Deut 2:1;Deut 2:4;Deut 2:5;Deut 2:8;Deut 2:12;Deut 2:22;Deut 2:29;Deut 33:2;Josh 11:17;Josh 12:7;Josh 15:1;Josh 15:21;Josh 24:4;Judg 5:4;Judg 11:17;Judg 11:18;1Sam 14:47;2Sam 8:14;1Kgs 9:26;1Kgs 11:14;1Kgs 11:15;1Kgs 11:16;1Kgs 22:48;2Kgs 3:9;2Kgs 3:12;2Kgs 3:20;2Kgs 3:26;2Kgs 8:20;2Kgs 8:22;2Kgs 14:10;Isa 11:14;Isa 21:11;Isa 34:5;Isa 34:6;Isa 63:1;Jer 9:25;Jer 25:21;Jer 27:3;Jer 40:11;Jer 49:7;Jer 49:8;Jer 49:10;Jer 49:17;Jer 49:20;Jer 49:22;Ezek 25:12;Ezek 25:13;Ezek 25:14;Ezek 32:29;Ezek 35:2;Ezek 35:3;Ezek 35:7;Ezek 35:15;Ezek 36:5
-amon|Judg 10:5
-filistea|Exod 15:14;Isa 14:29;Isa 14:31
-basan|Num 21:33;Num 32:33;Deut 1:4;Deut 3:1;Deut 3:3;Deut 3:4;Deut 3:10;Deut 3:11;Deut 3:13;Deut 3:14;Deut 4:43;Deut 4:47;Deut 29:6;Deut 32:14;Deut 33:22;Josh 9:10;Josh 12:4;Josh 12:5;Josh 13:11;Josh 13:12;Josh 13:30;Josh 13:31;Josh 17:1;Josh 17:5;Josh 20:8;Josh 21:6;Josh 21:27;Josh 22:7;1Kgs 4:13;1Kgs 4:19;2Kgs 10:33;Isa 2:13;Isa 33:9;Jer 22:20;Jer 50:19;Ezek 27:6;Ezek 39:18
-neguev|Gen 12:9;Gen 13:1;Gen 13:3;Gen 20:1;Gen 24:62;Num 13:17;Num 13:22;Num 13:29;Num 21:1;Num 33:40;Deut 1:7;Deut 34:3;Josh 11:16;Josh 12:8;Josh 15:19;Josh 15:21;Josh 19:8;Judg 1:9;Judg 1:15;1Sam 27:10;1Sam 30:1;1Sam 30:14;1Sam 30:27;2Sam 24:7;Isa 21:1;Isa 30:6;Jer 13:19;Jer 17:26;Jer 32:44;Jer 33:13;Ezek 21:2
+silo|Josh 18:1;Josh 18:8;Josh 18:9;Josh 19:51;Josh 21:2;Josh 22:9;Josh 22:12;Judg 18:31;Judg 21:12;Judg 21:19;Judg 21:21;1Sam 1:3;1Sam 1:9;1Sam 1:24;1Sam 2:14;1Sam 3:21;1Sam 4:3;1Sam 4:4;1Sam 4:12;1Sam 14:3;1Kgs 2:27;1Kgs 11:29;1Kgs 12:15;1Kgs 14:2;1Kgs 14:4;1Kgs 15:29;Jer 7:12;Jer 7:14;Jer 26:6;Jer 26:9;Jer 41:5;Ps 78:60;2Chr 10:15
+gabaon|Josh 9:3;Josh 9:17;Josh 10:2;Josh 10:4;Josh 10:5;Josh 10:10;Josh 10:12;Josh 10:41;Josh 11:19;Josh 18:25;Josh 21:17;2Sam 2:12;2Sam 2:13;2Sam 2:16;2Sam 2:24;2Sam 3:30;2Sam 5:25;2Sam 20:8;2Sam 21:6;1Kgs 3:4;1Kgs 3:5;1Kgs 9:2;Jer 28:1;Jer 41:12;Jer 41:16;1Chr 8:29;1Chr 9:35;1Chr 12:4;1Chr 14:16;1Chr 16:39;1Chr 21:29;2Chr 1:3;2Chr 1:5;2Chr 1:13;Ezra 2:20;Neh 3:7;Neh 7:25
+guibea|Josh 18:28;Judg 19:12;Judg 19:13;Judg 19:14;Judg 19:15;Judg 19:16;Judg 20:4;Judg 20:5;Judg 20:9;Judg 20:10;Judg 20:13;Judg 20:14;Judg 20:15;Judg 20:19;Judg 20:21;Judg 20:25;Judg 20:29;Judg 20:30;Judg 20:34;Judg 20:36;Judg 20:37;1Sam 10:5;1Sam 10:10;1Sam 10:26;1Sam 11:4;1Sam 13:2;1Sam 13:15;1Sam 14:2;1Sam 14:16;1Sam 15:34;1Sam 22:6;1Sam 23:19;1Sam 26:1;2Sam 23:29;Isa 10:29;Hos 5:8;Hos 9:9;Hos 10:9;1Chr 11:31;1Chr 12:3
+guilgal|Deut 11:30;Josh 4:19;Josh 4:20;Josh 5:9;Josh 5:10;Josh 9:6;Josh 10:6;Josh 10:7;Josh 10:9;Josh 10:15;Josh 10:43;Josh 14:6;Judg 2:1;Judg 3:19;1Sam 7:16;1Sam 10:8;1Sam 11:14;1Sam 11:15;1Sam 13:4;1Sam 13:7;1Sam 13:8;1Sam 13:12;1Sam 13:15;1Sam 15:12;1Sam 15:21;1Sam 15:33;2Sam 19:16;2Sam 19:41;Hos 4:15;Hos 9:15;Hos 12:12;Amos 4:4;Amos 5:5;Mic 6:5;Neh 12:29;1Macc 9:2
+ai|Gen 12:8;Gen 13:3;Josh 7:2;Josh 7:3;Josh 7:4;Josh 8:1;Josh 8:3;Josh 8:9;Josh 8:10;Josh 8:11;Josh 8:12;Josh 8:14;Josh 8:17;Josh 8:18;Josh 8:20;Josh 8:21;Josh 8:22;Josh 8:23;Josh 8:24;Josh 8:25;Josh 8:26;Josh 8:28;Josh 8:29;Josh 9:3;Josh 10:1;Josh 10:2;Josh 12:9;Josh 18:23;Isa 10:28;1Chr 7:28;Ezra 2:28;Neh 7:32;Neh 11:31
+mispa|Josh 18:26;Judg 10:17;Judg 11:11;Judg 11:29;Judg 11:34;Judg 20:1;Judg 20:3;Judg 21:1;Judg 21:5;Judg 21:8;1Sam 7:5;1Sam 7:6;1Sam 7:7;1Sam 7:11;1Sam 7:12;1Sam 7:16;1Sam 10:17;1Kgs 15:22;2Kgs 25:23;2Kgs 25:25;Jer 40:6;Jer 40:8;Jer 40:10;Jer 40:12;Jer 40:13;Jer 40:15;Jer 41:1;Jer 41:3;Jer 41:6;Jer 41:10;Jer 41:14;Jer 41:16;Hos 5:1;2Chr 16:6;Neh 3:7;Neh 3:15;Neh 3:19;1Macc 3:46
+gat|Josh 13:3;1Sam 5:8;1Sam 6:17;1Sam 7:14;1Sam 17:4;1Sam 17:23;1Sam 17:52;1Sam 21:11;1Sam 21:13;1Sam 27:2;1Sam 27:3;1Sam 27:11;2Sam 1:20;2Sam 6:10;2Sam 15:18;2Sam 15:19;2Sam 15:22;2Sam 18:2;2Sam 21:19;2Sam 21:20;2Sam 21:22;1Kgs 2:39;1Kgs 2:40;1Kgs 2:41;2Kgs 12:18;Amos 6:2;Mic 1:10;Ps 56:1;1Chr 7:21;1Chr 8:13;1Chr 13:13;1Chr 18:1;1Chr 20:5;1Chr 20:6;1Chr 20:8;2Chr 11:8;2Chr 26:6
+asdod|Josh 11:22;Josh 13:3;Josh 15:46;Josh 15:47;1Sam 5:1;1Sam 5:5;1Sam 5:6;1Sam 6:17;Isa 20:1;Jer 25:20;Amos 1:8;Zeph 2:4;Zech 9:6;2Chr 26:6;Jdt 2:28;1Macc 4:15;1Macc 5:68;1Macc 10:77;1Macc 10:78;1Macc 10:83;1Macc 10:84;1Macc 11:4;1Macc 14:34;1Macc 16:10;Acts 8:40
+ascalon|Josh 13:3;Judg 1:18;Judg 14:19;1Sam 6:17;2Sam 1:20;Jer 25:20;Jer 47:5;Jer 47:7;Amos 1:8;Zeph 2:4;Zeph 2:7;Zech 9:5;Jdt 2:28;1Macc 10:86;1Macc 11:60;1Macc 12:33
+ecron|Josh 13:3;Josh 15:11;Josh 15:45;Josh 15:46;Josh 19:43;Judg 1:18;1Sam 5:10;1Sam 6:16;1Sam 6:17;1Sam 7:14;1Sam 17:52;2Kgs 1:2;2Kgs 1:3;2Kgs 1:6;2Kgs 1:16;Jer 25:20;Zeph 2:4;Zech 9:5;Zech 9:7;1Macc 10:89
+laquis|Josh 10:3;Josh 10:5;Josh 10:23;Josh 10:31;Josh 10:32;Josh 10:33;Josh 10:35;Josh 12:11;Josh 15:39;2Kgs 14:19;2Kgs 18:14;2Kgs 18:17;2Kgs 19:9;Isa 36:2;Isa 37:8;Jer 34:7;Mic 1:13;2Chr 11:9;2Chr 25:27;2Chr 32:9;Neh 11:30
+meguido|Josh 12:21;Josh 17:11;Judg 1:27;Judg 5:19;1Kgs 4:12;1Kgs 9:15;2Kgs 9:27;2Kgs 23:29;2Kgs 23:30;Zech 12:11;1Chr 7:29;2Chr 35:22;Rev 16:16
+jasor|Josh 11:1;Josh 11:10;Josh 11:11;Josh 11:13;Josh 12:19;Josh 19:36;Judg 4:2;Judg 4:17;1Sam 12:9;1Kgs 9:15;2Kgs 15:29;Tob 1:2;1Macc 11:67
+dan|Gen 14:14;Josh 19:47;Judg 18:7;Judg 18:14;Judg 18:27;Judg 18:29;Judg 20:1;1Sam 3:20;2Sam 3:10;2Sam 17:11;2Sam 24:2;2Sam 24:6;2Sam 24:15;1Kgs 5:5;1Kgs 12:29;1Kgs 12:30;1Kgs 15:20;2Kgs 10:29;Jer 4:15;Jer 8:16;Amos 8:14;1Chr 21:2;2Chr 16:4;2Chr 30:5;Tob 1:5
+izreel|Josh 19:18;1Sam 29:1;1Sam 29:11;2Sam 2:9;2Sam 4:4;1Kgs 4:12;1Kgs 18:45;1Kgs 18:46;1Kgs 21:1;1Kgs 21:23;2Kgs 8:29;2Kgs 9:10;2Kgs 9:15;2Kgs 9:16;2Kgs 9:17;2Kgs 9:21;2Kgs 9:30;2Kgs 9:36;2Kgs 10:6;2Kgs 10:7;2Kgs 10:11;Hos 1:4;Hos 2:2;Hos 2:24;2Chr 22:6
+carmelo|Josh 12:22;Josh 19:26;1Kgs 18:19;1Kgs 18:20;1Kgs 18:42;2Kgs 2:25;2Kgs 4:25;Isa 33:9;Isa 35:2;Jer 46:18;Jer 50:19;Amos 1:2;Amos 9:3;Nah 1:4;Song 7:6;Jdt 1:8
+galaad|Gen 31:21;Gen 31:23;Gen 31:25;Gen 37:25;Num 32:1;Num 32:26;Num 32:29;Num 32:39;Num 32:40;Deut 2:36;Deut 3:10;Deut 3:12;Deut 3:13;Deut 3:15;Deut 3:16;Deut 4:43;Deut 34:1;Josh 12:2;Josh 12:5;Josh 13:11;Josh 13:25;Josh 13:31;Josh 17:1;Josh 17:5;Josh 17:6;Josh 20:8;Josh 21:38;Josh 22:9;Josh 22:14;Josh 22:15;Josh 22:32;Judg 5:17;Judg 10:3;Judg 10:4;Judg 10:8;Judg 10:17;Judg 10:18;Judg 11:5;Judg 11:8;Judg 11:10;Judg 11:11;Judg 11:29;Judg 12:4;Judg 12:5;Judg 12:7;Judg 20:1;1Sam 13:7;2Sam 2:9;2Sam 17:26;2Sam 19:32;2Sam 24:6;1Kgs 4:13;1Kgs 4:19;1Kgs 17:1;2Kgs 10:33;2Kgs 15:29;Jer 8:22;Jer 22:6;Jer 46:11;Jer 50:19;Ezek 47:18;Hos 6:8;Hos 12:12;Amos 1:3;Amos 1:13;Obad 1:19;Mic 7:14;Zech 10:10;Ps 60:9;Ps 108:9;Song 4:1;Song 6:5;1Chr 2:22;1Chr 5:9;1Chr 5:10;1Chr 5:16;1Chr 6:65;1Chr 26:31;1Chr 27:21;Jdt 1:8;Jdt 15:5;1Macc 5:9;1Macc 5:17;1Macc 5:20;1Macc 5:25;1Macc 5:27;1Macc 5:36;1Macc 5:45;1Macc 5:55;1Macc 13:22
+moab|Gen 36:35;Exod 15:15;Num 21:11;Num 21:13;Num 21:15;Num 21:20;Num 21:26;Num 21:28;Num 21:29;Num 22:4;Num 22:7;Num 22:8;Num 22:10;Num 22:14;Num 22:21;Num 23:6;Num 23:7;Num 23:17;Num 24:17;Num 26:3;Num 33:44;Deut 1:5;Deut 2:8;Deut 2:9;Deut 2:18;Deut 28:69;Deut 32:49;Deut 34:5;Deut 34:6;Josh 24:9;Judg 3:12;Judg 3:14;Judg 3:15;Judg 3:17;Judg 3:28;Judg 3:30;Judg 10:6;Judg 11:15;Judg 11:17;Judg 11:18;Judg 11:25;1Sam 12:9;1Sam 14:47;1Sam 22:3;1Sam 22:4;2Sam 8:12;2Sam 23:20;1Kgs 11:7;1Kgs 11:33;2Kgs 1:1;2Kgs 3:4;2Kgs 3:5;2Kgs 3:7;2Kgs 3:10;2Kgs 3:13;2Kgs 3:18;2Kgs 3:23;2Kgs 3:24;2Kgs 3:26;2Kgs 23:13;Isa 11:14;Isa 15:1;Isa 15:2;Isa 15:4;Isa 15:5;Isa 15:8;Isa 15:9;Isa 16:2;Isa 16:4;Isa 16:6;Isa 16:7;Isa 16:11;Isa 16:12;Isa 16:13;Isa 16:14;Isa 25:10;Jer 9:25;Jer 25:21;Jer 27:3;Jer 40:11;Jer 48:1;Jer 48:2;Jer 48:4;Jer 48:9;Jer 48:11;Jer 48:13;Jer 48:15;Jer 48:16;Jer 48:18;Jer 48:20;Jer 48:24;Jer 48:25;Jer 48:26;Jer 48:28;Jer 48:29;Jer 48:31;Jer 48:33;Jer 48:35;Jer 48:36;Jer 48:38;Jer 48:39;Jer 48:40;Jer 48:41;Jer 48:42;Jer 48:43;Jer 48:44;Jer 48:45;Jer 48:46;Jer 48:47;Ezek 25:8;Ezek 25:9;Ezek 25:11;Amos 2:1;Amos 2:2;Mic 6:5;Zeph 2:8;Zeph 2:9;Ps 60:10;Ps 108:10;Ruth 1:1;Ruth 1:2;Ruth 1:6;Ruth 1:22;Ruth 2:6;Ruth 4:3;Dan 11:41;1Chr 1:46;1Chr 4:22;1Chr 8:8;1Chr 11:22;1Chr 18:11;Jdt 1:12;Jdt 5:2;Jdt 5:22;Jdt 7:8
+edom|Gen 14:6;Gen 32:4;Gen 33:14;Gen 33:16;Gen 36:8;Gen 36:9;Gen 36:16;Gen 36:17;Gen 36:20;Gen 36:21;Gen 36:30;Gen 36:31;Gen 36:32;Gen 36:40;Gen 36:43;Exod 15:15;Num 20:14;Num 20:18;Num 20:20;Num 20:21;Num 20:23;Num 21:4;Num 24:18;Num 33:37;Num 34:3;Deut 1:2;Deut 1:44;Deut 2:1;Deut 2:4;Deut 2:5;Deut 2:8;Deut 2:12;Deut 2:22;Deut 2:29;Deut 33:2;Josh 11:17;Josh 12:7;Josh 15:1;Josh 15:21;Josh 24:4;Judg 5:4;Judg 11:17;Judg 11:18;1Sam 14:47;2Sam 8:14;1Kgs 9:26;1Kgs 11:14;1Kgs 11:15;1Kgs 11:16;1Kgs 22:48;2Kgs 3:9;2Kgs 3:12;2Kgs 3:20;2Kgs 3:26;2Kgs 8:20;2Kgs 8:22;2Kgs 14:10;Isa 11:14;Isa 21:11;Isa 34:5;Isa 34:6;Isa 63:1;Jer 9:25;Jer 25:21;Jer 27:3;Jer 40:11;Jer 49:7;Jer 49:8;Jer 49:10;Jer 49:17;Jer 49:20;Jer 49:22;Ezek 25:12;Ezek 25:13;Ezek 25:14;Ezek 32:29;Ezek 35:2;Ezek 35:3;Ezek 35:7;Ezek 35:15;Ezek 36:5;Amos 1:6;Amos 1:9;Amos 1:11;Amos 2:1;Amos 9:12;Obad 1:1;Obad 1:6;Obad 1:8;Obad 1:9;Obad 1:18;Obad 1:19;Obad 1:21;Mal 1:4;Ps 60:2;Ps 60:10;Ps 83:7;Ps 108:10;Lam 4:21;Lam 4:22;Dan 11:41;1Chr 1:43;1Chr 1:51;1Chr 1:54;1Chr 4:42;1Chr 18:11;1Chr 18:13;2Chr 8:17;2Chr 20:2;2Chr 20:10;2Chr 20:22;2Chr 20:23;2Chr 21:8;2Chr 21:10;2Chr 25:11;2Chr 25:14;2Chr 25:19;2Chr 25:20;Jdt 7:8;1Macc 5:3;1Macc 5:65;Sir 50:26
+amon|Ps 83:8;Jdt 5:2
+filistea|Exod 15:14;Isa 14:29;Isa 14:31;Amos 6:2;Ps 60:10;Ps 83:8;Ps 108:10
+basan|Num 21:33;Num 32:33;Deut 1:4;Deut 3:1;Deut 3:3;Deut 3:4;Deut 3:10;Deut 3:11;Deut 3:13;Deut 3:14;Deut 4:43;Deut 4:47;Deut 29:6;Deut 32:14;Deut 33:22;Josh 9:10;Josh 12:4;Josh 12:5;Josh 13:11;Josh 13:12;Josh 13:30;Josh 13:31;Josh 17:1;Josh 17:5;Josh 20:8;Josh 21:6;Josh 21:27;Josh 22:7;1Kgs 4:13;1Kgs 4:19;2Kgs 10:33;Isa 2:13;Isa 33:9;Jer 22:20;Jer 50:19;Ezek 27:6;Ezek 39:18;Amos 4:1;Mic 7:14;Nah 1:4;Zech 11:2;Ps 22:13;Ps 68:16;Ps 68:23;Ps 135:11;Ps 136:20;1Chr 5:11;1Chr 5:12;1Chr 5:16;1Chr 5:23;1Chr 6:56;Neh 9:22
+neguev|Gen 12:9;Gen 13:1;Gen 13:3;Gen 20:1;Gen 24:62;Num 13:17;Num 13:22;Num 13:29;Num 21:1;Num 33:40;Deut 1:7;Deut 34:3;Josh 11:16;Josh 12:8;Josh 15:19;Josh 15:21;Josh 19:8;Judg 1:9;Judg 1:15;1Sam 27:10;1Sam 30:1;1Sam 30:14;1Sam 30:27;2Sam 24:7;Isa 21:1;Isa 30:6;Jer 13:19;Jer 17:26;Jer 32:44;Jer 33:13;Ezek 21:2;Obad 1:19;Obad 1:20;Zech 7:7;Ps 126:4;2Chr 28:18
 nebo|Num 21:20;Num 23:14;Deut 3:17;Deut 3:27;Deut 4:49;Deut 32:49;Deut 34:1;Josh 12:3;Josh 13:20
-gelboe|1Sam 28:4;1Sam 31:1;1Sam 31:8;2Sam 1:6;2Sam 1:21;2Sam 21:12
-engadi|Josh 15:62;1Sam 24:1;Ezek 47:10
-tecoa|2Sam 14:2;2Sam 14:9;2Sam 23:26;Jer 6:1
-anatot|Josh 21:18;2Sam 23:27;1Kgs 2:26;Isa 10:30;Jer 1:1;Jer 11:21;Jer 11:23;Jer 29:27;Jer 32:7;Jer 32:8;Jer 32:9
+gelboe|1Sam 28:4;1Sam 31:1;1Sam 31:8;2Sam 1:6;2Sam 1:21;2Sam 21:12;1Chr 10:1;1Chr 10:8
+engadi|Josh 15:62;1Sam 24:1;Ezek 47:10;Song 1:14;2Chr 20:2;Sir 24:14
+tecoa|2Sam 14:2;2Sam 14:9;2Sam 23:26;Jer 6:1;Amos 1:1;1Chr 2:24;1Chr 4:5;1Chr 11:28;2Chr 11:6;2Chr 20:20;Neh 3:5;Neh 3:27;1Macc 9:33
+anatot|Josh 21:18;2Sam 23:27;1Kgs 2:26;Isa 10:30;Jer 1:1;Jer 11:21;Jer 11:23;Jer 29:27;Jer 32:7;Jer 32:8;Jer 32:9;1Chr 6:45;1Chr 11:28;1Chr 12:3;1Chr 27:12;Ezra 2:23;Neh 7:27;Neh 11:32
 sunam|Josh 19:18;1Sam 28:4;2Kgs 4:8
-samciudad|1Kgs 13:32;1Kgs 16:24;1Kgs 16:28;1Kgs 16:29;1Kgs 16:32;1Kgs 18:2;1Kgs 20:1;1Kgs 20:10;1Kgs 20:17;1Kgs 20:34;1Kgs 20:43;1Kgs 21:1;1Kgs 21:18;1Kgs 22:10;1Kgs 22:37;1Kgs 22:38;1Kgs 22:52;2Kgs 1:2;2Kgs 1:3;2Kgs 2:25;2Kgs 3:1;2Kgs 3:6;2Kgs 5:3;2Kgs 6:19;2Kgs 6:20;2Kgs 6:24;2Kgs 6:25;2Kgs 7:1;2Kgs 7:18;2Kgs 10:1;2Kgs 10:12;2Kgs 10:17;2Kgs 10:35;2Kgs 10:36;2Kgs 13:1;2Kgs 13:6;2Kgs 13:9;2Kgs 13:10;2Kgs 13:13;2Kgs 14:14;2Kgs 14:16;2Kgs 14:23;2Kgs 15:8;2Kgs 15:13;2Kgs 15:14;2Kgs 15:17;2Kgs 15:23;2Kgs 15:25;2Kgs 15:27;2Kgs 17:1;2Kgs 17:5;2Kgs 17:6;2Kgs 17:24;2Kgs 17:26;2Kgs 17:27;2Kgs 17:28;2Kgs 18:9;2Kgs 18:10;2Kgs 18:34;2Kgs 21:13;2Kgs 23:18;2Kgs 23:19;Isa 7:9;Isa 8:4;Isa 9:8;Isa 10:9;Isa 10:10;Isa 10:11;Isa 36:19;Jer 23:13;Jer 31:5;Jer 41:5;Ezek 16:46;Ezek 16:51;Ezek 16:53;Ezek 16:55;Ezek 23:4;Ezek 23:33
-betsemes|Josh 15:10;Josh 19:41;Josh 21:16;Judg 1:35;1Sam 6:9;1Sam 6:12;1Sam 6:13;1Sam 6:14;1Sam 6:15;1Sam 6:18;1Sam 6:19;1Sam 6:20;1Kgs 4:9;2Kgs 14:11;2Kgs 14:13
-quiriat|Josh 9:17;Josh 15:9;Josh 15:10;Josh 15:60;Josh 18:14;Josh 18:15;Judg 18:12;1Sam 6:21;1Sam 7:1;1Sam 7:2;2Sam 6:2;Jer 26:20
-iabes|Judg 21:8;Judg 21:9;Judg 21:10;Judg 21:12;Judg 21:14;1Sam 11:1;1Sam 11:3;1Sam 11:5;1Sam 11:9;1Sam 11:10;1Sam 31:11;1Sam 31:12;1Sam 31:13;2Sam 2:4;2Sam 21:12
-cades|Gen 14:7;Gen 16:14;Gen 20:1;Num 13:26;Num 20:1;Num 20:14;Num 20:16;Num 20:22;Num 27:14;Num 32:8;Num 33:36;Num 33:37;Num 34:4;Deut 1:2;Deut 1:19;Deut 1:46;Deut 2:14;Deut 9:23;Deut 32:51;Deut 33:2;Josh 10:41;Josh 14:6;Josh 14:7;Josh 15:3;Josh 15:23;Judg 11:16;Judg 11:17;Ezek 47:19;Ezek 48:28
-siquelag|Josh 15:31;Josh 19:5;1Sam 27:6;1Sam 30:1;1Sam 30:14;1Sam 30:26;2Sam 1:1;2Sam 4:10
-guerar|Gen 10:19;Gen 20:1;Gen 20:2;Gen 26:1;Gen 26:6;Gen 26:20;Gen 26:26
+samciudad|1Kgs 13:32;1Kgs 16:24;1Kgs 16:28;1Kgs 16:29;1Kgs 16:32;1Kgs 18:2;1Kgs 20:1;1Kgs 20:10;1Kgs 20:17;1Kgs 20:34;1Kgs 20:43;1Kgs 21:1;1Kgs 21:18;1Kgs 22:10;1Kgs 22:37;1Kgs 22:38;1Kgs 22:52;2Kgs 1:2;2Kgs 1:3;2Kgs 2:25;2Kgs 3:1;2Kgs 3:6;2Kgs 5:3;2Kgs 6:19;2Kgs 6:20;2Kgs 6:24;2Kgs 6:25;2Kgs 7:1;2Kgs 7:18;2Kgs 10:1;2Kgs 10:12;2Kgs 10:17;2Kgs 10:35;2Kgs 10:36;2Kgs 13:1;2Kgs 13:6;2Kgs 13:9;2Kgs 13:10;2Kgs 13:13;2Kgs 14:14;2Kgs 14:16;2Kgs 14:23;2Kgs 15:8;2Kgs 15:13;2Kgs 15:14;2Kgs 15:17;2Kgs 15:23;2Kgs 15:25;2Kgs 15:27;2Kgs 17:1;2Kgs 17:5;2Kgs 17:6;2Kgs 17:24;2Kgs 17:26;2Kgs 17:27;2Kgs 17:28;2Kgs 18:9;2Kgs 18:10;2Kgs 18:34;2Kgs 21:13;2Kgs 23:18;2Kgs 23:19;Isa 7:9;Isa 8:4;Isa 9:8;Isa 10:9;Isa 10:10;Isa 10:11;Isa 36:19;Jer 23:13;Jer 31:5;Jer 41:5;Ezek 16:46;Ezek 16:51;Ezek 16:53;Ezek 16:55;Ezek 23:4;Ezek 23:33;Hos 7:1;Hos 8:5;Hos 8:6;Hos 10:5;Hos 10:7;Hos 14:1;Amos 3:9;Amos 3:12;Amos 4:1;Amos 6:1;Amos 8:14;Obad 1:19;Mic 1:1;Mic 1:5;Mic 1:6;2Chr 18:2;2Chr 18:9;2Chr 22:9;2Chr 25:13;2Chr 25:24;2Chr 28:8;2Chr 28:9;2Chr 28:15;Ezra 4:10;Ezra 4:17;Neh 3:34
+betsemes|Josh 15:10;Josh 19:41;Josh 21:16;Judg 1:35;1Sam 6:9;1Sam 6:12;1Sam 6:13;1Sam 6:14;1Sam 6:15;1Sam 6:18;1Sam 6:19;1Sam 6:20;1Kgs 4:9;2Kgs 14:11;2Kgs 14:13;1Chr 6:44;2Chr 25:21;2Chr 25:23;2Chr 28:18
+quiriat|Josh 9:17;Josh 15:9;Josh 15:10;Josh 15:60;Josh 18:14;Josh 18:15;Judg 18:12;1Sam 6:21;1Sam 7:1;1Sam 7:2;2Sam 6:2;Jer 26:20;1Chr 2:50;1Chr 2:52;1Chr 2:53;1Chr 13:5;1Chr 13:6;2Chr 1:4;Ezra 2:25;Neh 7:29
+iabes|Judg 21:8;Judg 21:9;Judg 21:10;Judg 21:12;Judg 21:14;1Sam 11:1;1Sam 11:3;1Sam 11:5;1Sam 11:9;1Sam 11:10;1Sam 31:11;1Sam 31:12;1Sam 31:13;2Sam 2:4;2Sam 21:12;1Chr 10:11;1Chr 10:12
+cades|Gen 14:7;Gen 16:14;Gen 20:1;Num 13:26;Num 20:1;Num 20:14;Num 20:16;Num 20:22;Num 27:14;Num 32:8;Num 33:36;Num 33:37;Num 34:4;Deut 1:2;Deut 1:19;Deut 1:46;Deut 2:14;Deut 9:23;Deut 32:51;Deut 33:2;Josh 10:41;Josh 14:6;Josh 14:7;Josh 15:3;Josh 15:23;Judg 11:16;Judg 11:17;Ezek 47:19;Ezek 48:28;Jdt 1:9;Jdt 5:14;Tob 1:2;1Macc 11:63;1Macc 11:73
+siquelag|Josh 15:31;Josh 19:5;1Sam 27:6;1Sam 30:1;1Sam 30:14;1Sam 30:26;2Sam 1:1;2Sam 4:10;1Chr 4:30;1Chr 12:1;1Chr 12:21;Neh 11:28
+guerar|Gen 10:19;Gen 20:1;Gen 20:2;Gen 26:1;Gen 26:6;Gen 26:20;Gen 26:26;1Chr 4:39;2Chr 14:13
 penuel|Gen 32:31;Judg 8:8;Judg 8:9;Judg 8:17;1Kgs 12:25
-adulam|Gen 38:1;Josh 12:15;Josh 15:35;1Sam 22:1;2Sam 23:13
+adulam|Gen 38:1;Josh 12:15;Josh 15:35;1Sam 22:1;2Sam 23:13;Mic 1:15;1Chr 11:15;2Chr 11:7;Neh 11:30;2Macc 12:38
 ela|1Sam 17:2;1Sam 17:19;1Sam 21:10
-garizim|Deut 27:12;Josh 8:33;Judg 9:7;Judg 9:37
+garizim|Deut 27:12;Josh 8:33;Judg 9:7;Judg 9:37;2Macc 5:23;2Macc 6:2
 ebal|Deut 11:29;Deut 27:4;Deut 27:13;Josh 8:30;Josh 8:33;Judg 9:48
-hinnom|Josh 15:8;Josh 18:16;2Kgs 23:10;Jer 7:31;Jer 7:32;Jer 19:2;Jer 19:6;Jer 19:11;Jer 19:12;Jer 19:13;Jer 19:14;Jer 32:35
-guejon|1Kgs 1:33;1Kgs 1:38;1Kgs 1:45
+hinnom|Josh 15:8;Josh 18:16;2Kgs 23:10;Jer 7:31;Jer 7:32;Jer 19:2;Jer 19:6;Jer 19:11;Jer 19:12;Jer 19:13;Jer 19:14;Jer 32:35;2Chr 28:3;2Chr 33:6;Neh 11:30
+guejon|1Kgs 1:33;1Kgs 1:38;1Kgs 1:45;2Chr 32:30;2Chr 33:14;Sir 24:27
 tisbe|1Kgs 17:1
-quison|Judg 4:7;Judg 4:13;Judg 5:21;1Kgs 18:40
-jesbon|Num 21:25;Num 21:26;Num 21:27;Num 21:28;Num 21:30;Num 21:34;Num 32:3;Num 32:37;Deut 1:4;Deut 2:24;Deut 2:26;Deut 2:30;Deut 3:2;Deut 3:6;Deut 4:46;Deut 29:6;Josh 9:10;Josh 12:2;Josh 12:5;Josh 13:10;Josh 13:17;Josh 13:21;Josh 13:26;Josh 13:27;Josh 21:39;Judg 11:19;Judg 11:26;Isa 15:4;Isa 16:8;Isa 16:9;Jer 48:2;Jer 48:34;Jer 48:45;Jer 49:3
-gosen|Gen 45:10;Gen 46:28;Gen 46:34;Gen 47:1;Gen 47:4;Gen 47:6;Gen 47:27;Gen 50:8;Exod 9:26
-ramses|Gen 47:11;Exod 1:11;Exod 12:37;Num 33:3;Num 33:5
-menfis|Isa 19:13;Jer 2:16;Jer 44:1;Jer 46:14;Jer 46:19;Ezek 30:13
-marrojo|Exod 10:19;Exod 13:18;Exod 15:4;Exod 15:22;Exod 23:31;Num 33:10;Num 33:11;Deut 11:4;Josh 2:10;Josh 4:23;Josh 24:6;Judg 11:16;1Kgs 9:26;Isa 11:15;Jer 49:21
-sinai|Exod 3:1;Exod 16:1;Exod 17:6;Exod 19:2;Exod 19:11;Exod 19:18;Exod 19:20;Exod 19:23;Exod 24:16;Exod 31:18;Exod 33:6;Exod 34:2;Exod 34:4;Exod 34:29;Exod 34:32;Lev 7:38;Lev 25:1;Lev 26:46;Lev 27:34;Num 3:1;Num 28:6;Deut 1:2;Deut 1:6;Deut 1:19;Deut 4:10;Deut 4:15;Deut 5:2;Deut 9:8;Deut 18:16;Deut 28:69;Deut 33:2;Judg 5:5;1Kgs 8:9;1Kgs 19:8
-madian|Gen 36:35;Exod 2:15;Exod 2:16;Exod 3:1;Exod 4:19;Exod 18:1;Num 22:4;Num 22:7;Num 31:3;Num 31:7;Num 31:8;Josh 13:21;Judg 6:1;Judg 6:6;Judg 6:7;Judg 6:13;Judg 6:14;Judg 6:16;Judg 6:33;Judg 7:1;Judg 7:2;Judg 7:7;Judg 7:8;Judg 7:12;Judg 7:13;Judg 7:14;Judg 7:15;Judg 7:23;Judg 7:24;Judg 7:25;Judg 8:1;Judg 8:3;Judg 8:5;Judg 8:12;Judg 8:22;Judg 8:26;Judg 8:28;Judg 9:17;1Kgs 11:18;Isa 9:3;Isa 10:26;Isa 60:6
-asiongaber|Gen 14:6;Num 33:35;Num 33:36;Deut 2:8;1Kgs 9:26;1Kgs 22:49;2Kgs 14:22;2Kgs 16:6
-ur|Gen 11:28;Gen 11:31;Gen 15:7
-jaran|Gen 11:31;Gen 11:32;Gen 12:4;Gen 12:5;Gen 27:43;Gen 28:10;Gen 29:4;2Kgs 19:12;Isa 37:12;Ezek 27:23
-ararat|Gen 8:4;Isa 37:38;Jer 51:27
-eufrates|Gen 2:14;Gen 15:18;Gen 31:21;Exod 23:31;Num 22:5;Deut 1:7;Deut 11:24;Josh 1:4;1Kgs 5:4;2Kgs 23:29;2Kgs 24:7;Jer 46:2;Jer 46:6;Jer 46:10;Jer 51:63
-tigris|Gen 2:14
-asiria|Gen 2:14;Gen 10:11;Gen 25:18;Num 24:22;Num 24:24;2Kgs 15:19;2Kgs 15:20;2Kgs 15:29;2Kgs 16:7;2Kgs 16:8;2Kgs 16:9;2Kgs 16:10;2Kgs 16:18;2Kgs 17:3;2Kgs 17:4;2Kgs 17:6;2Kgs 17:23;2Kgs 17:24;2Kgs 17:26;2Kgs 17:27;2Kgs 18:7;2Kgs 18:9;2Kgs 18:11;2Kgs 18:13;2Kgs 18:14;2Kgs 18:16;2Kgs 18:17;2Kgs 18:19;2Kgs 18:23;2Kgs 18:28;2Kgs 18:30;2Kgs 18:31;2Kgs 18:33;2Kgs 19:4;2Kgs 19:6;2Kgs 19:8;2Kgs 19:10;2Kgs 19:11;2Kgs 19:17;2Kgs 19:20;2Kgs 19:32;2Kgs 19:36;2Kgs 20:6;2Kgs 23:29;Isa 7:18;Isa 7:20;Isa 8:4;Isa 8:7;Isa 10:5;Isa 10:12;Isa 10:24;Isa 11:11;Isa 11:16;Isa 14:25;Isa 19:23;Isa 20:1;Isa 20:4;Isa 20:6;Isa 23:13;Isa 27:13;Isa 30:31;Isa 31:8;Isa 36:1;Isa 36:2;Isa 36:4;Isa 36:8;Isa 36:13;Isa 36:15;Isa 36:16;Isa 36:18;Isa 37:4;Isa 37:6;Isa 37:8;Isa 37:10;Isa 37:11;Isa 37:18;Isa 37:21;Isa 37:33;Isa 37:37;Isa 38:6;Isa 52:4;Jer 2:18;Jer 2:36;Jer 50:17;Jer 50:18;Ezek 27:23;Ezek 32:22;Hos 5:13
-persia|Ezek 27:10;Ezek 38:5
-saba|1Kgs 10:2;1Kgs 10:4;1Kgs 10:10;1Kgs 10:13;Isa 60:6;Jer 6:20;Ezek 27:22;Ezek 27:23;Ezek 38:13
-etiopia|Gen 2:13;2Kgs 19:9;Isa 11:11;Isa 18:1;Isa 20:3;Isa 20:4;Isa 20:5;Isa 37:9;Isa 43:3;Isa 45:14;Jer 46:9;Ezek 29:10;Ezek 30:4;Ezek 30:5;Ezek 30:9;Ezek 38:5
-tarsis|Isa 2:16;Isa 23:1;Isa 23:6;Isa 23:10;Isa 23:14;Isa 60:9;Isa 66:19;Jer 10:9;Ezek 27:12;Ezek 27:25;Ezek 38:13
-chipre|Num 24:24;Isa 23:1;Isa 23:12;Jer 2:10;Ezek 27:6;Ezek 27:7
-rodas|Ezek 27:15
-creta|Gen 10:14;Deut 2:23;Jer 47:4
-b-eden-1|Gen 2:8;Gen 2:10;Gen 2:15;Gen 3:23;Gen 3:24;Isa 51:3;Ezek 28:13;Ezek 31:9;Ezek 31:16;Ezek 31:18;Ezek 36:35
+quison|Judg 4:7;Judg 4:13;Judg 5:21;1Kgs 18:40;Ps 83:10
+jesbon|Num 21:25;Num 21:26;Num 21:27;Num 21:28;Num 21:30;Num 21:34;Num 32:3;Num 32:37;Deut 1:4;Deut 2:24;Deut 2:26;Deut 2:30;Deut 3:2;Deut 3:6;Deut 4:46;Deut 29:6;Josh 9:10;Josh 12:2;Josh 12:5;Josh 13:10;Josh 13:17;Josh 13:21;Josh 13:26;Josh 13:27;Josh 21:39;Judg 11:19;Judg 11:26;Isa 15:4;Isa 16:8;Isa 16:9;Jer 48:2;Jer 48:34;Jer 48:45;Jer 49:3;Song 7:5;1Chr 6:66;Neh 9:22
+lidda|Neh 7:37;Neh 11:35;1Macc 11:34;Acts 9:32;Acts 9:35;Acts 9:38
+gosen|Gen 45:10;Gen 46:28;Gen 46:34;Gen 47:1;Gen 47:4;Gen 47:6;Gen 47:27;Gen 50:8;Exod 9:26;Jdt 1:9
+ramses|Gen 47:11;Exod 1:11;Exod 12:37;Num 33:3;Num 33:5;Jdt 1:9
+menfis|Isa 19:13;Jer 2:16;Jer 44:1;Jer 46:14;Jer 46:19;Ezek 30:13;Hos 9:6;Jdt 1:10
+marrojo|Exod 10:19;Exod 13:18;Exod 15:4;Exod 15:22;Exod 23:31;Num 33:10;Num 33:11;Deut 11:4;Josh 2:10;Josh 4:23;Josh 24:6;Judg 11:16;1Kgs 9:26;Isa 11:15;Jer 49:21;Ps 106:7;Ps 106:9;Ps 106:22;Ps 114:1;Ps 136:13;Ps 136:15;2Chr 7:22;Neh 9:9;Jdt 5:13;1Macc 4:9;Acts 7:36;Heb 11:29
+sinai|Exod 3:1;Exod 16:1;Exod 17:6;Exod 19:2;Exod 19:11;Exod 19:18;Exod 19:20;Exod 19:23;Exod 24:16;Exod 31:18;Exod 33:6;Exod 34:2;Exod 34:4;Exod 34:29;Exod 34:32;Lev 7:38;Lev 25:1;Lev 26:46;Lev 27:34;Num 3:1;Num 28:6;Deut 1:2;Deut 1:6;Deut 1:19;Deut 4:10;Deut 4:15;Deut 5:2;Deut 9:8;Deut 18:16;Deut 28:69;Deut 33:2;Judg 5:5;1Kgs 8:9;1Kgs 19:8;Ps 68:9;Ps 68:18;Ps 106:19;2Chr 5:10;Neh 9:13;Jdt 5:14;Sir 48:7;Acts 7:30;Acts 7:38;Gal 4:24;Gal 4:25
+madian|Gen 36:35;Exod 2:15;Exod 2:16;Exod 3:1;Exod 4:19;Exod 18:1;Num 22:4;Num 22:7;Num 31:3;Num 31:7;Num 31:8;Josh 13:21;Judg 6:1;Judg 6:6;Judg 6:7;Judg 6:13;Judg 6:14;Judg 6:16;Judg 6:33;Judg 7:1;Judg 7:2;Judg 7:7;Judg 7:8;Judg 7:12;Judg 7:13;Judg 7:14;Judg 7:15;Judg 7:23;Judg 7:24;Judg 7:25;Judg 8:1;Judg 8:3;Judg 8:5;Judg 8:12;Judg 8:22;Judg 8:26;Judg 8:28;Judg 9:17;1Kgs 11:18;Isa 9:3;Isa 10:26;Isa 60:6;Hab 3:7;Ps 83:10;1Chr 1:46;Acts 7:29
+asiongaber|Gen 14:6;Num 33:35;Num 33:36;Deut 2:8;1Kgs 9:26;1Kgs 22:49;2Kgs 14:22;2Kgs 16:6;2Chr 8:17;2Chr 20:36;2Chr 26:2
+ur|Gen 11:28;Gen 11:31;Gen 15:7;Neh 9:7
+jaran|Gen 11:31;Gen 11:32;Gen 12:4;Gen 12:5;Gen 27:43;Gen 28:10;Gen 29:4;2Kgs 19:12;Isa 37:12;Ezek 27:23;Acts 7:2;Acts 7:4
+ararat|Gen 8:4;Isa 37:38;Jer 51:27;Tob 1:21
+eufrates|Gen 2:14;Gen 15:18;Gen 31:21;Exod 23:31;Num 22:5;Deut 1:7;Deut 11:24;Josh 1:4;1Kgs 5:4;2Kgs 23:29;2Kgs 24:7;Jer 46:2;Jer 46:6;Jer 46:10;Jer 51:63;1Chr 5:9;1Chr 18:3;2Chr 35:20;Ezra 5:6;Ezra 6:6;Jdt 1:6;Jdt 2:24;1Macc 3:32;1Macc 3:37;1Macc 7:8;1Macc 11:60;Sir 24:26;Rev 9:14;Rev 16:12
+tigris|Gen 2:14;Dan 10:4;Jdt 1:6;Tob 6:1;Sir 24:25
+asiria|Gen 2:14;Gen 10:11;Gen 25:18;Num 24:22;Num 24:24;2Kgs 15:19;2Kgs 15:20;2Kgs 15:29;2Kgs 16:7;2Kgs 16:8;2Kgs 16:9;2Kgs 16:10;2Kgs 16:18;2Kgs 17:3;2Kgs 17:4;2Kgs 17:6;2Kgs 17:23;2Kgs 17:24;2Kgs 17:26;2Kgs 17:27;2Kgs 18:7;2Kgs 18:9;2Kgs 18:11;2Kgs 18:13;2Kgs 18:14;2Kgs 18:16;2Kgs 18:17;2Kgs 18:19;2Kgs 18:23;2Kgs 18:28;2Kgs 18:30;2Kgs 18:31;2Kgs 18:33;2Kgs 19:4;2Kgs 19:6;2Kgs 19:8;2Kgs 19:10;2Kgs 19:11;2Kgs 19:17;2Kgs 19:20;2Kgs 19:32;2Kgs 19:36;2Kgs 20:6;2Kgs 23:29;Isa 7:18;Isa 7:20;Isa 8:4;Isa 8:7;Isa 10:5;Isa 10:12;Isa 10:24;Isa 11:11;Isa 11:16;Isa 14:25;Isa 19:23;Isa 20:1;Isa 20:4;Isa 20:6;Isa 23:13;Isa 27:13;Isa 30:31;Isa 31:8;Isa 36:1;Isa 36:2;Isa 36:4;Isa 36:8;Isa 36:13;Isa 36:15;Isa 36:16;Isa 36:18;Isa 37:4;Isa 37:6;Isa 37:8;Isa 37:10;Isa 37:11;Isa 37:18;Isa 37:21;Isa 37:33;Isa 37:37;Isa 38:6;Isa 52:4;Jer 2:18;Jer 2:36;Jer 50:17;Jer 50:18;Ezek 27:23;Ezek 32:22;Hos 5:13;Hos 7:11;Hos 8:9;Hos 9:3;Hos 10:6;Hos 11:5;Hos 11:11;Hos 12:2;Hos 14:4;Mic 5:5;Mic 7:12;Nah 3:18;Zeph 2:13;Zech 10:11;Lam 5:6;1Chr 5:6;2Chr 28:16;2Chr 28:20;2Chr 28:21;2Chr 30:6;2Chr 32:1;2Chr 32:4;2Chr 32:7;2Chr 32:9;2Chr 32:10;2Chr 32:11;2Chr 32:21;2Chr 32:22;2Chr 33:11;Ezra 4:2;Ezra 6:22;Neh 9:32;Jdt 5:1;Jdt 16:3;Tob 1:2;Tob 1:10;Tob 1:22;Tob 14:4
+persia|Ezek 27:10;Ezek 38:5;Esth 1:14;Esth 1:18;Esth 10:2;Dan 10:1;Dan 10:13;Dan 10:20;Dan 11:2;2Chr 36:22;2Chr 36:23;Ezra 1:1;Ezra 1:2;Ezra 1:8;Ezra 3:7;Ezra 4:3;Ezra 4:5;Ezra 4:7;Ezra 4:24;Ezra 7:1;Ezra 9:9;Jdt 1:7;1Macc 3:31;1Macc 6:1;1Macc 6:5;1Macc 6:56;1Macc 14:2;2Macc 1:13;2Macc 1:19;2Macc 1:20;2Macc 9:1;2Macc 9:21
+susa|Esth 1:2;Esth 1:5;Esth 2:3;Esth 2:5;Esth 2:8;Esth 3:15;Esth 4:8;Esth 4:16;Esth 8:14;Esth 8:15;Esth 9:6;Esth 9:11;Esth 9:12;Esth 9:13;Esth 9:14;Esth 9:15;Esth 9:18;Dan 8:2;Ezra 4:9;Neh 1:1;EsG 1:2;EsG 8:17
+saba|1Kgs 10:2;1Kgs 10:4;1Kgs 10:10;1Kgs 10:13;Isa 60:6;Jer 6:20;Ezek 27:22;Ezek 27:23;Ezek 38:13;Job 6:19;2Chr 9:1;2Chr 9:9;2Chr 9:12;Matt 12:42;Luke 11:31
+etiopia|Gen 2:13;2Kgs 19:9;Isa 11:11;Isa 18:1;Isa 20:3;Isa 20:4;Isa 20:5;Isa 37:9;Isa 43:3;Isa 45:14;Jer 46:9;Ezek 29:10;Ezek 30:4;Ezek 30:5;Ezek 30:9;Ezek 38:5;Nah 3:9;Zeph 3:10;Ps 68:32;Job 28:19;Esth 1:1;Esth 8:9;EsG 3:1;EsG 8:2;Jdt 1:10;Acts 8:27
+tarsis|Isa 2:16;Isa 23:1;Isa 23:6;Isa 23:10;Isa 23:14;Isa 60:9;Isa 66:19;Jer 10:9;Ezek 27:12;Ezek 27:25;Ezek 38:13;Jonah 1:3;Jonah 4:2;Ps 48:8;Ps 72:10;2Chr 9:21;2Chr 20:36;2Chr 20:37
+antioquia|1Macc 3:37;1Macc 4:35;1Macc 6:63;1Macc 10:68;1Macc 11:13;1Macc 11:44;1Macc 11:56;2Macc 4:33;2Macc 5:21;2Macc 8:35;2Macc 11:36;2Macc 13:23;2Macc 13:26;2Macc 14:27;Acts 6:5;Acts 11:19;Acts 11:20;Acts 11:22;Acts 11:26;Acts 11:27;Acts 13:1;Acts 14:26;Acts 15:22;Acts 15:23;Acts 15:30;Acts 15:35;Acts 18:22;Gal 2:11
+tarso|2Macc 3:5;2Macc 4:30;Acts 9:11;Acts 9:30;Acts 11:25;Acts 21:39;Acts 22:3
+chipre|Num 24:24;Isa 23:1;Isa 23:12;Jer 2:10;Ezek 27:6;Ezek 27:7;Dan 11:30;1Macc 1:1;1Macc 8:5;1Macc 15:23;2Macc 10:13;Acts 4:36;Acts 11:19;Acts 11:20;Acts 13:4;Acts 15:39;Acts 21:3;Acts 21:16;Acts 27:4
+salamina|Acts 13:5
+pafos|Acts 13:6;Acts 13:13
+perge|Acts 13:13;Acts 13:14;Acts 14:25
+antpisidia|Acts 13:14;Acts 14:21
+iconio|Acts 13:51;Acts 14:1;Acts 14:19;Acts 14:21;Acts 16:2;2Tim 3:11
+listra|Acts 14:6;Acts 14:8;Acts 14:21;Acts 16:1;Acts 16:2;2Tim 3:11
+derbe|Acts 14:6;Acts 14:20;Acts 16:1;Acts 20:4
+galacia|Acts 16:6;Acts 18:23;1Cor 16:1;Gal 1:2;2Tim 4:10;1Pet 1:1
+troade|Acts 16:8;Acts 16:11;Acts 20:5;Acts 20:6;2Cor 2:12;2Tim 4:13
+macedonia|1Macc 1:1;1Macc 6:2;Acts 16:9;Acts 16:10;Acts 16:12;Acts 18:5;Acts 19:21;Acts 19:22;Acts 20:1;Acts 20:3;Rom 15:26;1Cor 16:5;2Cor 1:16;2Cor 2:13;2Cor 7:5;2Cor 8:1;2Cor 9:2;2Cor 9:4;2Cor 11:9;Phil 4:15;1Thess 1:7;1Thess 1:8;1Thess 4:10;1Tim 1:3
+filipos|Acts 16:12;Acts 20:6;Phil 1:1;1Thess 2:2
+tesalonica|Acts 17:1;Acts 17:11;Acts 17:13;Acts 20:4;Acts 27:2;Phil 4:16;1Thess 1:1;2Thess 1:1;2Tim 4:10
+berea|2Macc 13:4;Acts 17:10;Acts 17:13;Acts 20:4
+atenas|Acts 17:15;Acts 17:16;Acts 17:22;Acts 18:1;1Thess 3:1
+corinto|Acts 18:1;Acts 18:8;Acts 18:18;Acts 19:1;1Cor 1:2;2Cor 1:1;2Cor 1:23;2Tim 4:20
+efeso|Acts 18:19;Acts 18:21;Acts 18:24;Acts 19:1;Acts 19:17;Acts 19:26;Acts 19:35;Acts 20:16;Acts 20:17;Acts 21:29;1Cor 15:32;1Cor 16:8;1Tim 1:3;2Tim 1:18;2Tim 4:12;Rev 1:11;Rev 2:1
+mileto|Acts 20:15;Acts 20:17;2Tim 4:20
+rodas|Ezek 27:15;1Macc 15:23;Acts 21:1
+creta|Gen 10:14;Deut 2:23;Jer 47:4;Amos 9:7;1Macc 10:67;Acts 27:7;Acts 27:12;Acts 27:13;Acts 27:21;Titus 1:5
+malta|Acts 28:1
+siracusa|Acts 28:12
+puteoli|Acts 28:13
+roma|1Macc 1:10;1Macc 7:1;1Macc 8:17;1Macc 8:19;1Macc 8:24;1Macc 8:26;1Macc 8:28;1Macc 12:1;1Macc 12:3;1Macc 14:16;1Macc 14:24;1Macc 15:15;Acts 2:10;Acts 18:2;Acts 19:21;Acts 23:11;Acts 28:14;Acts 28:16;Rom 1:7;Rom 1:15;2Tim 1:17
+asia|1Macc 8:6;1Macc 11:13;1Macc 12:39;1Macc 13:32;2Macc 3:3;2Macc 10:24;Acts 2:9;Acts 6:9;Acts 16:6;Acts 19:10;Acts 19:22;Acts 19:26;Acts 19:27;Acts 20:4;Acts 20:16;Acts 20:18;Acts 21:27;Acts 24:18;Acts 27:2;Rom 16:5;1Cor 16:19;2Cor 1:8;2Tim 1:15;1Pet 1:1;Rev 1:4
+patmos|Rev 1:9
+esmirna|Rev 1:11;Rev 2:8
+pergamo|Rev 1:11;Rev 2:12
+tiatira|Acts 16:14;Rev 1:11;Rev 2:18;Rev 2:24
+sardes|Obad 1:20;Rev 1:11;Rev 3:1;Rev 3:4
+filadelfia|Rev 3:7
+laodicea|Col 2:1;Col 4:13;Col 4:15;Col 4:16;Rev 1:11;Rev 3:14
+colosas|Col 1:2
+b-eden-1|Gen 2:8;Gen 2:10;Gen 2:15;Gen 3:23;Gen 3:24;Gen 4:16;Isa 51:3;Ezek 28:13;Ezek 31:9;Ezek 31:16;Ezek 31:18;Ezek 36:35;Joel 2:3
 b-havilah-1|Gen 2:11
-b-pishon|Gen 2:11
+b-pishon|Gen 2:11;Sir 24:25
 b-gihon-1|Gen 2:13
+b-nod|Gen 4:16
 b-accad|Gen 10:10
 b-calneh-1|Gen 10:10?
-b-erech|Gen 10:10
+b-erech|Gen 10:10;Ezra 4:9
 b-calah|Gen 10:11;Gen 10:12
 b-rehoboth-ir|Gen 10:11?
 b-resen|Gen 10:12
-b-admah|Gen 10:19;Gen 14:2;Gen 14:8;Deut 29:22
+b-admah|Gen 10:19;Gen 14:2;Gen 14:8;Deut 29:22;Hos 11:8
 b-lasha|Gen 10:19
-b-zeboiim|Gen 10:19;Gen 14:2;Gen 14:8;Deut 29:22
+b-zeboiim|Gen 10:19;Gen 14:2;Gen 14:8;Deut 29:22;Hos 11:8
 b-mesha|Gen 10:30
 b-sephar|Gen 10:30
-b-chaldea|Jer 50:10;Jer 51:1;Jer 51:24;Jer 51:35;Ezek 11:24;Ezek 16:29;Ezek 23:15;Ezek 23:16
+b-chaldea|Jer 50:10;Jer 51:1;Jer 51:24;Jer 51:35;Ezek 11:24;Ezek 16:29;Ezek 23:15;Ezek 23:16;Acts 7:4
 b-moreh-1|Gen 12:6;Deut 11:30
 b-jordan-valley|Gen 13:10?;Gen 13:11?;Gen 13:12?;Gen 19:17?;Gen 19:25?;Gen 19:28?;Gen 19:29?;2Sam 18:23?
 b-zoar|Gen 13:10;Gen 14:2;Gen 14:8;Gen 19:22;Gen 19:23;Gen 19:30;Deut 34:3;Isa 15:5;Jer 48:34
-b-elam|Gen 14:1;Gen 14:9;Isa 11:11;Isa 21:2;Isa 22:6;Jer 25:25;Jer 49:34;Jer 49:35;Jer 49:36;Jer 49:37;Jer 49:38;Jer 49:39
+b-elam|Gen 14:1;Gen 14:9;Isa 11:11;Isa 21:2;Isa 22:6;Jer 25:25;Jer 49:34;Jer 49:35;Jer 49:36;Jer 49:37;Jer 49:38;Jer 49:39;Dan 8:2;Tob 2:10;1Macc 6:1
 b-ellasar|Gen 14:1;Gen 14:9
 b-goiim-1|Gen 14:1;Gen 14:9
 b-valley-of-siddim|Gen 14:3;Gen 14:8;Gen 14:10
@@ -134,31 +202,31 @@ b-paran|Gen 21:21;Num 10:12;Num 12:16;Num 13:3;Num 13:26;Deut 1:1;1Sam 25:1;1Kgs
 b-moriah|Gen 22:2;Gen 22:14
 b-machpelah|Gen 23:9;Gen 23:17;Gen 23:19;Gen 25:9;Gen 49:30;Gen 50:13
 b-mamre|Gen 23:17;Gen 23:19;Gen 25:9;Gen 35:27;Gen 49:30;Gen 50:13
-b-mesopotamia|Gen 24:10;Deut 23:5
+b-mesopotamia|Gen 24:10;Deut 23:5;1Chr 19:6;Jdt 2:24;Jdt 5:7;Jdt 5:8;Jdt 8:26;Acts 2:9;Acts 7:2
 b-nahor|Gen 24:10
-b-east|Gen 29:1;Judg 6:3;Judg 6:33;Judg 7:12;Judg 8:10;Isa 2:6;Isa 11:14;Jer 49:28;Ezek 25:4;Ezek 25:10
+b-east|Gen 29:1;Judg 6:3;Judg 6:33;Judg 7:12;Judg 8:10;Isa 2:6;Isa 11:14;Jer 49:28;Ezek 25:4;Ezek 25:10;Job 1:3;Bar 4:36;Bar 5:5;Matt 2:1;Matt 2:2;Matt 2:9;Rev 16:12
 b-havilah-2|Gen 25:18
 b-paddan-aram|Gen 25:20;Gen 28:2;Gen 28:5;Gen 28:6;Gen 28:7;Gen 31:18;Gen 33:18;Gen 35:9;Gen 35:26;Gen 46:15;Gen 48:7
 b-valley-of-gerar|Gen 26:17;Gen 26:20
 b-esek|Gen 26:20
 b-sitnah|Gen 26:21
 b-rehoboth-1|Gen 26:22
-b-mahanaim|Gen 32:3;Josh 13:26;Josh 13:30;Josh 21:38;2Sam 2:8;2Sam 2:12;2Sam 2:29;2Sam 17:24;2Sam 17:27;2Sam 19:33;1Kgs 2:8;1Kgs 4:14
+b-mahanaim|Gen 32:3;Josh 13:26;Josh 13:30;Josh 21:38;2Sam 2:8;2Sam 2:12;2Sam 2:29;2Sam 17:24;2Sam 17:27;2Sam 19:33;1Kgs 2:8;1Kgs 4:14;1Chr 6:65
 b-jabbok|Gen 32:23;Num 21:24;Josh 12:2;Judg 11:13;Judg 11:22
-b-succoth-1|Gen 33:17;Josh 13:27;Judg 8:5;Judg 8:6;Judg 8:8;Judg 8:14;Judg 8:15;Judg 8:16;1Kgs 7:46
+b-succoth-1|Gen 33:17;Josh 13:27;Judg 8:5;Judg 8:6;Judg 8:8;Judg 8:14;Judg 8:15;Judg 8:16;1Kgs 7:46;2Chr 4:17
 b-allon-bacuth|Gen 35:8
 b-eder-1|Gen 35:21
-b-dinhabah|Gen 36:32
-b-bozrah-1|Gen 36:33;Isa 34:6;Isa 63:1;Jer 49:13;Jer 49:22
-b-avith|Gen 36:35
-b-masrekah|Gen 36:36
-b-rehoboth-2|Gen 36:37
-b-mezahab|Gen 36:39
-b-pau|Gen 36:39
+b-dinhabah|Gen 36:32;1Chr 1:43
+b-bozrah-1|Gen 36:33;Isa 34:6;Isa 63:1;Jer 49:13;Jer 49:22;Amos 1:12;1Chr 1:44
+b-avith|Gen 36:35;1Chr 1:46
+b-masrekah|Gen 36:36;1Chr 1:47
+b-rehoboth-2|Gen 36:37;1Chr 1:48
+b-mezahab|Gen 36:39;1Chr 1:50
+b-pau|Gen 36:39;1Chr 1:50
 b-valley-of-hebron|Gen 37:14
-b-dothan|Gen 37:17;2Kgs 6:13
+b-dothan|Gen 37:17;2Kgs 6:13;Jdt 3:9;Jdt 4:6;Jdt 7:3;Jdt 7:18;Jdt 8:3
 b-enaim|Gen 38:14;Gen 38:21
-b-nile|Gen 41:1;Gen 41:17;Exod 1:22;Exod 2:3;Exod 2:5;Exod 4:9;Exod 7:15;Exod 7:17;Exod 7:18;Exod 7:20;Exod 7:21;Exod 7:24;Exod 7:25;Exod 7:28;Exod 8:5;Exod 8:7;Exod 17:5;Isa 19:6;Isa 19:7;Isa 19:8;Isa 23:3;Isa 23:10;Jer 46:7;Jer 46:8;Ezek 29:3;Ezek 29:4;Ezek 29:5;Ezek 29:9;Ezek 29:10;Ezek 30:12
+b-nile|Gen 41:1;Gen 41:17;Exod 1:22;Exod 2:3;Exod 2:5;Exod 4:9;Exod 7:15;Exod 7:17;Exod 7:18;Exod 7:20;Exod 7:21;Exod 7:24;Exod 7:25;Exod 7:28;Exod 8:5;Exod 8:7;Exod 17:5;Isa 19:6;Isa 19:7;Isa 19:8;Isa 23:3;Isa 23:10;Jer 46:7;Jer 46:8;Ezek 29:3;Ezek 29:4;Ezek 29:5;Ezek 29:9;Ezek 29:10;Ezek 30:12;Amos 8:8;Amos 9:5;Nah 3:8;Zech 10:11;Sir 24:27
 b-abel-mizraim|Gen 50:11
 b-pithom|Exod 1:11
 b-succoth-2|Exod 12:37;Exod 13:20;Num 33:5;Num 33:6
@@ -170,20 +238,20 @@ b-marah|Exod 15:23;Num 33:8;Num 33:9
 b-elim|Exod 15:27;Exod 16:1;Num 33:9;Num 33:10
 b-sin|Exod 16:1;Exod 17:1;Num 33:11;Num 33:12
 b-rephidim|Exod 17:1;Exod 17:8;Exod 19:2;Num 33:14;Num 33:15
-b-meribah-2|Exod 17:7;Deut 6:16;Deut 9:22;Deut 33:8
-b-amalek|Exod 17:9;Exod 17:11;Exod 17:13;Exod 17:14;Exod 17:16;Num 24:20;Deut 25:17;Deut 25:19;Judg 6:33;Judg 7:12;1Sam 14:48;1Sam 15:2;1Sam 15:3;1Sam 15:5;1Sam 15:8;1Sam 15:20;1Sam 28:18;2Sam 8:12
+b-meribah-2|Exod 17:7;Deut 6:16;Deut 9:22;Deut 33:8;Ps 95:8
+b-amalek|Exod 17:9;Exod 17:11;Exod 17:13;Exod 17:14;Exod 17:16;Num 24:20;Deut 25:17;Deut 25:19;Judg 6:33;Judg 7:12;1Sam 14:48;1Sam 15:2;1Sam 15:3;1Sam 15:5;1Sam 15:8;1Sam 15:20;1Sam 28:18;2Sam 8:12;Ps 83:8;1Chr 18:11
 b-wilderness-of-sinai|Exod 19:1;Exod 19:2;Lev 7:38;Num 1:1;Num 1:19;Num 3:4;Num 3:14;Num 9:1;Num 9:5;Num 10:12;Num 26:64;Num 33:15;Num 33:16
 b-azazel|Lev 16:8;Lev 16:10;Lev 16:26
 b-taberah|Num 11:3;Deut 9:22
 b-kibroth-hattaavah|Num 11:34;Num 11:35;Num 33:16;Num 33:17;Deut 9:22
 b-hazeroth|Num 11:35;Num 12:16;Num 33:17;Num 33:18;Deut 1:1
-b-lebo-hamath|Num 13:21;Num 34:8;Josh 13:5;Judg 3:3;1Kgs 8:65;2Kgs 14:25;Ezek 47:15;Ezek 47:20;Ezek 48:1
+b-lebo-hamath|Num 13:21;Num 34:8;Josh 13:5;Judg 3:3;1Kgs 8:65;2Kgs 14:25;Ezek 47:15;Ezek 47:20;Ezek 48:1;Amos 6:14;1Chr 13:5;2Chr 7:8
 b-rehob-1|Num 13:21;Judg 18:28;2Sam 10:6;2Sam 10:8
 b-zin-1|Num 13:21;Num 20:1;Num 27:14;Num 33:36;Num 34:3;Num 34:4;Deut 32:51;Josh 15:1;Josh 15:3
-b-zoan|Num 13:22;Isa 19:11;Isa 19:13;Isa 30:4;Ezek 30:14
+b-zoan|Num 13:22;Isa 19:11;Isa 19:13;Isa 30:4;Ezek 30:14;Ps 78:12;Ps 78:43;Jdt 1:10
 b-valley-of-eshcol|Num 13:23;Num 13:24;Num 32:9;Deut 1:24
 b-way-of-the-red-sea|Num 14:25;Num 21:4
-b-hormah|Num 14:45;Num 21:3;Deut 1:44;Josh 12:14;Josh 15:30;Josh 19:4;Judg 1:17;1Sam 30:30
+b-hormah|Num 14:45;Num 21:3;Deut 1:44;Josh 12:14;Josh 15:30;Josh 19:4;Judg 1:17;1Sam 30:30;1Chr 4:30
 b-kings-highway|Num 20:17?;Num 21:22?
 b-mount-hor-1|Num 20:22;Num 20:23;Num 20:25;Num 20:27;Num 21:4;Num 33:37;Num 33:38;Num 33:39;Num 33:41;Deut 32:50
 b-arad-1|Num 21:1;Num 33:40;Josh 12:14;Judg 1:16
@@ -199,35 +267,35 @@ b-mattanah|Num 21:18;Num 21:19
 b-bamoth|Num 21:19;Num 21:20;Num 22:40;Josh 13:17
 b-nahaliel|Num 21:19
 b-jeshimon|Num 21:20?;Num 23:28?;1Sam 23:19?;1Sam 23:24?;1Sam 26:1?;1Sam 26:3?
-b-jahaz|Num 21:23;Deut 2:32;Josh 13:18;Josh 21:36;Judg 11:20;Isa 15:4;Jer 48:21;Jer 48:34
-b-jazer|Num 21:32;Num 32:1;Num 32:3;Num 32:35;Josh 13:25;Josh 21:39;2Sam 24:5;Isa 16:8;Isa 16:9;Jer 48:32
+b-jahaz|Num 21:23;Deut 2:32;Josh 13:18;Josh 21:36;Judg 11:20;Isa 15:4;Jer 48:21;Jer 48:34;1Chr 6:63
+b-jazer|Num 21:32;Num 32:1;Num 32:3;Num 32:35;Josh 13:25;Josh 21:39;2Sam 24:5;Isa 16:8;Isa 16:9;Jer 48:32;1Chr 6:66;1Chr 26:31;1Macc 5:8
 b-dibon-1|Num 21:30;Num 32:3;Num 32:34;Num 33:45;Num 33:46;Josh 13:9;Josh 13:17;Isa 15:2;Isa 15:9;Jer 48:18;Jer 48:22
-b-medeba|Num 21:30;Josh 13:9;Josh 13:16;Isa 15:2
+b-medeba|Num 21:30;Josh 13:9;Josh 13:16;Isa 15:2;1Chr 19:7;1Macc 9:36
 b-nophah|Num 21:30
 b-edrei-1|Num 21:33;Deut 1:4;Deut 3:1;Deut 3:10;Josh 12:4;Josh 13:12;Josh 13:31
 b-moab-2|Num 22:1;Num 26:3;Num 26:63;Num 31:12;Num 33:48;Num 33:49;Num 33:50;Num 35:1;Num 36:13;Deut 34:1;Deut 34:8;Josh 13:32
 b-amaw|Num 22:5
 b-pethor|Num 22:5;Deut 23:5
 b-kiriath-huzoth|Num 22:39
-b-aram|Num 23:7;2Sam 8:6;2Sam 15:8;2Kgs 6:11;2Kgs 8:13
+b-aram|Num 23:7;2Sam 8:6;2Sam 15:8;2Kgs 6:11;2Kgs 8:13;Hos 12:13;Zech 9:1;1Chr 2:23
 b-zophim|Num 23:14
-b-peor|Num 23:28;Num 25:3;Num 25:5;Num 25:18;Num 31:16;Deut 4:3;Josh 22:17
+b-peor|Num 23:28;Num 25:3;Num 25:5;Num 25:18;Num 31:16;Deut 4:3;Josh 22:17;Hos 9:10;Ps 106:28
 b-kain|Num 24:21;Josh 15:57
-b-shittim|Num 25:1;Num 33:49;Josh 2:1;Josh 3:1;Hos 5:2
+b-shittim|Num 25:1;Num 33:49;Josh 2:1;Josh 3:1;Hos 5:2;Mic 6:5
 b-abarim|Num 27:12;Num 33:47;Num 33:48;Deut 32:49;Jer 22:20
 b-ataroth-1|Num 32:3;Num 32:34
 b-elealeh|Num 32:3;Num 32:37;Isa 15:4;Isa 16:9;Jer 48:34
-b-nebo-1|Num 32:3;Num 32:38;Num 33:47;Isa 15:2;Jer 48:1;Jer 48:22
+b-nebo-1|Num 32:3;Num 32:38;Num 33:47;Isa 15:2;Jer 48:1;Jer 48:22;1Chr 5:8
 b-sibmah|Num 32:38;Josh 13:19;Isa 16:8;Isa 16:9;Jer 48:32
-b-aroer-1|Num 32:34;Deut 2:36;Deut 3:12;Deut 4:48;Josh 12:2;Josh 13:9;Josh 13:16;Judg 11:26;2Sam 24:5;2Kgs 10:33;Jer 48:19
+b-aroer-1|Num 32:34;Deut 2:36;Deut 3:12;Deut 4:48;Josh 12:2;Josh 13:9;Josh 13:16;Judg 11:26;2Sam 24:5;2Kgs 10:33;Jer 48:19;1Chr 5:8
 b-atroth-shophan|Num 32:35
 b-jogbehah|Num 32:35;Judg 8:11
 b-beth-haram|Num 32:36;Josh 13:27
 b-beth-nimrah|Num 32:3;Num 32:36;Josh 13:27;Isa 15:6;Jer 48:34
 b-kiriathaim-1|Num 32:37;Josh 13:19;Jer 48:1;Jer 48:23;Ezek 25:9
-b-baal-meon|Num 32:3;Num 32:38;Josh 13:17;Jer 48:23;Ezek 25:9
-b-havvoth-jair|Num 32:41;Judg 10:4;1Kgs 4:13
-b-kenath|Num 32:42
+b-baal-meon|Num 32:3;Num 32:38;Josh 13:17;Jer 48:23;Ezek 25:9;1Chr 5:8
+b-havvoth-jair|Num 32:41;Judg 10:4;1Kgs 4:13;1Chr 2:23
+b-kenath|Num 32:42;1Chr 2:23
 b-dophkah|Num 33:12;Num 33:13
 b-alush|Num 33:13;Num 33:14
 b-rithmah|Num 33:18;Num 33:19
@@ -246,7 +314,7 @@ b-moseroth|Num 33:30;Num 33:31;Deut 10:6
 b-bene-jaakan|Num 33:31;Num 33:32;Deut 10:6
 b-hor-haggidgad|Num 33:32;Num 33:33;Deut 10:7
 b-jotbathah|Num 33:33;Num 33:34;Deut 10:7
-b-abronah|Num 33:34;Num 33:35
+b-abronah|Num 33:34;Num 33:35;Jdt 2:24
 b-zalmonah|Num 33:41;Num 33:42
 b-punon|Num 33:42;Num 33:43
 b-almon-diblathaim|Num 33:46;Num 33:47;Jer 48:22
@@ -254,7 +322,7 @@ b-beth-jeshimoth|Num 33:49;Josh 12:3;Josh 13:20;Ezek 25:9
 b-akrabbim|Num 34:4;Josh 15:3;Judg 1:36
 b-azmon|Num 34:4;Num 34:5;Josh 15:4
 b-hazar-addar|Num 34:4;Josh 15:3
-b-brook-of-egypt|Num 34:5;Josh 15:4;Josh 15:47;1Kgs 8:65;2Kgs 24:7;Isa 27:12
+b-brook-of-egypt|Num 34:5;Josh 15:4;Josh 15:47;1Kgs 8:65;2Kgs 24:7;Isa 27:12;2Chr 7:8;Jdt 1:9
 b-mount-hor-2|Num 34:7;Num 34:8
 b-zedad|Num 34:8;Ezek 47:15
 b-hazar-enan|Num 34:9;Num 34:10;Ezek 47:17;Ezek 48:1
@@ -266,40 +334,40 @@ b-arabah|Deut 1:1;Deut 2:8;Deut 3:17;Deut 4:49;Deut 11:30;Josh 8:14;Josh 11:2;Jo
 b-dizahab|Deut 1:1
 b-suph|Deut 1:1
 b-tophel|Deut 1:1
-b-ashtaroth|Gen 14:5;Deut 1:4;Josh 9:10;Josh 12:4;Josh 13:12;Josh 13:31;Josh 21:27
-b-lebanon|Deut 1:7;Deut 3:25;Deut 11:24;Josh 1:4;Josh 9:1;Josh 13:5;Josh 13:6;Judg 3:3;Judg 9:15;1Kgs 5:13;1Kgs 9:19;2Kgs 14:9;2Kgs 19:23;Isa 2:13;Isa 10:34;Isa 14:8;Isa 29:17;Isa 33:9;Isa 35:2;Isa 37:24;Isa 40:16;Isa 60:13;Jer 18:14;Jer 22:6;Jer 22:20;Jer 22:23;Ezek 17:3;Ezek 27:5;Ezek 31:3;Ezek 31:15;Ezek 31:16
-b-shephelah|Deut 1:7;Josh 9:1;Josh 11:16;Josh 12:8;Josh 15:33;Judg 1:9;1Kgs 10:27;Jer 17:26;Jer 32:44;Jer 33:13
+b-ashtaroth|Gen 14:5;Deut 1:4;Josh 9:10;Josh 12:4;Josh 13:12;Josh 13:31;Josh 21:27;1Chr 6:56;1Chr 11:44
+b-lebanon|Deut 1:7;Deut 3:25;Deut 11:24;Josh 1:4;Josh 9:1;Josh 13:5;Josh 13:6;Judg 3:3;Judg 9:15;1Kgs 5:13;1Kgs 9:19;2Kgs 14:9;2Kgs 19:23;Isa 2:13;Isa 10:34;Isa 14:8;Isa 29:17;Isa 33:9;Isa 35:2;Isa 37:24;Isa 40:16;Isa 60:13;Jer 18:14;Jer 22:6;Jer 22:20;Jer 22:23;Ezek 17:3;Ezek 27:5;Ezek 31:3;Ezek 31:15;Ezek 31:16;Hos 14:6;Hos 14:7;Nah 1:4;Hab 2:17;Zech 10:10;Zech 11:1;Ps 29:5;Ps 29:6;Ps 72:16;Ps 92:13;Ps 104:16;Song 3:9;Song 4:8;Song 4:11;Song 4:15;Song 5:15;Song 7:5;2Chr 2:7;2Chr 2:15;2Chr 8:6;2Chr 25:18;Ezra 3:7;Jdt 1:7;Sir 24:13;Sir 50:8;Sir 50:12
+b-shephelah|Deut 1:7;Josh 9:1;Josh 11:16;Josh 12:8;Josh 15:33;Judg 1:9;1Kgs 10:27;Jer 17:26;Jer 32:44;Jer 33:13;Obad 1:19;Zech 7:7;1Chr 27:28;2Chr 1:15;2Chr 9:27;2Chr 28:18;1Macc 12:38
 b-zered|Num 21:12;Deut 2:13;Deut 2:14
-b-kedemoth|Deut 2:26;Josh 13:18;Josh 21:37
+b-kedemoth|Deut 2:26;Josh 13:18;Josh 21:37;1Chr 6:64
 b-argob|Deut 3:4;Deut 3:13;Deut 3:14;1Kgs 4:13
-b-salecah|Deut 3:10;Josh 12:5;Josh 13:11
+b-salecah|Deut 3:10;Josh 12:5;Josh 13:11;1Chr 5:11
 b-beth-peor|Deut 3:29;Deut 4:46;Deut 34:6;Josh 13:20
-b-bezer|Deut 4:43;Josh 20:8;Josh 21:36;Jer 48:24
-b-golan|Deut 4:43;Josh 20:8;Josh 21:27
-b-ramoth-3|Deut 4:43;Josh 20:8;Josh 21:38;1Kgs 4:13;1Kgs 22:3;1Kgs 22:4;1Kgs 22:6;1Kgs 22:12;1Kgs 22:15;1Kgs 22:20;1Kgs 22:29;2Kgs 8:28;2Kgs 8:29;2Kgs 9:1;2Kgs 9:4;2Kgs 9:14
-b-mount-paran|Deut 33:2
+b-bezer|Deut 4:43;Josh 20:8;Josh 21:36;Jer 48:24;1Chr 6:63
+b-golan|Deut 4:43;Josh 20:8;Josh 21:27;1Chr 6:56
+b-ramoth-3|Deut 4:43;Josh 20:8;Josh 21:38;1Kgs 4:13;1Kgs 22:3;1Kgs 22:4;1Kgs 22:6;1Kgs 22:12;1Kgs 22:15;1Kgs 22:20;1Kgs 22:29;2Kgs 8:28;2Kgs 8:29;2Kgs 9:1;2Kgs 9:4;2Kgs 9:14;1Chr 6:65;2Chr 18:2;2Chr 18:3;2Chr 18:5;2Chr 18:11;2Chr 18:14;2Chr 18:19;2Chr 18:28;2Chr 22:5;2Chr 22:6
+b-mount-paran|Deut 33:2;Hab 3:3
 b-valley-of-jericho|Deut 34:3
 b-adam|Josh 3:16
-b-zarethan|Josh 3:16;Judg 7:22;1Kgs 4:12;1Kgs 7:46
+b-zarethan|Josh 3:16;Judg 7:22;1Kgs 4:12;1Kgs 7:46;2Chr 4:17
 b-gibeath-haaraloth|Josh 5:3
-b-beth-aven-1|Josh 7:2;Josh 18:12;1Sam 13:5;1Sam 14:23;Hos 4:15;Hos 5:8
+b-beth-aven-1|Josh 7:2;Josh 18:12;1Sam 13:5;1Sam 14:23;Hos 4:15;Hos 5:8;Hos 10:5;Hos 10:8
 b-shebarim|Josh 7:5
 b-valley-of-achor|Josh 7:24;Josh 7:26;Josh 15:7;Isa 65:10;Hos 2:17
-b-beeroth|Josh 9:17;Josh 18:25;2Sam 4:2;2Sam 4:3;2Sam 4:5;2Sam 23:37
-b-chephirah|Josh 9:17;Josh 18:26
+b-beeroth|Josh 9:17;Josh 18:25;2Sam 4:2;2Sam 4:3;2Sam 4:5;2Sam 23:37;1Chr 11:39;Ezra 2:25;Neh 7:29
+b-chephirah|Josh 9:17;Josh 18:26;Ezra 2:25;Neh 7:29
 b-eglon|Josh 10:3;Josh 10:5;Josh 10:23;Josh 10:34;Josh 10:36;Josh 10:37;Josh 12:12;Josh 15:39
-b-jarmuth-1|Josh 10:3;Josh 10:5;Josh 10:23;Josh 12:11;Josh 15:35
-b-azekah|Josh 10:10;Josh 10:11;Josh 15:35;1Sam 17:1;Jer 34:7
-b-beth-horon|Josh 10:10;Josh 10:11;Josh 16:3;Josh 16:5;Josh 18:13;Josh 18:14;Josh 21:22;1Sam 13:18;1Kgs 9:17
+b-jarmuth-1|Josh 10:3;Josh 10:5;Josh 10:23;Josh 12:11;Josh 15:35;Neh 11:29
+b-azekah|Josh 10:10;Josh 10:11;Josh 15:35;1Sam 17:1;Jer 34:7;2Chr 11:9;Neh 11:30
+b-beth-horon|Josh 10:10;Josh 10:11;Josh 16:3;Josh 16:5;Josh 18:13;Josh 18:14;Josh 21:22;1Sam 13:18;1Kgs 9:17;1Chr 6:53;1Chr 7:24;2Chr 8:5;2Chr 25:13;Jdt 4:4
 b-makkedah|Josh 10:10;Josh 10:16;Josh 10:21;Josh 10:28;Josh 10:29;Josh 12:16;Josh 15:41
 b-valley-of-aijalon|Josh 10:12
-b-libnah-1|Josh 10:29;Josh 10:31;Josh 10:32;Josh 10:39;Josh 12:15;Josh 15:42;Josh 21:13;2Kgs 8:22;2Kgs 19:8;2Kgs 23:31;2Kgs 24:18;Isa 37:8;Jer 52:1
-b-gezer|Josh 10:33;Josh 12:12;Josh 16:3;Josh 16:10;Josh 21:21;Judg 1:29;2Sam 5:25;1Kgs 9:15
-b-debir-1|Josh 10:38;Josh 10:39;Josh 11:21;Josh 12:13;Josh 15:15;Josh 15:16;Josh 15:49;Josh 21:15;Judg 1:11;Judg 1:12
+b-libnah-1|Josh 10:29;Josh 10:31;Josh 10:32;Josh 10:39;Josh 12:15;Josh 15:42;Josh 21:13;2Kgs 8:22;2Kgs 19:8;2Kgs 23:31;2Kgs 24:18;Isa 37:8;Jer 52:1;1Chr 6:42;2Chr 21:10
+b-gezer|Josh 10:33;Josh 12:12;Josh 16:3;Josh 16:10;Josh 21:21;Judg 1:29;2Sam 5:25;1Kgs 9:15;1Chr 6:52;1Chr 7:28;1Chr 14:16;1Chr 20:4;1Macc 4:15;1Macc 7:45;1Macc 9:52;1Macc 13:43;1Macc 13:53;1Macc 14:7;1Macc 14:34;1Macc 15:28;1Macc 15:35;1Macc 16:1;1Macc 16:19;1Macc 16:21;2Macc 10:32
+b-debir-1|Josh 10:38;Josh 10:39;Josh 11:21;Josh 12:13;Josh 15:15;Josh 15:16;Josh 15:49;Josh 21:15;Judg 1:11;Judg 1:12;1Chr 6:43
 b-goshen-2|Josh 10:41;Josh 11:16
 b-achshaph|Josh 11:1;Josh 12:20;Josh 19:25
 b-madon|Josh 11:1;Josh 12:19;Josh 19:35
-b-shimron|Josh 11:1;Josh 12:20;Josh 19:15
+b-shimron|Josh 11:1;Josh 12:20
 b-mizpah-2|Gen 31:47;Gen 31:48;Gen 31:49;Josh 11:3;Josh 13:26
 b-waters-of-merom|Josh 11:5;Josh 11:7
 b-misrephoth-maim|Josh 11:8;Josh 13:6
@@ -308,27 +376,27 @@ b-baal-gad|Josh 11:17;Josh 12:7;Josh 13:5
 b-mount-halak|Josh 11:17;Josh 12:7
 b-valley-of-lebanon|Josh 11:17;Josh 12:7
 b-anab|Josh 11:21;Josh 15:50
-b-geshur|2Sam 3:3;2Sam 13:37;2Sam 13:38;2Sam 14:23;2Sam 14:32;2Sam 15:8
-b-maacah|2Sam 10:6;2Sam 10:8;2Sam 23:34
-b-geder|Josh 12:13
+b-geshur|2Sam 3:3;2Sam 13:37;2Sam 13:38;2Sam 14:23;2Sam 14:32;2Sam 15:8;1Chr 2:23;1Chr 3:2
+b-maacah|2Sam 10:6;2Sam 10:8;2Sam 23:34;1Chr 19:6;1Chr 19:7
+b-geder|Josh 12:13;1Chr 2:51;1Chr 27:28
 b-hepher|Josh 12:17;1Kgs 4:10
 b-tappuah-1|Josh 12:17;Josh 16:8;Josh 17:8;2Kgs 15:16
-b-aphek-2|Josh 12:18;1Sam 4:1;1Sam 29:1
-b-lasharon|Josh 12:18;Isa 33:9;Isa 35:2;Isa 65:10
-b-taanach|Josh 12:21;Josh 17:11;Josh 21:25;Judg 1:27;Judg 5:19;1Kgs 4:12
-b-jokneam|Josh 12:22;Josh 19:11;Josh 21:34
-b-kedesh-1|Josh 12:22;Josh 19:37;Josh 20:7;Josh 21:32;Judg 4:6;Judg 4:9;Judg 4:10;Judg 4:11;2Kgs 15:29
-b-dor|Josh 11:2;Josh 12:23;Josh 17:11;Judg 1:27;1Kgs 4:11
-b-tirzah|Josh 12:24;1Kgs 14:17;1Kgs 15:21;1Kgs 15:33;1Kgs 16:6;1Kgs 16:8;1Kgs 16:9;1Kgs 16:15;1Kgs 16:17;1Kgs 16:23;2Kgs 15:14;2Kgs 15:16
+b-aphek-2|Josh 12:18;1Sam 4:1;1Sam 29:1;Acts 23:31
+b-lasharon|Josh 12:18;Isa 33:9;Isa 35:2;Isa 65:10;Song 2:1;1Chr 27:29;Acts 9:35
+b-taanach|Josh 12:21;Josh 17:11;Josh 21:25;Judg 1:27;Judg 5:19;1Kgs 4:12;1Chr 6:55;1Chr 7:29
+b-jokneam|Josh 12:22;Josh 19:11;Josh 21:34;1Chr 6:53
+b-kedesh-1|Josh 12:22;Josh 19:37;Josh 20:7;Josh 21:32;Judg 4:6;Judg 4:9;Judg 4:10;Judg 4:11;2Kgs 15:29;1Chr 6:61
+b-dor|Josh 11:2;Josh 12:23;Josh 17:11;Judg 1:27;1Kgs 4:11;1Chr 7:29;1Macc 15:11;1Macc 15:13;1Macc 15:25
+b-tirzah|Josh 12:24;1Kgs 14:17;1Kgs 15:21;1Kgs 15:33;1Kgs 16:6;1Kgs 16:8;1Kgs 16:9;1Kgs 16:15;1Kgs 16:17;1Kgs 16:23;2Kgs 15:14;2Kgs 15:16;Song 6:4
 b-shihor-1|Josh 13:3;Isa 23:3
 b-aphek-4|Josh 13:4
-b-mearah|Josh 13:4
+b-mearah|Josh 13:4?
 b-gebal-1|1Kgs 5:32;Ezek 27:9
-b-mephaath|Josh 13:18;Josh 21:37;Jer 48:21
+b-mephaath|Josh 13:18;Josh 21:37;Jer 48:21;1Chr 6:64
 b-zereth-shahar|Josh 13:19
 b-aroer-2|Josh 13:25;Judg 11:33
 b-betonim|Josh 13:26
-b-debir-3|Josh 13:26;2Sam 9:4;2Sam 9:5;2Sam 17:27
+b-debir-3|Josh 13:26;2Sam 9:4;2Sam 9:5;2Sam 17:27;Amos 6:13
 b-zaphon-1|Josh 13:27;Judg 12:1
 b-hezron|Josh 15:3
 b-karka|Josh 15:3
@@ -336,87 +404,87 @@ b-beth-arabah|Josh 15:6;Josh 15:61;Josh 18:18;Josh 18:22
 b-beth-hoglah|Josh 15:6;Josh 18:19;Josh 18:21
 b-adummim|Josh 15:7;Josh 18:17
 b-debir-2|Josh 15:7
-b-en-rogel|Josh 15:7;Josh 18:16;2Sam 17:17;1Kgs 1:9
+b-en-rogel|Josh 15:7;Josh 18:16;2Sam 17:17;1Kgs 1:9;Neh 2:13
 b-en-shemesh|Josh 15:7;Josh 18:17
-b-valley-of-rephaim|Josh 15:8;Josh 18:16;2Sam 5:18;2Sam 5:22;2Sam 23:13;Isa 17:5
+b-valley-of-rephaim|Josh 15:8;Josh 18:16;2Sam 5:18;2Sam 5:22;2Sam 23:13;Isa 17:5;1Chr 11:15;1Chr 14:9
 b-mount-ephron|Josh 15:9
 b-nephtoah|Josh 15:9;Josh 18:15
 b-chesalon|Josh 15:10
 b-mount-jearim|Josh 15:10
 b-mount-seir-2|Josh 15:10
-b-timnah-1|Josh 15:10;Josh 19:43;Judg 14:1;Judg 14:2;Judg 14:5
-b-jabneel-1|Josh 15:11
+b-timnah-1|Josh 15:10;Josh 19:43;Judg 14:1;Judg 14:2;Judg 14:5;2Chr 28:18
+b-jabneel-1|Josh 15:11;2Chr 26:6;Jdt 2:28;1Macc 4:15;1Macc 5:58;1Macc 10:69;1Macc 15:40;2Macc 12:8;2Macc 12:40
 b-mount-baalah|Josh 15:11
 b-shikkeron|Josh 15:11
 b-gulloth-mayim|Josh 15:19;Judg 1:15
 b-eder-2|Josh 15:21
 b-jagur|Josh 15:21
-b-kabzeel|Josh 15:21;2Sam 23:20
+b-kabzeel|Josh 15:21;2Sam 23:20;1Chr 11:22;Neh 11:25
 b-adadah|Josh 15:22
-b-dimonah|Josh 15:22
+b-dimonah|Josh 15:22;Neh 11:25
 b-kinah|Josh 15:22
 b-hazor-2|Josh 15:23
 b-ithnan|Josh 15:23
-b-bealoth-1|Josh 15:24;Josh 19:8;1Sam 30:27
+b-bealoth-1|Josh 15:24;Josh 19:8;1Sam 30:27;1Chr 4:33
 b-telem|Josh 15:24;1Sam 15:4
 b-ziph-2|Josh 15:24
 b-hazor-hadattah|Josh 15:25
 b-kerioth-hezron|Josh 15:25
 b-amam|Josh 15:26
-b-moladah|Josh 15:26;Josh 19:2
+b-moladah|Josh 15:26;Josh 19:2;1Chr 4:28;Neh 11:26
 b-shema|Josh 15:26
-b-beth-pelet|Josh 15:27
+b-beth-pelet|Josh 15:27;Neh 11:26
 b-hazar-gaddah|Josh 15:27
 b-heshmon|Josh 15:27
 b-biziothiah|Josh 15:28
-b-hazar-shual|Josh 15:28;Josh 19:3
-b-baalah-1|Josh 15:29;Josh 19:3
-b-ezem|Josh 15:29;Josh 19:3
+b-hazar-shual|Josh 15:28;Josh 19:3;1Chr 4:28;Neh 11:27
+b-baalah-1|Josh 15:29;Josh 19:3;1Chr 4:29
+b-ezem|Josh 15:29;Josh 19:3;1Chr 4:29
 b-iim|Josh 15:29
-b-chesil|Josh 15:30;Josh 19:4;1Sam 30:27
-b-eltolad|Josh 15:30;Josh 19:4
-b-madmannah|Josh 15:31;Josh 19:5
-b-sansannah|Josh 15:31;Josh 19:5
-b-lebaoth|Josh 15:32;Josh 19:6
-b-rimmon-2|Josh 15:32;Josh 19:7;Josh 21:16
-b-shilhim|Josh 15:32;Josh 19:6
+b-chesil|Josh 15:30;Josh 19:4;1Sam 30:27;1Chr 4:30
+b-eltolad|Josh 15:30;Josh 19:4;1Chr 4:29
+b-madmannah|Josh 15:31;Josh 19:5;1Chr 2:49;1Chr 4:31;Neh 11:28
+b-sansannah|Josh 15:31;Josh 19:5;1Chr 4:31
+b-lebaoth|Josh 15:32;Josh 19:6;1Chr 4:31
+b-rimmon-2|Josh 15:32;Josh 19:7;Josh 21:16;Zech 14:10;1Chr 4:32;Neh 11:29
+b-shilhim|Josh 15:32;Josh 19:6;1Chr 4:31
 b-ashnah-1|Josh 15:33
-b-eshtaol|Josh 15:33;Josh 19:41;Judg 13:25;Judg 16:31;Judg 18:2;Judg 18:8;Judg 18:11
-b-zorah|Josh 15:33;Josh 19:41;Judg 13:2;Judg 13:25;Judg 16:31;Judg 18:2;Judg 18:8;Judg 18:11
+b-eshtaol|Josh 15:33;Josh 19:41;Judg 13:25;Judg 16:31;Judg 18:2;Judg 18:8;Judg 18:11;1Chr 2:53
+b-zorah|Josh 15:33;Josh 19:41;Judg 13:2;Judg 13:25;Judg 16:31;Judg 18:2;Judg 18:8;Judg 18:11;2Chr 11:10;Neh 11:29
 b-en-gannim-1|Josh 15:34
 b-enam|Josh 15:34
 b-tappuah-2|Josh 15:34
-b-zanoah-1|Josh 15:34
-b-socoh-1|Josh 15:35;1Sam 17:1
+b-zanoah-1|Josh 15:34;Neh 3:13;Neh 11:30
+b-socoh-1|Josh 15:35;1Sam 17:1;2Chr 11:7;2Chr 28:18
 b-adithaim|Josh 15:36
-b-gederah-1|Josh 15:36;Josh 15:41
+b-gederah-1|Josh 15:36;Josh 15:41;1Chr 4:23;2Chr 28:18
 b-shaaraim-1|Josh 15:36
 b-hadashah|Josh 15:37
 b-migdal-gad|Josh 15:37
-b-zenan|Josh 15:37
+b-zenan|Josh 15:37;Mic 1:11
 b-dilean|Josh 15:38
 b-joktheel-1|Josh 15:38
 b-mizpeh-2|Josh 15:38
 b-bozkath|Josh 15:39;2Kgs 22:2
-b-cabbon|Josh 15:40
+b-cabbon|Josh 15:40;1Chr 2:49
 b-chitlish|Josh 15:40
 b-lahmam|Josh 15:40
 b-beth-dagon-1|Josh 15:41
 b-naamah-1|Josh 15:41
-b-ashan|Josh 15:42;Josh 19:7;1Sam 30:30
-b-ether-1|Josh 15:42;Josh 19:7;1Sam 30:30
+b-ashan|Josh 15:42;Josh 19:7;1Sam 30:30;1Chr 4:32;1Chr 6:44
+b-ether-1|Josh 15:42;Josh 19:7;1Sam 30:30;1Chr 4:32
 b-ashnah-2|Josh 15:43
 b-iphtah|Josh 15:43
 b-nezib|Josh 15:43
-b-achzib-1|Gen 38:5;Josh 15:44
-b-keilah|Josh 15:44;1Sam 23:1;1Sam 23:2;1Sam 23:3;1Sam 23:4;1Sam 23:5;1Sam 23:6;1Sam 23:7;1Sam 23:8;1Sam 23:10;1Sam 23:12;1Sam 23:13
-b-mareshah|Josh 15:44
-b-jattir|Josh 15:48;Josh 21:14;1Sam 30:27;2Sam 23:38
+b-achzib-1|Gen 38:5;Josh 15:44;Mic 1:14;1Chr 4:22
+b-keilah|Josh 15:44;1Sam 23:1;1Sam 23:2;1Sam 23:3;1Sam 23:4;1Sam 23:5;1Sam 23:6;1Sam 23:7;1Sam 23:8;1Sam 23:10;1Sam 23:12;1Sam 23:13;Neh 3:17;Neh 3:18
+b-mareshah|Josh 15:44;Mic 1:15;2Chr 11:8;2Chr 14:9;2Chr 20:37;1Macc 5:66;2Macc 12:35
+b-jattir|Josh 15:48;Josh 21:14;1Sam 30:27;2Sam 23:38;1Chr 6:42;1Chr 11:40
 b-shamir-1|Josh 15:48
 b-socoh-2|Josh 15:48
 b-dannah|Josh 15:49
 b-anim|Josh 15:50
-b-eshtemoa|Josh 15:50;Josh 21:14;1Sam 30:28
+b-eshtemoa|Josh 15:50;Josh 21:14;1Sam 30:28;1Chr 6:42
 b-giloh|Josh 15:51;2Sam 15:12;2Sam 23:34
 b-goshen-3|Josh 15:51
 b-holon-1|Josh 15:51;Josh 21:15
@@ -428,21 +496,21 @@ b-beth-tappuah|Josh 15:53
 b-janim|Josh 15:53
 b-humtah|Josh 15:54
 b-zior|Josh 15:54
-b-carmel-1|Josh 15:55;1Sam 15:12;1Sam 25:2;1Sam 25:5;1Sam 25:7;1Sam 25:40;1Sam 27:3;1Sam 30:5;1Sam 30:29;2Sam 2:2;2Sam 3:3;2Sam 23:35
+b-carmel-1|Josh 15:55;1Sam 15:12;1Sam 25:2;1Sam 25:5;1Sam 25:7;1Sam 25:40;1Sam 27:3;1Sam 30:5;1Sam 30:29;2Sam 2:2;2Sam 3:3;2Sam 23:35;1Chr 3:1;1Chr 11:37
 b-juttah|Josh 15:55;Josh 21:16
 b-maon|Josh 15:55;1Sam 23:24;1Sam 23:25;1Sam 25:2
-b-ziph-1|Josh 15:55;1Sam 23:14;1Sam 23:15;1Sam 23:19;1Sam 23:24;1Sam 26:1;1Sam 26:2
-b-jezreel-1|Josh 15:56;1Sam 25:43;1Sam 27:3;1Sam 30:5;2Sam 2:2;2Sam 3:2
-b-jokdeam|Josh 15:56?
+b-ziph-1|Josh 15:55;1Sam 23:14;1Sam 23:15;1Sam 23:19;1Sam 23:24;1Sam 26:1;1Sam 26:2;2Chr 11:8
+b-jezreel-1|Josh 15:56;1Sam 25:43;1Sam 27:3;1Sam 30:5;2Sam 2:2;2Sam 3:2;1Chr 3:1
+b-jokdeam|1Chr 2:44
 b-zanoah-2|Josh 15:56
-b-gibeah-2|Josh 15:57
+b-gibeah-2|Josh 15:57;2Chr 13:2
 b-timnah-2|Gen 38:12;Gen 38:13;Gen 38:14;Josh 15:57
-b-beth-zur|Josh 15:58
-b-gedor-1|Josh 15:58
+b-beth-zur|Josh 15:58;1Chr 2:45;2Chr 11:7;Neh 3:16;1Macc 4:29;1Macc 4:61;1Macc 6:7;1Macc 6:26;1Macc 6:31;1Macc 6:49;1Macc 6:50;1Macc 9:52;1Macc 10:14;1Macc 11:65;1Macc 14:7;1Macc 14:33;2Macc 11:5;2Macc 13:19;2Macc 13:22
+b-gedor-1|Josh 15:58;1Chr 4:4;1Chr 4:18;1Chr 12:8
 b-halhul|Josh 15:58
 b-beth-anoth|Josh 15:59
 b-eltekon|Josh 15:59
-b-maarath|Josh 15:59
+b-maarath|Josh 15:59;Mic 1:12
 b-rabbah-2|Josh 15:60
 b-middin|Josh 15:61
 b-secacah|Josh 15:61
@@ -457,13 +525,13 @@ b-taanath-shiloh|Josh 16:6
 b-naarah|Josh 16:7
 b-kanah-1|Josh 16:8;Josh 17:9
 b-en-tappuah|Josh 17:7;Josh 17:8
-b-en-dor|Josh 17:11;1Sam 28:7
+b-en-dor|Josh 17:11;1Sam 28:7;Ps 83:11
 b-ibleam|Josh 17:11;Josh 21:25;Judg 1:27;2Kgs 9:27;2Kgs 15:10
-b-valley-of-jezreel|Josh 17:16;Judg 6:33;Hos 1:5
+b-valley-of-jezreel|Josh 17:16;Judg 6:33;Hos 1:5;Jdt 1:8;Jdt 3:9;Jdt 4:6;Jdt 7:3
 b-geliloth|Josh 18:17
 b-emek-keziz|Josh 18:21
 b-zemaraim|Josh 18:22
-b-ophrah-1|Josh 18:23;1Sam 13:17
+b-ophrah-1|Josh 18:23;1Sam 13:17;2Chr 13:19
 b-parah|Josh 18:23
 b-chephar-ammoni|Josh 18:24
 b-ophni|Josh 18:24
@@ -480,7 +548,7 @@ b-japhia|Josh 19:12
 b-eth-kazin|Josh 19:13
 b-gath-hepher|2Kgs 14:25
 b-neah|Josh 19:13
-b-rimmon-3|Josh 19:13;Josh 21:35
+b-rimmon-3|Josh 19:13;Josh 21:35;1Chr 6:62
 b-hannathon|Josh 19:14
 b-valley-of-iphtahel|Josh 19:14;Josh 19:27
 b-bethlehem-2|Josh 19:15;Judg 12:8;Judg 12:10
@@ -493,17 +561,17 @@ b-shion|Josh 19:19
 b-ebez|Josh 19:20
 b-kishion|Josh 19:20;Josh 21:28
 b-beth-pazzez|Josh 19:21
-b-en-gannim-2|Josh 21:29
+b-en-gannim-2|Josh 21:29;1Chr 6:58
 b-en-haddah|Josh 19:21
 b-remeth|Josh 19:21;Josh 21:29
 b-beth-shemesh-2|Josh 19:22
 b-shahazumah|Josh 19:22
 b-beten|Josh 19:25
 b-hali|Josh 19:25
-b-helkath|Josh 19:25;Josh 21:31
+b-helkath|Josh 19:25;Josh 21:31;1Chr 6:60
 b-allammelech|Josh 19:26
 b-amad|Josh 19:26
-b-mishal|Josh 19:26;Josh 21:30
+b-mishal|Josh 19:26;Josh 21:30;1Chr 6:59
 b-shihor-libnath|Josh 19:26
 b-beth-dagon-2|Josh 19:27
 b-beth-emek|Josh 19:27
@@ -516,7 +584,7 @@ b-achzib-2|Josh 19:29;Judg 1:31
 b-hosah|Josh 19:29
 b-ramah-2|Josh 19:29
 b-aphek-1|Josh 19:30;Judg 1:31
-b-rehob-3|Josh 19:30;Josh 21:31;Judg 1:31
+b-rehob-3|Josh 19:30;Josh 21:31;Judg 1:31;1Chr 6:60
 b-adami-nekeb|Josh 19:33
 b-allon|Josh 19:33;Judg 4:11
 b-heleph|Josh 19:33
@@ -536,30 +604,30 @@ b-beth-shemesh-3|Josh 19:38;Judg 1:33
 b-horem|Josh 19:38
 b-migdal-el|Josh 19:38
 b-yiron|Josh 19:38
-b-aijalon-1|Josh 19:42;Josh 21:24;Judg 1:35;1Sam 14:31
+b-aijalon-1|Josh 19:42;Josh 21:24;Judg 1:35;1Sam 14:31;1Chr 6:54;1Chr 8:13;2Chr 11:10;2Chr 28:18
 b-ithlah|Josh 19:42
-b-shaalbim|Josh 19:42;Judg 1:35;2Sam 23:32;1Kgs 4:9
+b-shaalbim|Josh 19:42;Judg 1:35;2Sam 23:32;1Kgs 4:9;1Chr 11:33
 b-elon|Josh 19:43;1Kgs 4:9
-b-baalath-1|Josh 19:44;1Kgs 9:18
+b-baalath-1|Josh 19:44;1Kgs 9:18;2Chr 8:6
 b-eltekeh|Josh 19:44;Josh 21:23
 b-gibbethon|Josh 19:44;Josh 21:23;1Kgs 15:27;1Kgs 16:15;1Kgs 16:17
 b-bene-berak|Josh 19:45
-b-gath-rimmon-1|Josh 19:45;Josh 21:24
+b-gath-rimmon-1|Josh 19:45;Josh 21:24;1Chr 6:54
 b-jehud|Josh 19:45
 b-me-jarkon|Josh 19:46
 b-rakkon|Josh 19:46
 b-timnath-heres|Josh 19:50;Josh 24:30;Judg 2:9
-b-geba-1|Josh 18:24;Josh 21:17;Judg 20:33;1Sam 13:3;1Sam 13:16;1Sam 14:5;1Kgs 15:22;2Kgs 23:8;Isa 10:29
+b-geba-1|Josh 18:24;Josh 21:17;Judg 20:33;1Sam 13:3;1Sam 13:16;1Sam 14:5;1Kgs 15:22;2Kgs 23:8;Isa 10:29;Zech 14:10;1Chr 6:45;1Chr 8:6;2Chr 16:6;Ezra 2:26;Neh 7:30;Neh 11:31;Neh 12:29
 b-almon|Josh 21:18
-b-abdon|Josh 19:28;Josh 21:30
-b-kartan|Josh 21:32
+b-abdon|Josh 19:28;Josh 21:30;1Chr 6:59
+b-kartan|Josh 21:32;1Chr 6:61
 b-kartah|Josh 21:34
-b-gaash|Josh 24:30;Judg 2:9;2Sam 23:30
+b-gaash|Josh 24:30;Judg 2:9;2Sam 23:30;1Chr 11:32
 b-gibeah-3|Josh 24:33
 b-bezek-1|Judg 1:4;Judg 1:5;1Sam 11:8
 b-luz-2|Judg 1:26
 b-kitron|Josh 19:15;Judg 1:30
-b-acco|Josh 19:30;Judg 1:31
+b-acco|Josh 19:30;Judg 1:31;1Macc 5:15;1Macc 5:22;1Macc 5:55;1Macc 10:1;1Macc 10:39;1Macc 10:56;1Macc 10:57;1Macc 10:58;1Macc 10:60;1Macc 11:22;1Macc 11:24;1Macc 12:45;1Macc 12:48;1Macc 13:12;2Macc 13:24;2Macc 13:25;Acts 21:7
 b-ahlab|Josh 19:29;Judg 1:31
 b-bochim|Judg 2:1;Judg 2:5
 b-seirah|Judg 3:26
@@ -587,7 +655,7 @@ b-tob|Judg 11:3;Judg 11:5;2Sam 10:6;2Sam 10:8
 b-abel-keramim|Judg 11:33
 b-minnith|Judg 11:33;Ezek 27:17
 b-aijalon-2|Judg 12:12
-b-pirathon|Judg 12:13;Judg 12:15;2Sam 23:30
+b-pirathon|Judg 12:13;Judg 12:15;2Sam 23:30;1Chr 11:31;1Chr 27:14;1Macc 9:50
 b-mahaneh-dan-1|Judg 13:25;Judg 18:12
 b-etam-1|Judg 15:8;Judg 15:11
 b-lehi|Judg 15:9;Judg 15:14;Judg 15:17;Judg 15:19;2Sam 23:11
@@ -598,25 +666,25 @@ b-nohah|Judg 20:43?
 b-gidom|Judg 20:45?
 b-rimmon-1|Judg 20:45;Judg 20:47;Judg 21:13;Isa 10:27
 b-lebonah|Judg 21:19
-b-ramathaim-zophim|1Sam 1:1
+b-ramathaim-zophim|1Sam 1:1;1Macc 11:34
 b-ebenezer-1|1Sam 4:1;1Sam 5:1;1Sam 7:12
 b-beth-car|1Sam 7:11
 b-shalishah|1Sam 9:4
 b-zuph|1Sam 9:5
 b-zelzah|1Sam 10:2
 b-tabor-3|1Sam 10:3
-b-michmash|1Sam 13:2;1Sam 13:5;1Sam 13:11;1Sam 13:16;1Sam 13:23;1Sam 14:5;1Sam 14:31;Isa 10:28
+b-michmash|1Sam 13:2;1Sam 13:5;1Sam 13:11;1Sam 13:16;1Sam 13:23;1Sam 14:5;1Sam 14:31;Isa 10:28;Ezra 2:27;Neh 7:31;Neh 11:31;1Macc 9:73
 b-shual|1Sam 9:4;1Sam 13:17
 b-valley-of-zeboim|1Sam 13:18
 b-migron-1|1Sam 14:2;Isa 10:28
 b-bozez|1Sam 14:4
 b-seneh|1Sam 14:4
-b-zobah|1Sam 14:47;2Sam 8:3;2Sam 8:5;2Sam 8:12;2Sam 10:6;2Sam 10:8;2Sam 23:36;1Kgs 11:23
-b-ephes-dammim|1Sam 17:1;2Sam 23:9
+b-zobah|1Sam 14:47;2Sam 8:3;2Sam 8:5;2Sam 8:12;2Sam 10:6;2Sam 10:8;2Sam 23:36;1Kgs 11:23;Ps 60:2;1Chr 11:47;1Chr 18:3;1Chr 18:9;1Chr 19:6
+b-ephes-dammim|1Sam 17:1;2Sam 23:9;1Chr 11:13
 b-naioth|1Sam 19:18;1Sam 19:19;1Sam 19:22;1Sam 19:23;1Sam 20:1
 b-secu|1Sam 19:22
 b-ezel|1Sam 20:19?;1Sam 20:41?
-b-nob|1Sam 21:2;1Sam 22:9;1Sam 22:11;1Sam 22:19;Isa 10:32
+b-nob|1Sam 21:2;1Sam 22:9;1Sam 22:11;1Sam 22:19;Isa 10:32;Neh 11:32
 b-mizpeh-3|1Sam 22:3
 b-hereth|1Sam 22:5
 b-horesh|1Sam 23:15;1Sam 23:18;1Sam 23:19
@@ -625,47 +693,47 @@ b-rock-of-escape|1Sam 23:28?
 b-wildgoats-rocks|1Sam 24:3
 b-gallim|1Sam 25:44;Isa 10:30
 b-besor|1Sam 30:9;1Sam 30:10;1Sam 30:21
-b-aroer-3|1Sam 30:28
+b-aroer-3|1Sam 30:28;1Chr 11:44
 b-siphmoth|1Sam 30:28
 b-helkath-hazzurim|2Sam 2:16
 b-ammah|2Sam 2:24
 b-giah|2Sam 2:24
-b-bahurim|2Sam 3:16;2Sam 16:5;2Sam 17:18;2Sam 19:17;2Sam 23:31;1Kgs 2:8
+b-bahurim|2Sam 3:16;2Sam 16:5;2Sam 17:18;2Sam 19:17;2Sam 23:31;1Kgs 2:8;1Chr 11:33
 b-sirah|2Sam 3:26
-b-gittaim|2Sam 4:3
-b-millo|2Sam 5:9;1Kgs 9:15;1Kgs 9:24;1Kgs 11:27;2Kgs 12:21
-b-baal-perazim|2Sam 5:20;Isa 28:21
-b-perez-uzzah|2Sam 6:8
-b-berothai|2Sam 8:8;Ezek 47:16
-b-tibhath|2Sam 8:8
-b-hamath-1|2Sam 8:9;2Kgs 14:28;2Kgs 17:24;2Kgs 17:30;2Kgs 19:13;2Kgs 23:33;2Kgs 25:21;Isa 10:9;Isa 11:11;Isa 36:19;Isa 37:13;Jer 39:5;Jer 49:23;Jer 52:9;Jer 52:27;Ezek 47:16;Ezek 47:17;Ezek 48:1
-b-valley-of-salt|2Sam 8:13;2Kgs 14:7
+b-gittaim|2Sam 4:3;Neh 11:33
+b-millo|2Sam 5:9;1Kgs 9:15;1Kgs 9:24;1Kgs 11:27;2Kgs 12:21;1Chr 11:8;2Chr 32:5
+b-baal-perazim|2Sam 5:20;Isa 28:21;1Chr 14:11
+b-perez-uzzah|2Sam 6:8;1Chr 13:11
+b-berothai|2Sam 8:8;Ezek 47:16;1Chr 18:8
+b-tibhath|2Sam 8:8;1Chr 18:8
+b-hamath-1|2Sam 8:9;2Kgs 14:28;2Kgs 17:24;2Kgs 17:30;2Kgs 19:13;2Kgs 23:33;2Kgs 25:21;Isa 10:9;Isa 11:11;Isa 36:19;Isa 37:13;Jer 39:5;Jer 49:23;Jer 52:9;Jer 52:27;Ezek 47:16;Ezek 47:17;Ezek 48:1;Amos 6:2;Zech 9:2;1Chr 18:9;2Chr 8:3;2Chr 8:4;1Macc 12:25
+b-valley-of-salt|2Sam 8:13;2Kgs 14:7;Ps 60:2;1Chr 18:12;2Chr 25:11
 b-helam|2Sam 10:16;2Sam 10:17
 b-baal-hazor|2Sam 13:23
 b-rogelim|2Sam 17:27;2Sam 19:32
 b-ephraim-3|2Sam 18:6
-b-abel-beth-maacah|2Sam 20:14;2Sam 20:15;2Sam 20:18;1Kgs 15:20;2Kgs 15:29
+b-abel-beth-maacah|2Sam 20:14;2Sam 20:15;2Sam 20:18;1Kgs 15:20;2Kgs 15:29;2Chr 16:4
 b-gob|2Sam 21:18;2Sam 21:19
-b-hushah|2Sam 23:27
-b-harod-2|2Sam 23:25
-b-netophah|2Sam 23:28;2Sam 23:29
+b-hushah|2Sam 23:27;1Chr 4:4;1Chr 11:29;1Chr 27:11
+b-harod-2|2Sam 23:25;1Chr 11:27
+b-netophah|2Sam 23:28;2Sam 23:29;1Chr 11:30;1Chr 27:13;1Chr 27:15;Ezra 2:22;Neh 7:26
 b-kadesh-2|2Sam 24:6?
 b-serpents-stone|1Kgs 1:9
 b-makaz|1Kgs 4:9
 b-arubboth|1Kgs 4:10
 b-socoh-3|1Kgs 4:10
-b-jokmeam-1|Josh 21:22;1Kgs 4:12
+b-jokmeam-1|Josh 21:22;1Kgs 4:12;1Chr 6:53
 b-bealoth-2|1Kgs 4:16
 b-tiphsah-1|1Kgs 5:4
-b-house-of-the-forest-of-lebanon|1Kgs 7:2;1Kgs 10:17;1Kgs 10:21
+b-house-of-the-forest-of-lebanon|1Kgs 7:2;1Kgs 10:17;1Kgs 10:21;2Chr 9:16;2Chr 9:20
 b-hall-of-pillars|1Kgs 7:6
 b-hall-of-judgment|1Kgs 7:7
 b-cabul-2|1Kgs 9:13
-b-ophir|1Kgs 9:28;1Kgs 10:11;1Kgs 22:49;Isa 13:12;Jer 10:9
-b-arabia-1|1Kgs 10:15;Jer 25:24;Ezek 27:21
-b-kue|1Kgs 10:28
+b-ophir|1Kgs 9:28;1Kgs 10:11;1Kgs 22:49;Isa 13:12;Jer 10:9;Ps 45:10;Job 22:24;Job 28:16;Dan 10:5;1Chr 29:4;2Chr 8:18;2Chr 9:10;Tob 13:17;Sir 7:18
+b-arabia-1|1Kgs 10:15;Jer 25:24;Ezek 27:21;2Chr 9:14;Jdt 2:25;1Macc 11:16;Gal 1:17;Gal 4:25
+b-kue|1Kgs 10:28;2Chr 1:16;Acts 6:9;Acts 15:23;Acts 15:41;Acts 21:39;Acts 22:3;Acts 23:34;Acts 27:5;Gal 1:21
 b-zeredah-1|1Kgs 11:26
-b-ijon|1Kgs 15:20;2Kgs 15:29
+b-ijon|1Kgs 15:20;2Kgs 15:29;2Chr 16:4
 b-cherith|1Kgs 17:3;1Kgs 17:5
 b-aphek-3|1Kgs 20:26;1Kgs 20:30;2Kgs 13:17
 b-gilgal-2|2Kgs 2:1;2Kgs 4:38
@@ -677,15 +745,15 @@ b-zair|2Kgs 8:21
 b-beth-haggan|2Kgs 9:27
 b-gur|2Kgs 9:27
 b-beth-eked|2Kgs 10:12;2Kgs 10:14
-b-sur|2Kgs 11:6?
-b-sela-2|Judg 1:36;2Kgs 14:7;Isa 16:1;Isa 42:11
-b-corner-gate|2Kgs 14:13;Jer 31:38
-b-ephraim-gate|2Kgs 14:13
+b-sur|2Chr 23:5
+b-sela-2|Judg 1:36;2Kgs 14:7;Isa 16:1;Isa 42:11;2Chr 25:12
+b-corner-gate|2Kgs 14:13;Jer 31:38;2Chr 25:23;2Chr 26:9
+b-ephraim-gate|2Kgs 14:13;2Chr 25:23;Neh 8:16;Neh 12:39
 b-janoah-2|2Kgs 15:29
-b-kir-1|2Kgs 16:9;Isa 22:6
-b-gozan|2Kgs 17:6;2Kgs 18:11;2Kgs 19:12;Isa 37:12
-b-habor|2Kgs 17:6;2Kgs 18:11
-b-halah|2Kgs 17:6;2Kgs 18:11
+b-kir-1|2Kgs 16:9;Isa 22:6;Amos 1:5;Amos 9:7
+b-gozan|2Kgs 17:6;2Kgs 18:11;2Kgs 19:12;Isa 37:12;1Chr 5:26
+b-habor|2Kgs 17:6;2Kgs 18:11;1Chr 5:26
+b-halah|2Kgs 17:6;2Kgs 18:11;1Chr 5:26
 b-cuth|2Kgs 17:24;2Kgs 17:30
 b-sepharvaim|2Kgs 17:24;2Kgs 17:31;2Kgs 18:34;2Kgs 19:13;Isa 36:19;Isa 37:13
 b-upper-pool|2Kgs 18:17?;Isa 7:3?;Isa 36:2?
@@ -693,27 +761,109 @@ b-washers-field|2Kgs 18:17;Isa 7:3;Isa 36:2
 b-arpad|2Kgs 19:13;Isa 10:9;Isa 36:19;Isa 37:13;Jer 49:23
 b-hena|2Kgs 18:34;2Kgs 19:13;Isa 37:13
 b-ivvah|2Kgs 17:24;2Kgs 18:34;2Kgs 19:13;Isa 37:13
-b-eden-2|2Kgs 19:12;Isa 37:12;Ezek 27:23
+b-eden-2|2Kgs 19:12;Isa 37:12;Ezek 27:23;Amos 1:5
 b-rezeph|2Kgs 19:12;Isa 37:12
 b-telassar|2Kgs 19:12;Isa 37:12
 b-uzza|2Kgs 21:18;2Kgs 21:26
 b-jotbah|2Kgs 21:19
-b-second-quarter|2Kgs 22:14?
+b-second-quarter|2Kgs 22:14?;Zeph 1:10?;2Chr 34:22?;Neh 11:9?
 b-riblah-1|2Kgs 23:33;2Kgs 25:6;2Kgs 25:20;2Kgs 25:21;Jer 39:5;Jer 39:6;Jer 52:9;Jer 52:10;Jer 52:26;Jer 52:27;Ezek 6:14
 b-rumah|2Kgs 23:36
-b-east-gate|Ezek 11:1?
-b-jeshanah|1Sam 7:12
-b-horse-gate|Jer 31:40
-b-carchemish|Isa 10:9;Jer 46:2
-b-media|Jer 25:25;Jer 51:11;Jer 51:28
-b-tower-of-hananel|Jer 31:38
-b-beth-haccherem|Jer 6:1
-b-uz|Jer 25:20
-b-tema|Isa 21:14;Jer 25:23
-b-zaphon-2|Isa 14:13?
-b-kedar|Isa 21:16;Isa 21:17;Isa 42:11;Isa 60:7;Jer 2:10;Jer 49:28;Ezek 27:21
-b-meshech|Isa 66:19;Ezek 27:13;Ezek 32:26;Ezek 38:2;Ezek 38:3;Ezek 39:1
-b-calneh-2|Isa 10:9;Ezek 27:23
+b-gibea|1Chr 2:49
+b-atroth-beth-joab|1Chr 2:54
+b-hammath-2|1Chr 2:55
+b-jabez|1Chr 2:55
+b-ir-nahash|1Chr 4:12
+b-recah|1Chr 4:12
+b-ge-harashim|1Chr 4:14;Neh 11:35
+b-beth-ashbea|1Chr 4:21
+b-lehem|1Chr 4:22?
+b-netaim|1Chr 4:23
+b-sharon-2|1Chr 5:16
+b-hara|1Chr 5:26?
+b-alemeth|1Chr 6:45
+b-ramoth-1|1Chr 6:65
+b-uzzen-sheerah|1Chr 7:24
+b-naaran|1Chr 7:28
+b-manahath|1Chr 8:6
+b-ono|1Chr 8:12;Ezra 2:33;Neh 6:2;Neh 7:37;Neh 11:35
+b-gederah-2|1Chr 12:5
+b-east-gate|Neh 3:29
+b-north-gate|1Chr 26:14?
+b-south-gate|1Chr 26:15?
+b-shallecheth|1Chr 26:16
+b-parbar|1Chr 26:18
+b-meronoth|1Chr 27:30;Neh 3:7
+b-parvaim|2Chr 3:6
+b-tadmor|2Chr 8:4
+b-etam-3|1Chr 4:32;2Chr 11:6
+b-adoraim|2Chr 11:9;1Macc 13:20
+b-mount-zemaraim|2Chr 13:4
+b-jeshanah|1Sam 7:12;2Chr 13:19
+b-valley-of-zephathah|2Chr 14:9
+b-jeruel|2Chr 20:16
+b-ziz|2Chr 20:16
+b-valley-of-beracah|2Chr 20:26
+b-horse-gate|Jer 31:40;2Chr 23:15;Neh 3:28
+b-gurbaal|2Chr 26:7
+b-angle|2Chr 26:9;Neh 3:19;Neh 3:20;Neh 3:24;Neh 3:25
+b-valley-gate|2Chr 26:9;Neh 2:13;Neh 2:15;Neh 3:13
+b-ophel|2Chr 27:3;2Chr 33:14;Neh 3:27;Neh 11:21
+b-gimzo|2Chr 28:18
+b-east-square|2Chr 29:4?
+b-fish-gate|Neh 12:39
+b-carchemish|Isa 10:9;Jer 46:2;2Chr 35:20
+b-azmaveth|Ezra 2:24;Neh 7:28;Neh 12:29
+b-nebo-2|Ezra 2:29;Ezra 10:43;Neh 7:33
+b-magbish|Ezra 2:30
+b-harim|Ezra 2:32;Ezra 2:39;Ezra 10:31;Neh 3:11;Neh 7:35;Neh 7:42;Neh 10:28
+b-hadid|Ezra 2:33;Neh 7:37;Neh 11:34;1Macc 12:38;1Macc 13:13
+b-senaah|Ezra 2:35;Neh 7:38
+b-addon|Ezra 2:59;Neh 7:61
+b-cherub|Ezra 2:59;Neh 7:61
+b-immer|Ezra 2:59;Neh 7:61
+b-tel-harsha|Ezra 2:59;Neh 7:61
+b-tel-melah|Ezra 2:59;Neh 7:61
+b-beyond-the-river|Ezra 6:6;Ezra 6:8;Ezra 6:13
+b-ecbatana|Ezra 6:2;Jdt 1:1;Jdt 1:2;Jdt 1:14;Tob 3:7;Tob 5:6;Tob 6:10;Tob 7:1;Tob 14:12;Tob 14:13;2Macc 9:3
+b-media|Jer 25:25;Jer 51:11;Jer 51:28;Esth 1:14;Esth 1:18;Esth 10:2;Tob 1:14;Tob 1:15;Tob 3:7;Tob 4:1;Tob 4:20;Tob 5:2;Tob 5:4;Tob 5:5;Tob 5:6;Tob 5:10;Tob 6:6;Tob 6:10;Tob 9:5;Tob 14:4;Tob 14:12;Tob 14:13;Tob 14:15;1Macc 6:56;1Macc 8:8;1Macc 14:1;1Macc 14:2
+b-ahava|Ezra 8:15;Ezra 8:21;Ezra 8:31
+b-casiphia|Ezra 8:17
+b-dung-gate|Neh 2:13;Neh 3:13;Neh 3:14;Neh 12:31
+b-fountain-gate|Neh 2:14;Neh 3:15;Neh 12:37
+b-sheep-gate|Neh 3:1;Neh 3:32;Neh 12:39;John 5:2
+b-tower-of-hananel|Jer 31:38;Zech 14:10;Neh 3:1;Neh 12:39
+b-tower-of-the-hundred|Neh 3:1;Neh 12:39
+b-gate-of-yeshanah|Neh 3:6?;Neh 12:39?
+b-broad-wall|Neh 3:8;Neh 12:38
+b-tower-of-the-ovens|Neh 3:11;Neh 12:38
+b-beth-haccherem|Jer 6:1;Neh 3:14
+b-water-gate|Neh 3:26;Neh 8:1;Neh 8:3;Neh 8:16;Neh 12:37
+b-muster-gate|Neh 3:31
+b-hakkephirim|Neh 6:2
+b-jeshua|Neh 11:26
+b-hazor-4|Neh 11:33
+b-neballat|Neh 11:34
+b-zeboim|Neh 11:34
+b-gate-of-the-guard|Neh 12:39?
+b-india|Esth 1:1;Esth 8:9;EsG 3:1;EsG 8:2;1Macc 8:8
+b-uz|Jer 25:20;Job 1:1;Lam 4:21
+b-naamah-2|Job 2:11;Job 11:1;Job 20:1;Job 42:9
+b-tema|Isa 21:14;Jer 25:23;Job 6:19
+b-zaphon-2|Isa 14:13?;Ps 48:2?;Job 26:7?
+b-mount-mizar|Ps 42:7
+b-aram-naharaim|Ps 60:2
+b-valley-of-succoth|Ps 60:8;Ps 108:8
+b-zalmon|Ps 68:14?
+b-gebal-2|Ps 83:8
+b-valley-of-baca|Ps 84:6?
+b-kedar|Isa 21:16;Isa 21:17;Isa 42:11;Isa 60:7;Jer 2:10;Jer 49:28;Ezek 27:21;Ps 120:5;Song 1:5
+b-meshech|Isa 66:19;Ezek 27:13;Ezek 32:26;Ezek 38:2;Ezek 38:3;Ezek 39:1;Ps 120:5
+b-bether-1|Song 2:17
+b-amana|Song 4:8
+b-bath-rabbim|Song 7:4?
+b-baal-hamon|Song 8:11
+b-calneh-2|Isa 10:9;Ezek 27:23;Amos 6:2
 b-laishah|Isa 10:30
 b-gebim|Isa 10:31
 b-madmenah|Isa 10:31
@@ -731,31 +881,31 @@ b-hanes|Isa 30:4
 b-way-of-holiness|Isa 35:8
 b-syene|Isa 49:12;Ezek 29:10;Ezek 30:6
 b-javan|Isa 66:19;Ezek 27:13
-b-lud-1|Isa 66:19;Ezek 27:10;Ezek 30:5
+b-lud-1|Isa 66:19;Ezek 27:10;Ezek 30:5;Jdt 2:23;1Macc 8:8
 b-tubal|Isa 66:19;Ezek 27:13;Ezek 38:2;Ezek 38:3;Ezek 39:1
-b-tahpanhes|Jer 2:16;Jer 43:7;Jer 43:8;Jer 43:9;Jer 44:1;Jer 46:14;Ezek 30:18
+b-tahpanhes|Jer 2:16;Jer 43:7;Jer 43:8;Jer 43:9;Jer 44:1;Jer 46:14;Ezek 30:18;Jdt 1:9
 b-mount-ephraim|Jer 4:15;Jer 31:6;Jer 50:19
 b-peoples-gate|Jer 17:19
 b-potsherd-gate|Jer 19:2
-b-benjamin-gate|Jer 20:2;Jer 37:13;Jer 38:7
+b-benjamin-gate|Jer 20:2;Jer 37:13;Jer 38:7;Zech 14:10
 b-buz|Jer 25:23
 b-zimri|Jer 25:25
 b-new-gate|Jer 26:10;Jer 36:10
-b-moresheth-gath|Jer 26:18
+b-moresheth-gath|Jer 26:18;Mic 1:1;Mic 1:14
 b-nehelam|Jer 29:24;Jer 29:31;Jer 29:32
 b-gareb|Jer 31:39
 b-goah|Jer 31:39
 b-middle-gate|Jer 39:3
 b-geruth-chimham|Jer 41:17
 b-migdol-2|Jer 44:1;Jer 46:14;Ezek 29:10;Ezek 30:6
-b-thebes|Jer 46:25;Ezek 30:14;Ezek 30:15;Ezek 30:16
+b-thebes|Jer 46:25;Ezek 30:14;Ezek 30:15;Ezek 30:16;Nah 3:8
 b-misgab|Jer 48:1?
 b-madmen|Jer 48:2
 b-holon-2|Jer 48:21
 b-beth-gamul|Jer 48:23
-b-kerioth|Jer 48:24
+b-kerioth|Jer 48:24;Amos 2:2
 b-ai-2|Jer 49:3
-b-teman|Jer 49:7;Jer 49:20;Ezek 25:13
+b-teman|Jer 49:7;Jer 49:20;Ezek 25:13;Amos 1:12;Obad 1:9;Hab 3:3;Bar 3:22;Bar 3:23
 b-hazor-5|Jer 49:28;Jer 49:30;Jer 49:33
 b-pekod|Jer 50:21;Ezek 23:23
 b-ashkenaz|Jer 51:27
@@ -774,9 +924,9 @@ b-sahar|Ezek 27:18
 b-uzal|Ezek 27:19
 b-raamah|Ezek 27:22
 b-chilmad|Ezek 27:23
-b-libya|Isa 66:19;Jer 46:9;Ezek 27:10;Ezek 30:5;Ezek 38:5
+b-libya|Isa 66:19;Jer 46:9;Ezek 27:10;Ezek 30:5;Ezek 38:5;Nah 3:9;Jdt 2:23;Acts 2:10
 b-pi-beseth|Ezek 30:17
-b-magog|Ezek 38:2;Ezek 39:6
+b-magog|Ezek 38:2;Ezek 39:6;Rev 20:8
 b-gomer|Ezek 38:6
 b-valley-of-hamon-gog|Ezek 39:11;Ezek 39:15
 b-hamonah|Ezek 39:16
@@ -784,3 +934,142 @@ b-eneglaim|Ezek 47:10
 b-hethlon|Ezek 47:15;Ezek 48:1
 b-hauran|Ezek 47:16;Ezek 47:18
 b-sibraim|Ezek 47:16
+b-dura|Dan 3:1
+b-ulai|Dan 8:2;Dan 8:16
+b-greece|1Macc 1:1;1Macc 8:9;Acts 20:2
+b-beth-arbel|Hos 10:14
+b-valley-of-jehoshaphat|Joel 3:2?;Joel 3:12?;Joel 3:14?
+b-valley-of-shittim|Joel 3:18?
+b-valley-of-aven|Amos 1:5
+b-karnaim|Amos 6:13;1Macc 5:26;1Macc 5:43;1Macc 5:44;2Macc 12:21;2Macc 12:26
+b-brook-of-the-arabah|Amos 6:14
+b-beth-le-aphrah|Mic 1:10
+b-beth-ezel|Mic 1:11
+b-shaphir|Mic 1:11
+b-elkosh|Nah 1:1
+b-mortar|Zeph 1:11
+b-hadrach|Zech 9:1
+b-hadad-rimmon|Zech 12:11
+b-azal|Zech 14:5?
+b-cappadocia|Acts 2:9;1Pet 1:1
+b-pontus|Acts 2:9;Acts 18:2;1Pet 1:1
+b-pamphylia|1Macc 15:23;Acts 2:10;Acts 13:13;Acts 14:24;Acts 15:38;Acts 27:5
+b-phrygia|Acts 2:10;Acts 16:6;Acts 18:23
+b-beautiful-gate|Acts 3:2;Acts 3:10
+b-nicopolis|Titus 3:12
+b-dalmatia|2Tim 4:10
+b-hierapolis|Col 4:13
+b-alexandria|Acts 6:9;Acts 18:24
+b-straight-street|Acts 9:11
+b-solomons-portico|John 10:23;Acts 3:11;Acts 5:12
+b-seleucia|1Macc 11:8;Acts 13:4
+b-pisidia|Acts 13:14;Acts 14:24
+b-lycaonia|Acts 14:6
+b-attalia|Acts 14:25
+b-illyricum|Rom 15:19
+b-spain|1Macc 8:3;Rom 15:24;Rom 15:28
+b-bithynia|Acts 16:7;1Pet 1:1
+b-mysia|2Macc 5:24;Acts 16:7;Acts 16:8
+b-neapolis|Acts 16:11
+b-samothrace|Acts 16:11
+b-amphipolis|Acts 17:1
+b-apollonia|Acts 17:1
+b-areopagus|Acts 17:19;Acts 17:22
+b-italy|Acts 18:2;Acts 27:1;Acts 27:6;Heb 13:24
+b-achaia|Acts 18:12;Acts 18:27;Acts 19:21;Rom 15:26;1Cor 16:15;2Cor 1:1;2Cor 9:2;2Cor 11:10;1Thess 1:7;1Thess 1:8
+b-cenchreae|Acts 18:18;Rom 16:1
+b-assos|Acts 20:13;Acts 20:14
+b-mitylene|Acts 20:14
+b-chios|Acts 20:15
+b-samos|1Macc 15:23;Acts 20:15
+b-trogyllium|Acts 20:15
+b-cos|1Macc 15:23;Acts 21:1
+b-patara|Acts 21:1
+b-adramyttium|Acts 27:2
+b-lycia|1Macc 15:23;Acts 27:5
+b-myra|Acts 27:5
+b-cnidus|1Macc 15:23;Acts 27:7
+b-salmone|Acts 27:7
+b-fair-havens|Acts 27:8
+b-lasea|Acts 27:8
+b-phoenix|Acts 27:12
+b-cauda|Acts 27:16
+b-syrtis|Acts 27:17
+b-adriatic-sea|Acts 27:27
+b-rhegium|Acts 28:13
+b-forum-of-appius|Acts 28:15
+b-three-taverns|Acts 28:15
+o-modin|1Macc 2:1;1Macc 2:15;1Macc 2:23;1Macc 2:70;1Macc 9:19;1Macc 13:25;1Macc 13:30;1Macc 16:4;2Macc 13:14
+o-adasa|1Macc 7:40;1Macc 7:45
+o-acrabatena|1Macc 5:3
+o-alema|1Macc 5:26;1Macc 5:35
+o-arados|1Macc 15:23
+o-arbata|1Macc 5:23
+o-arbela|1Macc 9:2
+o-mesalot|1Macc 9:2
+o-asfar|1Macc 9:33
+o-bascama|1Macc 13:23
+o-bean|1Macc 5:4
+o-berzet|1Macc 9:4
+o-elasa|1Macc 9:5
+o-betbasi|1Macc 9:62;1Macc 9:64
+o-betzacaria|1Macc 6:32;1Macc 6:33
+o-betzet|1Macc 7:19
+o-bosora|1Macc 5:26;1Macc 5:28
+o-bosor2|1Macc 5:26;1Macc 5:36
+o-casfo|1Macc 5:26;1Macc 5:36;2Macc 12:13
+o-maqued|1Macc 5:26;1Macc 5:36
+o-datema|1Macc 5:9
+o-rafon|1Macc 5:37
+o-efrongalaad|1Macc 5:46;2Macc 12:27
+o-jaraca|2Macc 12:17
+o-cafarsalama|1Macc 7:31
+o-cafenata|1Macc 12:37
+o-asaramel|1Macc 14:27
+o-doc|1Macc 16:15
+o-eleutero|1Macc 11:7;1Macc 12:30
+o-escaleratiro|1Macc 11:59
+o-ortosia|1Macc 15:37
+o-tripoli|2Macc 14:1
+o-celesiria|1Macc 10:69;2Macc 3:5;2Macc 3:8;2Macc 4:4;2Macc 8:8;2Macc 10:11
+o-antilibano|Jdt 1:7
+o-dafne|2Macc 4:33
+o-malos|2Macc 4:30
+o-nabata|1Macc 9:37
+o-desau|2Macc 14:16
+o-persepolis|2Macc 9:2
+o-esparta|1Macc 12:6;1Macc 14:16;1Macc 15:23;2Macc 5:9
+o-delos|1Macc 15:23
+o-mindos|1Macc 15:23
+o-sicion|1Macc 15:23
+o-caria|1Macc 15:23
+o-halicarnaso|1Macc 15:23
+o-faselida|1Macc 15:23
+o-side|1Macc 15:23
+o-gortina|1Macc 15:23
+o-sampsamo|1Macc 15:23
+o-betulia|Jdt 4:6;Jdt 6:10;Jdt 6:11;Jdt 6:14;Jdt 7:1;Jdt 7:3;Jdt 7:6;Jdt 7:13;Jdt 7:20;Jdt 8:3;Jdt 8:11;Jdt 10:6;Jdt 11:9;Jdt 12:7;Jdt 13:10;Jdt 15:3;Jdt 15:6;Jdt 16:21;Jdt 16:23
+o-betomestaim|Jdt 4:6;Jdt 15:4
+o-belmain|Jdt 4:4;Jdt 7:3;Jdt 8:3
+o-ciamon|Jdt 7:3
+o-egrebel|Jdt 7:18
+o-cus2|Jdt 7:18
+o-mocmur|Jdt 7:18
+o-cona|Jdt 4:4
+o-joba|Jdt 4:4;Jdt 15:4;Jdt 15:5
+o-esora|Jdt 4:4
+o-bebai|Jdt 15:4
+o-cola|Jdt 15:4
+o-betane|Jdt 1:9
+o-jelus|Jdt 1:9
+o-jeleon|Jdt 2:23
+o-sur2|Jdt 2:28
+o-bectilet|Jdt 2:21
+o-hidaspes|Jdt 1:6
+o-ragues|Jdt 1:5;Jdt 1:15;Tob 4:1;Tob 4:20;Tob 5:6;Tob 6:13;Tob 9:2;Tob 9:5
+o-caserin|Tob 11:1
+o-tisbe2|Tob 1:2
+o-sefet|Tob 1:2
+o-tamnata|1Macc 9:50
+o-tefon|1Macc 9:50
+o-oquina|Jdt 2:28
