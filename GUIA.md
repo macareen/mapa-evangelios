@@ -38,7 +38,7 @@ Si no te sale, no importa: podés entrar siempre desde el enlace.
 También podés escribir una persona o algo que pasó, por ejemplo *Moisés* o *dónde nació Jesús*. No importa si te falta un acento.
 ⭐ *Guardar:* cuando un lugar te gusta, tocá *Guardar*. Después lo encontrás en *Mis lugares*.
 🗺️ *Entonces / Hoy:* cambia entre el mapa de la época de Jesús y el de ahora.
-➕➖ Para ver más de cerca o más de lejos.
+➕➖ Para ver más de cerca o más de lejos. El botón de las cuatro esquinas agranda el mapa a toda la pantalla; tocalo de nuevo para volver.
 🔠 *Tamaño de la letra:* está abajo de todo en la primera pantalla. Podés elegir Normal, Grande o Muy grande.
 ⬅️ La flechita de arriba te lleva para atrás.
 

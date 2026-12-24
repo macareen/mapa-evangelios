@@ -123,7 +123,7 @@ function pintar() {
     fin.push(s + `<text x="${(p[0] + an / 2).toFixed(1)}" y="${p[1].toFixed(1)}" text-anchor="${o.zona || p === arriba || p === abajo ? 'middle' : p[0] < a ? 'end" dx="' + (an / 2).toFixed(1) : 'start" dx="' + (-an / 2).toFixed(1)}" font-size="${z}" font-weight="${o.w}" ${o.zona ? 'font-style="italic" ' : ''}fill="${o.c}" stroke="${o.halo || halo}" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">${esc(t)}</text>`);
   };
   // Reserve the corners taken by the buttons so labels do not hide under them.
-  for (const id of ['#volver', '#epoca', '#zoom']) { const e = $(id); if (e.offsetWidth) usados.push([e.offsetLeft, e.offsetTop, e.offsetLeft + e.offsetWidth, e.offsetTop + e.offsetHeight]); }
+  for (const id of ['#volver', '#epoca', '#zoom', '#entero']) { const e = $(id); if (e.offsetWidth) usados.push([e.offsetLeft, e.offsetTop, e.offsetLeft + e.offsetWidth, e.offsetTop + e.offsetHeight]); }
   const dichos = new Set(); let extras = [];
   // Jerusalén is the landmark people look for: keep its dot clear of the main label.
   if (foco && foco.n !== 'Jerusalén') { const [a, b] = pantalla(...JER); usados.push([a - 7, b - 7, a + 7, b + 7]); }
@@ -192,7 +192,7 @@ function tocar(x, y) {
     const d = en ? (t.zona ? 20 : 0) : t.zona ? 99 : Math.hypot(x - t.a, y - t.b);
     if (d < md) { md = d; m = t; }
   }
-  if (m) location.hash = `lugar/${m.id}`;
+  if (m) abrir(`#lugar/${m.id}`);
 }
 // Safari on iPhone shows :active styles only when the page listens for touches.
 document.addEventListener('touchstart', () => {}, { passive: true });
@@ -210,6 +210,21 @@ svg.addEventListener('pointermove', (e) => {
 svg.addEventListener('pointerup', (e) => { if (toque && e.button === 0 && e.timeStamp - toque[2] < 600) tocar(toque[0], toque[1]); toque = null; });
 for (const t of ['pointerup', 'pointercancel']) svg.addEventListener(t, (e) => dedos.delete(e.pointerId));
 svg.addEventListener('wheel', (e) => { e.preventDefault(); zoom(e.deltaY < 0 ? 1.2 : 1 / 1.2, e.offsetX, e.offsetY); }, { passive: false });
+// Full screen is a history entry of its own, so the phone's back gesture closes it.
+const lleno = () => document.body.classList.contains('entero');
+let altura = 0;
+function llenar(si) {
+  if (si) altura = panel.scrollTop;
+  document.body.classList.toggle('entero', si);
+  $('#entero').setAttribute('aria-pressed', si);
+  if (!si) panel.scrollTop = altura;
+}
+$('#entero').addEventListener('click', () => { if (lleno()) history.back(); else { history.pushState({ ...history.state }, ''); llenar(true); } });
+addEventListener('popstate', () => { if (lleno()) llenar(false); });
+addEventListener('keydown', (e) => { if (e.key === 'Escape' && lleno()) history.back(); });
+// A place opened from the full screen takes the place of that entry.
+const abrir = (h) => { if (lleno()) location.replace(h); else location.hash = h; };
+$('#enmapa').addEventListener('click', (e) => { const a = e.target.closest('a'); if (a && lleno()) { e.preventDefault(); abrir(a.getAttribute('href')); } });
 $('#zoom').addEventListener('click', (e) => { const z = e.target.dataset.z; if (z) zoom(+z); });
 function ponerEpoca(e) {
   epoca = e;
@@ -248,6 +263,7 @@ function mostrar(html, clase, titulo) {
   cancelAnimationFrame(reloj);
   sinLupa();
   document.body.className = clase || '';
+  $('#entero').setAttribute('aria-pressed', false);
   panel.innerHTML = html;
   if (!clase) ([...panel.querySelectorAll('.acciones')].at(-1) || panel).insertAdjacentHTML('beforeend', '<a href="#">Ir al inicio</a>');
   panel.scrollTop = 0;

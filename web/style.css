@@ -17,12 +17,17 @@ h1:focus{outline:0}
 #svg{position:relative;display:block;width:100%;height:100%;cursor:grab}
 #franja{flex:none;height:50px;background:url(franja.svg) center/240px 50px}
 .sinmapa #franja{order:-1}
-#volver,#zoom button{width:calc(3*var(--m));height:calc(3*var(--m));display:flex;align-items:center;justify-content:center;background:#fff;border:2px solid var(--ink);border-radius:3px;font-size:calc(1.8*var(--m));font-weight:700;line-height:1;color:var(--ink)}
+#volver,#entero,#zoom button{width:calc(3*var(--m));height:calc(3*var(--m));display:flex;align-items:center;justify-content:center;background:#fff;border:2px solid var(--ink);border-radius:3px;font-size:calc(1.8*var(--m));font-weight:700;line-height:1;color:var(--ink)}
 #volver{position:absolute;left:.8rem;top:calc(.8rem + env(safe-area-inset-top))}
 .inicio #volver{display:none}
-#volver svg{width:calc(1.5*var(--m))}
+#volver svg,#entero svg{width:calc(1.5*var(--m))}
 .volver svg{width:1.5rem}
-#volver svg,.volver svg{fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+#volver svg,#entero svg,.volver svg{fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+#entero{position:absolute;left:.8rem;bottom:.8rem;padding:0}
+#entero[aria-pressed=true] .abre,#entero[aria-pressed=false] .cierra{display:none}
+.entero #mapa{flex:1}
+.entero #panel,.entero #franja,.entero #volver{display:none}
+.entero #entero,.entero #zoom{bottom:calc(.8rem + env(safe-area-inset-bottom))}
 #zoom{position:absolute;right:.8rem;bottom:.8rem;display:flex;flex-direction:column;gap:.5rem}
 .par{display:flex;background:#fff;border:2px solid var(--ink);border-radius:3px;padding:2px}
 .par button{flex:1;min-height:2.9rem;border:0;padding:0 .9rem;background:none;font-weight:700}
@@ -30,7 +35,7 @@ h1:focus{outline:0}
 #epoca button{font-size:calc(1.1875*var(--m));min-height:calc(2.9*var(--m));padding:0 calc(.9*var(--m))}
 #epoca{position:absolute;right:.8rem;top:calc(.8rem + env(safe-area-inset-top))}
 #epoca [data-e=hoy]{font-size:calc(1.0625*var(--m));padding:0 calc(.65*var(--m))}
-#enmapa a{position:absolute;left:.8rem;bottom:.8rem;padding:.6rem 1rem;background:#fff;border:2px solid var(--ink);border-radius:3px;color:var(--ink);font-weight:700}
+#enmapa a{position:absolute;left:calc(1.4rem + 3*var(--m));bottom:.8rem;padding:.6rem 1rem;background:#fff;border:2px solid var(--ink);border-radius:3px;color:var(--ink);font-weight:700}
 #enmapa a:not(:focus){clip-path:inset(50%);width:1px;height:1px;padding:0;border:0;overflow:hidden}
 #panel{flex:1;overflow-y:auto;padding:1rem 1.25rem calc(1.5rem + env(safe-area-inset-bottom));display:flex;flex-direction:column;gap:.8rem}
 #panel>*{margin:0;flex:none}
@@ -97,6 +102,6 @@ noscript{padding:1rem}
 #letra .par button{padding:.2rem .3rem;line-height:1.1}
 /* Every control darkens while it is pressed, so the reader knows the tap was felt. */
 button,.b,.fila,.volver,summary,.acciones>*{-webkit-tap-highlight-color:transparent}
-button:active,#volver:active,#zoom button:active,.b:active,.fila:active,.volver:active,.acciones>*:active,summary:active{background-color:var(--tap)}
+button:active,#volver:active,#entero:active,#zoom button:active,.b:active,.fila:active,.volver:active,.acciones>*:active,summary:active{background-color:var(--tap)}
 .b.r:active,.play button:active,.par button[aria-pressed=true]:active{background-color:var(--ink);color:#fff}
-@media(prefers-reduced-motion:no-preference){#volver:active,#zoom button:active,.b:active,.play button:active{transform:scale(.97)}}
+@media(prefers-reduced-motion:no-preference){#volver:active,#entero:active,#zoom button:active,.b:active,.play button:active{transform:scale(.97)}}
