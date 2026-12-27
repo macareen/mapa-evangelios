@@ -65,7 +65,7 @@ susa|Susa|p|Susa|s|Shush, en el oeste de Irán||Ciudad del palacio persa donde v
 saba|Sabá|r|45.3,15.5|d|Yemen, según la mayoría||Reino de la reina que visitó a Salomón.|1Re 10:1=La reina de Sabá
 etiopia|Etiopía|r|33.0,18.5|r|Sudán, al sur de Egipto|Cus|Reino al sur de Egipto. De ahí era el funcionario que bautizó Felipe.|Hch 8:27=Felipe bautiza al etíope
 tarsis|Tarsis|p|-6.3,37.0|m|Quizás el sur de España||Puerto muy lejano. Hacia allá quiso escapar Jonás.|Jon 1:3=Jonás escapa de Dios
-antioquia|Antioquía de Siria|p|Antioch 1|s|Antakya, en Turquía|Antioquía|Acá se llamó por primera vez "cristianos" a los discípulos.|Hch 11:26=Los primeros llamados cristianos;Hch 13:1=El envío de Pablo y Bernabé
+antioquia|Antioquía de Siria|p|Antioch 1|s|Antakya, en Turquía|Antioquía|Capital de los reyes griegos de Siria en tiempos de los Macabeos. Acá se llamó por primera vez "cristianos" a los discípulos.|Hch 11:26=Los primeros llamados cristianos;Hch 13:1=El envío de Pablo y Bernabé
 tarso|Tarso|p|Tarsus|s|Tarsus, en Turquía||Ciudad donde nació san Pablo.|Hch 9:11=Ananías busca a Saulo de Tarso;Hch 22:3=Pablo cuenta su vida
 chipre|Chipre|r|33.2,35.0|r|Isla de Chipre||Isla de Bernabé y primera etapa de los viajes de Pablo.|Hch 4:36=Bernabé, el de Chipre;Hch 13:4=Pablo y Bernabé en Chipre
 salamina|Salamina|p|Salamis|s|Cerca de Famagusta, en Chipre||Puerto de Chipre donde desembarcó Pablo.|Hch 13:5=Pablo predica en Salamina

@@ -1,0 +1,151 @@
+# Salmos (numeración hebrea), una línea por salmo. Mismo formato que escenas.txt
+Sal 1:1||X|Los dos caminos
+Sal 2:1||X|El Rey elegido por Dios
+Sal 3:1||X|Confianza en medio del peligro
+Sal 4:1||X|Oración de la noche
+Sal 5:1||X|Oración de la mañana
+Sal 6:1||X|Súplica en la enfermedad
+Sal 7:1||X|Pedido de justicia
+Sal 8:1||X|La grandeza de Dios y la dignidad del hombre
+Sal 9:1||X|Gracias a Dios, juez justo
+Sal 10:1||X|Dios escucha a los humildes
+Sal 11:1||X|Dios es mi refugio
+Sal 12:1||X|Contra los mentirosos
+Sal 13:1||X|¿Hasta cuándo, Señor?
+Sal 14:1||X|La gente sin Dios
+Sal 15:1||X|Quién puede estar cerca de Dios
+Sal 16:1||X|Señor, sos mi herencia
+Sal 17:1||X|La oración de un inocente
+Sal 18:1||X|Gracias por la victoria
+Sal 19:1||X|El cielo y la Ley hablan de Dios
+Sal 20:1||X|Oración por el rey
+Sal 21:1||X|Gracias por el rey
+Sal 22:1||X|Dios mío, ¿por qué me abandonaste?
+Sal 23:1||X|El Señor es mi pastor
+Sal 24:1||X|La entrada del Rey de la gloria
+Sal 25:1||X|Muéstrame, Señor, tus caminos
+Sal 26:1||X|La oración de una persona honesta
+Sal 27:1||X|El Señor es mi luz y mi salvación
+Sal 28:1||X|Súplica y agradecimiento
+Sal 29:1||X|La voz del Señor en la tormenta
+Sal 30:1||X|Gracias por salvarme de la muerte
+Sal 31:1||X|En tus manos me entrego
+Sal 32:1||X|La alegría de ser perdonado
+Sal 33:1||X|Canto a Dios creador
+Sal 34:1||X|Prueben qué bueno es el Señor
+Sal 35:1||X|Pedido de ayuda contra los enemigos
+Sal 36:1||X|La maldad humana y la bondad de Dios
+Sal 37:1||X|El destino de los buenos y de los malos
+Sal 38:1||X|La oración de un enfermo arrepentido
+Sal 39:1||X|La vida es corta
+Sal 40:1||X|Aquí estoy para hacer tu voluntad
+Sal 41:1||X|La oración de un enfermo traicionado
+Sal 42:1||X|Mi alma tiene sed de Dios
+Sal 43:1||X|Envíame tu luz y tu verdad
+Sal 44:1||X|La oración del pueblo derrotado
+Sal 45:1||X|Canto para la boda del rey
+Sal 46:1||X|Dios es nuestro refugio
+Sal 47:1||X|Dios, Rey de toda la tierra
+Sal 48:1|jer|D|La ciudad de Dios
+Sal 49:1||X|La riqueza no salva
+Sal 50:1||X|El culto que Dios quiere
+Sal 51:1||X|Ten piedad de mí, Señor
+Sal 52:1||X|Contra el que confía en su maldad
+Sal 53:1||X|La gente sin Dios
+Sal 54:1||X|Dios es mi ayuda
+Sal 55:1||X|La traición de un amigo
+Sal 56:1||X|Confío en Dios y no tengo miedo
+Sal 57:1||X|A la sombra de tus alas
+Sal 58:1||X|Contra los jueces injustos
+Sal 59:1||X|Líbrame de mis enemigos
+Sal 60:1||X|Oración después de una derrota
+Sal 61:1||X|Oración por el rey desde lejos
+Sal 62:1||X|Sólo en Dios descansa mi alma
+Sal 63:1|desierto|D|Sed de Dios
+Sal 64:1||X|Contra los que atacan a escondidas
+Sal 65:1|jer|D|Gracias por la lluvia y la cosecha
+Sal 66:1||X|Canto de acción de gracias
+Sal 67:1||X|Que todos los pueblos alaben a Dios
+Sal 68:1|jer|D|La marcha triunfal de Dios
+Sal 69:1||X|El grito del que sufre
+Sal 70:1||X|Señor, ven pronto a ayudarme
+Sal 71:1||X|La oración de un anciano
+Sal 72:1||X|El rey justo y la paz
+Sal 73:1||X|Por qué les va bien a los malos
+Sal 74:1|templo|D|Llanto por el Templo destruido
+Sal 75:1||X|Dios es el juez
+Sal 76:1|jer|D|Dios, vencedor desde Sión
+Sal 77:1||X|El recuerdo de las obras de Dios
+Sal 78:1||X|La historia de Israel
+Sal 79:1|jer|D|Llanto por Jerusalén
+Sal 80:1||X|La viña del Señor
+Sal 81:1||X|Canto para un día de fiesta
+Sal 82:1||X|Contra los malos jueces
+Sal 83:1||X|Oración contra los pueblos enemigos
+Sal 84:1|templo|D|El deseo de estar en el Templo
+Sal 85:1||X|La justicia y la paz se abrazan
+Sal 86:1||X|Oración en la dificultad
+Sal 87:1|jer|D|Sión, madre de los pueblos
+Sal 88:1||X|La oración de un enfermo grave
+Sal 89:1||X|Las promesas de Dios a David
+Sal 90:1||X|La eternidad de Dios y la vida corta
+Sal 91:1||X|Bajo la protección de Dios
+Sal 92:1||X|Qué bueno es dar gracias a Dios
+Sal 93:1||X|El Señor es Rey
+Sal 94:1||X|Dios, juez de la tierra
+Sal 95:1||X|Vengan, cantemos al Señor
+Sal 96:1||X|Canten al Señor un canto nuevo
+Sal 97:1||X|La alegría de los justos
+Sal 98:1||X|El Señor viene a gobernar
+Sal 99:1||X|El Señor es santo
+Sal 100:1||X|Entren con alegría
+Sal 101:1||X|Las promesas de un buen rey
+Sal 102:1|jer|D|La oración de un afligido
+Sal 103:1||X|El Señor es bondadoso y compasivo
+Sal 104:1||X|Las maravillas de la creación
+Sal 105:1||X|Dios cumple sus promesas
+Sal 106:1||X|Los pecados de Israel y el perdón
+Sal 107:1||X|Gracias a Dios que salva
+Sal 108:1||X|Canto de la mañana y súplica
+Sal 109:1||X|Pedido de ayuda contra los acusadores
+Sal 110:1||X|El Rey y sacerdote
+Sal 111:1||X|Las grandes obras de Dios
+Sal 112:1||X|La felicidad del justo
+Sal 113:1||X|Dios levanta al pobre
+Sal 114:1|egi|D|La salida de Egipto
+Sal 115:1||X|Sólo a Dios la gloria
+Sal 116:1||X|Gracias por salvarme de la muerte
+Sal 117:1||X|Todos los pueblos alaben a Dios
+Sal 118:1||X|Den gracias al Señor porque es bueno
+Sal 119:1||X|El amor a la Ley de Dios
+Sal 120:1||X|Contra las mentiras
+Sal 121:1||X|El Señor es tu guardián
+Sal 122:1|jer|D|La alegría de llegar a Jerusalén
+Sal 123:1||X|Los ojos puestos en Dios
+Sal 124:1||X|Dios nos salvó
+Sal 125:1|jer|D|Dios rodea a su pueblo
+Sal 126:1|jer|D|La alegría de volver del destierro
+Sal 127:1||X|Sin Dios, todo esfuerzo es inútil
+Sal 128:1||X|La felicidad de la familia
+Sal 129:1||X|La oración de un pueblo perseguido
+Sal 130:1||X|Desde lo hondo te llamo, Señor
+Sal 131:1||X|Como un niño en brazos de su madre
+Sal 132:1|jer|D|La promesa a David y el Arca
+Sal 133:1||X|La alegría de vivir como hermanos
+Sal 134:1|templo|I|Oración de la noche en el Templo
+Sal 135:1||X|Alabanza a Dios por sus obras
+Sal 136:1||X|Es eterno su amor
+Sal 137:1|babilonia|D|Junto a los ríos de Babilonia
+Sal 138:1||X|Gracias de todo corazón
+Sal 139:1||X|Señor, tú me conoces
+Sal 140:1||X|Pedido de ayuda contra los violentos
+Sal 141:1||X|Oración de la tarde
+Sal 142:1||X|La oración de uno que está solo
+Sal 143:1||X|La oración de un perseguido
+Sal 144:1||X|Oración por la victoria y la paz
+Sal 145:1||X|La bondad y la grandeza de Dios
+Sal 146:1||X|Dios ayuda a los que sufren
+Sal 147:1||X|Dios cuida a su pueblo y a la creación
+Sal 148:1||X|Que toda la creación alabe a Dios
+Sal 149:1||X|El canto de los fieles
+Sal 150:1||X|Que todo ser viviente alabe al Señor

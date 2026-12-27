@@ -1,0 +1,235 @@
+# Profetas. Mismo formato que escenas.txt. Los mensajes sobre un país muestran ese país.
+Is 1:1|jer|D|Isaías le habla a Judá y a Jerusalén
+Is 2:1|jer|D|Todos los pueblos subirán a Jerusalén
+Is 2:6|jer|I|El día del Señor
+Is 3:1|jer|D|El juicio contra Jerusalén
+Is 5:1|jer|D|El canto de la viña
+Is 6:1|templo|D|Dios llama a Isaías
+Is 7:1|jer|D|El anuncio del Emanuel
+Is 8:1|jer|I|El hijo de Isaías y la invasión asiria
+Is 8:23|gal|I|Una gran luz para Galilea
+Is 9:7|sam|D|El castigo de Israel
+Is 10:5|asiria|D|Mensaje contra Asiria
+Is 11:1||X|El brote del tronco de Jesé
+Is 12:1||X|Canto de acción de gracias
+Is 13:1|babilonia|D|Mensaje sobre Babilonia
+Is 14:28|filistea|D|Mensaje sobre los filisteos
+Is 15:1|moab|D|Mensaje sobre Moab
+Is 17:1|damasco|D|Mensaje sobre Damasco
+Is 18:1|etiopia|I|Mensaje sobre el país de Cus
+Is 19:1|egi|D|Mensaje sobre Egipto
+Is 20:1|asdod|D|La toma de Asdod
+Is 21:1|babilonia|D|El anuncio de la caída de Babilonia
+Is 21:11||X|Mensajes sobre Dumá y Arabia
+Is 22:1|jer|D|Mensaje sobre Jerusalén
+Is 23:1|tiro|D|Mensaje sobre Tiro
+Is 24:1||X|El juicio de toda la tierra
+Is 25:1||X|El banquete para todos los pueblos
+Is 26:1|judea|D|El canto de victoria de Judá
+Is 27:1||X|La viña del Señor
+Is 28:1|samciudad|I|Mensaje contra Samaría
+Is 28:14|jer|D|La piedra angular de Sión
+Is 29:1|jer|I|El sitio y la salvación de Jerusalén
+Is 30:1|egi|D|Contra la alianza con Egipto
+Is 32:1||X|El reino de la justicia
+Is 33:1|jer|D|Dios salvará a Jerusalén
+Is 34:1|edom|D|El juicio contra Edóm
+Is 35:1||X|El desierto florecerá
+Is 36:1|jer|D|Los asirios amenazan Jerusalén
+Is 37:1|templo|D|Ezequías reza e Isaías le responde
+Is 37:37|ninive|D|Los asirios se retiran
+Is 38:1|jer|I|La enfermedad de Ezequías
+Is 39:1|jer|I|Los enviados de Babilonia
+Is 40:1|babilonia|I|Consuelen a mi pueblo
+Is 41:1|babilonia|I|Dios promete ayudar a Israel
+Is 42:1||X|El Servidor del Señor
+Is 42:10|babilonia|I|Dios salva a su pueblo
+Is 44:24|babilonia|I|Ciro, elegido por Dios
+Is 46:1|babilonia|D|La caída de Babilonia
+Is 48:1|babilonia|D|Salgan de Babilonia
+Is 49:1||X|El Servidor, luz de las naciones
+Is 49:14|jer|D|Dios no se olvida de Sión
+Is 50:4||X|El Servidor que confía en Dios
+Is 51:1|jer|D|Dios consuela a Sión
+Is 52:13||X|El Servidor que sufre por todos
+Is 54:1|jer|I|El amor de Dios por Jerusalén
+Is 55:1||X|Vengan a tomar agua
+Is 56:1|templo|I|Una casa de oración para todos los pueblos
+Is 57:1||X|Contra los que adoran ídolos
+Is 58:1||X|El ayuno que Dios quiere
+Is 59:1||X|El pecado del pueblo y el perdón
+Is 60:1|jer|D|La gloria de la nueva Jerusalén
+Is 61:1|jer|D|La Buena Noticia para los pobres
+Is 63:1|edom|D|El Señor vuelve de Edóm
+Is 63:7||X|Oración del pueblo
+Is 65:1||X|Un cielo nuevo y una tierra nueva
+Is 66:1|jer|D|La alegría de Jerusalén
+Jr 1:1|anatot|D|Dios llama a Jeremías
+Jr 2:1|jer|D|El pueblo se olvidó de Dios
+Jr 3:1||X|Vuelvan a Dios
+Jr 4:5|jer|D|El enemigo que viene del norte
+Jr 7:1|templo|D|Jeremías habla en la puerta del Templo
+Jr 7:29|hinnom|D|El castigo por los ídolos
+Jr 8:4||X|El pueblo no quiere cambiar
+Jr 9:1||X|Jeremías llora por su pueblo
+Jr 10:1||X|Los ídolos y el Dios verdadero
+Jr 11:1|jer|D|El pueblo rompió la Alianza
+Jr 11:18|anatot|D|Quieren matar a Jeremías
+Jr 13:1|eufrates|D|El cinturón de lino
+Jr 14:1|judea|D|La gran sequía
+Jr 15:10||X|Jeremías se queja ante Dios
+Jr 16:1||X|La vida solitaria de Jeremías
+Jr 17:19|jer|D|El descanso del sábado
+Jr 18:1|jer|I|El alfarero y el barro
+Jr 19:1|hinnom|D|El cántaro roto
+Jr 19:14|templo|D|Jeremías es golpeado y encadenado
+Jr 20:7||X|Me has seducido, Señor
+Jr 21:1|jer|D|Mensajes a los reyes de Judá
+Jr 23:1||X|Los malos pastores y los falsos profetas
+Jr 24:1|templo|D|Las dos canastas de higos
+Jr 25:1|jer|D|Los setenta años de destierro
+Jr 26:1|templo|D|Quieren condenar a muerte a Jeremías
+Jr 27:1|jer|I|El yugo de Jeremías
+Jr 28:1|templo|D|Jeremías y el falso profeta Ananías
+Jr 29:1|babilonia|D|La carta a los desterrados
+Jr 30:1||X|Dios promete salvar a su pueblo
+Jr 31:15|rama|D|Raquel llora por sus hijos
+Jr 31:23||X|La nueva Alianza
+Jr 32:1|anatot|D|Jeremías compra un campo
+Jr 33:1|jer|D|Promesas para Jerusalén
+Jr 34:1|jer|D|Jeremías le habla al rey Sedecías
+Jr 35:1|templo|D|El ejemplo de los recabitas
+Jr 36:1|templo|D|El rey quema el libro de Jeremías
+Jr 37:1|jer|D|Jeremías en la cárcel
+Jr 38:1|jer|I|Jeremías en la cisterna
+Jr 39:1|jer|D|La caída de Jerusalén
+Jr 40:1|rama|D|Jeremías queda libre
+Jr 40:7|mispa|D|Godolías, gobernador de Judá
+Jr 41:1|mispa|D|El asesinato de Godolías
+Jr 41:11|gabaon|D|El rescate de los prisioneros
+Jr 42:1|bel|I|Jeremías pide que no vayan a Egipto
+Jr 43:7|b-tahpanhes|D|Jeremías en Egipto
+Jr 45:1||X|Mensaje para Baruc
+Jr 46:1|egi|D|Mensaje sobre Egipto
+Jr 47:1|filistea|D|Mensaje sobre los filisteos
+Jr 48:1|moab|D|Mensaje sobre Moab
+Jr 49:1|amon|D|Mensaje sobre los amonitas
+Jr 49:7|edom|D|Mensaje sobre Edóm
+Jr 49:23|damasco|D|Mensaje sobre Damasco
+Jr 49:28||X|Mensajes sobre Quedar y Elám
+Jr 50:1|babilonia|D|Mensaje sobre Babilonia
+Jr 51:59|babilonia|D|El libro hundido en el Éufrates
+Jr 52:1|jer|D|La caída de Jerusalén
+Jr 52:31|babilonia|D|El rey Joaquín sale de la cárcel
+Ez 1:1|b-chebar|D|La visión de la gloria de Dios
+Ez 2:1|b-chebar|I|Dios llama a Ezequiel
+Ez 3:12|b-chebar|D|Ezequiel, centinela de Israel
+Ez 4:1|jer|D|Los gestos que anuncian el sitio de Jerusalén
+Ez 6:1||X|El fin se acerca
+Ez 8:1|templo|D|Los ídolos en el Templo
+Ez 9:1|jer|D|El castigo de Jerusalén
+Ez 10:1|templo|D|La gloria de Dios deja el Templo
+Ez 11:22|olivos|I|La gloria de Dios sale de la ciudad
+Ez 12:1|babilonia|I|Ezequiel representa el destierro
+Ez 13:1||X|Contra los falsos profetas
+Ez 14:1||X|Contra los que adoran ídolos
+Ez 15:1|jer|D|La historia de Jerusalén infiel
+Ez 17:1||X|Las dos águilas y el cedro
+Ez 18:1||X|Cada uno es responsable de sus actos
+Ez 19:1||X|Lamento por los príncipes de Israel
+Ez 20:1|babilonia|I|La historia de las infidelidades de Israel
+Ez 21:1|jer|D|La espada del Señor
+Ez 22:1|jer|I|Los crímenes de Jerusalén
+Ez 23:1|jer|D|Las dos hermanas, Samaría y Jerusalén
+Ez 24:1|jer|D|Empieza el sitio de Jerusalén
+Ez 24:15|babilonia|I|La muerte de la mujer de Ezequiel
+Ez 25:1|amon|D|Mensajes sobre los pueblos vecinos
+Ez 26:1|tiro|D|Mensaje sobre Tiro
+Ez 28:20|sidon|D|Mensaje sobre Sidón
+Ez 29:1|egi|D|Mensaje sobre Egipto
+Ez 33:1|babilonia|I|Ezequiel, centinela de Israel
+Ez 33:21|babilonia|I|La noticia de la caída de Jerusalén
+Ez 34:1||X|Dios, pastor de su pueblo
+Ez 35:1|edom|I|Mensaje contra la montaña de Seír
+Ez 36:1||X|Un corazón nuevo
+Ez 37:1||X|El valle de los huesos secos
+Ez 38:1||X|La guerra contra Gog
+Ez 40:1|templo|I|La visión del nuevo Templo
+Ez 43:1|templo|D|La gloria de Dios vuelve al Templo
+Ez 47:1|templo|D|El agua que sale del Templo
+Ez 47:13||X|El nuevo reparto de la tierra
+Ez 48:30|jer|I|Las puertas de la ciudad nueva
+Os 1:1|sam|I|La familia de Oseas
+Os 2:4|sam|I|El amor de Dios por su pueblo infiel
+Os 4:1|sam|I|Dios acusa a Israel
+Os 6:1||X|Vengan, volvamos al Señor
+Os 6:7|sam|I|Los pecados de Israel
+Os 8:1|samciudad|D|El ternero de Samaría
+Os 9:1|sam|I|El anuncio del destierro
+Os 11:1|egi|D|Dios ama a Israel como a un hijo
+Os 12:1|sam|I|El castigo de Efraím
+Os 14:2||X|La promesa del perdón
+Jl 1:1|judea|I|La invasión de las langostas
+Jl 2:1|jer|D|El Día del Señor
+Jl 2:12|jer|D|Vuelvan a mí de todo corazón
+Jl 3:1|jer|D|Dios derramará su espíritu
+Jl 4:1|b-valley-of-jehoshaphat|D|El juicio de las naciones
+Am 1:1|tecoa|D|Amós, pastor de Tecoa
+Am 1:3||X|Mensajes sobre los pueblos vecinos
+Am 2:4|judea|D|Mensaje sobre Judá
+Am 2:6|sam|I|Mensaje sobre Israel
+Am 3:1|samciudad|D|Contra los ricos de Samaría
+Am 4:4|betel|D|Contra el culto vacío
+Am 5:1|sam|I|Busquen a Dios y vivirán
+Am 6:1|samciudad|D|Contra los que viven en el lujo
+Am 7:1|sam|I|Las visiones de Amós
+Am 7:10|betel|D|Echan a Amós de Betel
+Am 8:1|sam|I|La canasta de fruta madura
+Am 9:1|betel|I|El castigo y la promesa
+Abd 1:1|edom|D|Mensaje sobre Edóm
+Jon 1:1|ninive|D|Dios manda a Jonás a Nínive
+Jon 1:3|jope|D|Jonás se embarca para escapar
+Jon 1:4|mgrande|D|La tormenta en el mar
+Jon 2:1|mgrande|I|Jonás en el vientre del pez
+Jon 3:1|ninive|D|Nínive se arrepiente
+Jon 4:1|ninive|D|El enojo de Jonás
+Miq 1:1|samciudad|D|El juicio contra Samaría y Jerusalén
+Miq 2:1||X|Contra los que oprimen a los pobres
+Miq 3:1|jer|D|Contra los malos gobernantes
+Miq 4:1|jer|D|Los pueblos subirán a Sión
+Miq 5:1|bel|D|El jefe que nacerá en Belén
+Miq 6:1||X|Lo que Dios pide: justicia y amor
+Miq 6:9|jer|I|Los pecados de la ciudad
+Miq 7:8|jer|I|Dios perdona a su pueblo
+Nah 1:1|ninive|D|Dios castiga y protege
+Nah 2:1|ninive|D|La caída de Nínive
+Hab 1:1||X|Las preguntas de Habacuc
+Hab 2:1||X|El justo vivirá por su fidelidad
+Hab 3:1||X|La oración de Habacuc
+Sof 1:1|jer|D|El Día del Señor
+Sof 2:1||X|Mensajes sobre las naciones
+Sof 3:1|jer|I|Contra Jerusalén
+Sof 3:9|jer|D|Canto de alegría por Sión
+Ag 1:1|templo|D|Hay que reconstruir el Templo
+Ag 2:1|templo|D|La gloria del nuevo Templo
+Zac 1:1||X|Vuelvan a Dios
+Zac 1:7|jer|D|Las visiones de Zacarías
+Zac 3:1|jer|I|El sumo sacerdote Josué
+Zac 4:1|templo|I|El candelabro y los dos olivos
+Zac 5:1||X|El rollo que vuela y la mujer en el recipiente
+Zac 6:1||X|Los cuatro carros
+Zac 6:9|jer|I|La corona del sumo sacerdote
+Zac 7:1|jer|I|La pregunta sobre el ayuno
+Zac 8:1|jer|D|La felicidad de Jerusalén
+Zac 9:1||X|Mensajes sobre los pueblos vecinos
+Zac 9:9|jer|D|El rey humilde montado en un asno
+Zac 10:1||X|Dios reunirá a su pueblo
+Zac 11:4||X|Los dos pastores
+Zac 12:1|jer|D|La liberación de Jerusalén
+Zac 13:7||X|El pastor herido
+Zac 14:1|jer|D|El combate final por Jerusalén
+Mal 1:1||X|El amor de Dios por Israel
+Mal 1:6|templo|I|Los malos sacerdotes
+Mal 2:10|jer|D|La fidelidad en el matrimonio
+Mal 2:17|templo|I|El mensajero del Señor
+Mal 3:13||X|El sol de justicia y la vuelta de Elías

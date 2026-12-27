@@ -4,7 +4,7 @@ Cada parte es un mensaje aparte.
 
 ## Mensaje 1: abrirlo
 
-📖 *Mapa de los Evangelios*
+📖 *Mapa de la Biblia*
 Es un mapa para acompañar la lectura de la Biblia. Buscás el pasaje que estás leyendo y te muestra en qué lugar pasa. Es gratis, no tiene propagandas y no te pide ningún dato.
 
 👉 Tocá acá para abrirlo:
@@ -32,7 +32,7 @@ Si no te sale, no importa: podés entrar siempre desde el enlace.
 
 📅 *Ver dónde pasa:* te muestra en el mapa el Evangelio de hoy.
 🗓️ *Elegir otro día:* abre un calendario para ver el Evangelio de otra fecha.
-🔎 *Buscar versículo:* elegís el Evangelio, el capítulo y el versículo que estás leyendo.
+🔎 *Buscar versículo:* elegís el libro, el capítulo y el versículo que estás leyendo.
 📖 *Leer:* en cada pasaje, abre el texto en la página del Vaticano, justo en ese versículo.
 📍 *Buscar lugar:* escribís un nombre, por ejemplo Belén, y te cuenta qué es y qué pasó ahí.
 También podés escribir una persona o algo que pasó, por ejemplo *Moisés* o *dónde nació Jesús*. No importa si te falta un acento.

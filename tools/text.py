@@ -17,6 +17,16 @@ def places(anc):
     return o
 # OSIS code of every book in El Libro del Pueblo de Dios, with its name there.
 LIBROS=[l.split('=') for l in """Gen=Génesis;Exod=Éxodo;Lev=Levítico;Num=Números;Deut=Deuteronomio;Josh=Josué;Judg=Jueces;1Sam=1 Samuel;2Sam=2 Samuel;1Kgs=1 Reyes;2Kgs=2 Reyes;Isa=Isaías;Jer=Jeremías;Ezek=Ezequiel;Hos=Oseas;Joel=Joel;Amos=Amós;Obad=Abdías;Jonah=Jonás;Mic=Miqueas;Nah=Nahúm;Hab=Habacuc;Zeph=Sofonías;Hag=Ageo;Zech=Zacarías;Mal=Malaquías;Ps=Salmos;Job=Job;Prov=Proverbios;Ruth=Rut;Song=Cantar de los Cantares;Eccl=Eclesiastés;Lam=Lamentaciones;Esth=Ester;Dan=Daniel;Ezra=Esdras;Neh=Nehemías;1Chr=1 Crónicas;2Chr=2 Crónicas;EsG=Ester (suplementos griegos);DanG=Daniel (suplementos griegos);Jdt=Judit;Tob=Tobías;1Macc=1 Macabeos;2Macc=2 Macabeos;Wis=Sabiduría;Sir=Eclesiástico;Bar=Baruc;EpJ=Carta de Jeremías;Matt=Mateo;Mark=Marcos;Luke=Lucas;John=Juan;Acts=Hechos;Rom=Romanos;1Cor=1 Corintios;2Cor=2 Corintios;Gal=Gálatas;Eph=Efesios;Phil=Filipenses;Col=Colosenses;1Thess=1 Tesalonicenses;2Thess=2 Tesalonicenses;1Tim=1 Timoteo;2Tim=2 Timoteo;Titus=Tito;Phlm=Filemón;Heb=Hebreos;Jas=Santiago;1Pet=1 Pedro;2Pet=2 Pedro;1John=1 Juan;2John=2 Juan;3John=3 Juan;Jude=Judas;Rev=Apocalipsis""".split(';')]
+# Short code of each book in the passage files and in the app's links. The links people saved depend on it.
+ABR=dict(zip([k for k,_ in LIBROS],"""Gn Ex Lv Nm Dt Jos Jue 1Sm 2Sm 1Re 2Re Is Jr Ez Os Jl Am Abd Jon Miq Nah Hab Sof Ag Zac Mal Sal Job Prov Rut Cant Ecl Lam Est Dn Esd Neh 1Cr 2Cr EstG DnG Jdt Tob 1Mac 2Mac Sab Eclo Bar CJr Mt Mc Lc Jn Hch Rom 1Cor 2Cor Gal Ef Flp Col 1Tes 2Tes 1Tim 2Tim Tit Flm Heb Sant 1Pe 2Pe 1Jn 2Jn 3Jn Jds Ap""".split()));assert len(ABR)==len(LIBROS)==len(set(ABR.values()))
+ESCENAS=['escenas-at1.txt','escenas-at2.txt','escenas-at3.txt','escenas-sal.txt','escenas-at4.txt','escenas.txt','escenas-nt.txt']
+def capitulos():
+    """{book: [[page at vatican.va, first verse, last verse, marks] or None]}, from anclas.txt."""
+    o={}
+    for r,pag,m in rows('anclas.txt'):
+        b,c=r.split();l=o.setdefault(b,[]);m=m.split();n=next(i for i,x in enumerate(m) if x!='.')
+        l+=[None]*(int(c)-1-len(l));l.append([pag,n+1,len(m),' '.join(m[n:])])
+    return o
 def clave(k):
     """Stable id of a place that comes from nombres.txt: saved places on people's phones depend on it."""
     return 'b-'+''.join(c if c.isalnum() else '-' for c in k.lower().replace('’','')).strip('-')

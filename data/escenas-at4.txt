@@ -1,0 +1,299 @@
+# Job, Proverbios, Rut… y los libros históricos. Mismo formato que escenas.txt
+Job 1:1|b-uz|D|Las desgracias de Job
+Job 2:11|b-uz|I|Los tres amigos de Job
+Job 3:1|b-uz|I|Job se lamenta
+Job 4:1|b-uz|I|Habla Elifaz
+Job 6:1|b-uz|I|Job responde a Elifaz
+Job 8:1|b-uz|I|Habla Bildad
+Job 9:1|b-uz|I|Job responde a Bildad
+Job 11:1|b-uz|I|Habla Sofar
+Job 12:1|b-uz|I|Job responde a Sofar
+Job 15:1|b-uz|I|Habla otra vez Elifaz
+Job 16:1|b-uz|I|Job responde
+Job 18:1|b-uz|I|Habla otra vez Bildad
+Job 19:1|b-uz|I|Yo sé que mi Redentor vive
+Job 20:1|b-uz|I|Habla otra vez Sofar
+Job 21:1|b-uz|I|Job responde
+Job 22:1|b-uz|I|Elifaz acusa a Job
+Job 23:1|b-uz|I|Job busca a Dios
+Job 25:1|b-uz|I|Última respuesta de Bildad
+Job 26:1|b-uz|I|Job sigue hablando
+Job 28:1||X|El elogio de la Sabiduría
+Job 29:1|b-uz|I|Job recuerda su vida y se defiende
+Job 32:1|b-uz|I|Habla el joven Elihú
+Job 38:1|b-uz|I|Dios le responde a Job
+Job 42:1|b-uz|I|Job recupera la felicidad
+Prov 1:1||X|El valor de la sabiduría
+Prov 8:1||X|La Sabiduría habla
+Prov 9:1||X|El banquete de la Sabiduría
+Prov 10:1||X|Los proverbios de Salomón
+Prov 22:17||X|Los dichos de los sabios
+Prov 25:1||X|Otros proverbios de Salomón
+Prov 30:1||X|Los dichos de Agur
+Prov 31:1||X|Los consejos de la madre de Lemuel
+Prov 31:10||X|La mujer ideal
+Rut 1:1|moab|D|Noemí y Rut en Moab
+Rut 1:19|bel|D|Rut llega a Belén
+Rut 2:1|bel|I|Rut en el campo de Booz
+Rut 3:1|bel|I|Rut y Booz en la era
+Rut 4:1|bel|I|Booz se casa con Rut
+Cant 1:1||X|Los novios se buscan
+Cant 2:8||X|La llegada del amado
+Cant 3:1||X|La novia busca a su amado
+Cant 4:1||X|La belleza de la novia
+Cant 5:2||X|La noche y el encuentro
+Cant 7:1||X|La danza de la novia
+Cant 8:5||X|El amor es fuerte como la muerte
+Ecl 1:1||X|Todo es vanidad
+Ecl 3:1||X|Un momento para cada cosa
+Ecl 4:1||X|Las injusticias de la vida
+Ecl 5:1||X|Consejos para vivir
+Ecl 7:1||X|Lo que vale más
+Ecl 9:1||X|El mismo destino para todos
+Ecl 11:1||X|La juventud y la vejez
+Lam 1:1|jer|D|El llanto por Jerusalén
+Lam 2:1|jer|D|El castigo de Sión
+Lam 3:1||X|Dolor y esperanza
+Lam 4:1|jer|D|El sufrimiento de la ciudad
+Lam 5:1|jer|D|La oración del pueblo
+Est 1:1|susa|D|El banquete del rey de Persia
+Est 2:1|susa|D|Ester llega a ser reina
+Est 3:1|susa|D|Amán quiere destruir a los judíos
+Est 4:1|susa|D|Mardoqueo pide ayuda a Ester
+Est 5:1|susa|I|Ester se presenta ante el rey
+Est 6:1|susa|I|El rey honra a Mardoqueo
+Est 7:1|susa|I|La caída de Amán
+Est 8:1|susa|D|Los judíos se salvan
+Est 9:1|susa|D|La fiesta de los Purím
+Dn 1:1|babilonia|D|Daniel y sus compañeros en Babilonia
+Dn 2:1|babilonia|D|El sueño de la gran estatua
+Dn 3:1|b-dura|D|Los tres jóvenes en el horno
+Dn 3:31|babilonia|D|El sueño del árbol
+Dn 5:1|babilonia|I|La mano que escribe en la pared
+Dn 6:1|babilonia|I|Daniel en el foso de los leones
+Dn 7:1|babilonia|D|La visión de las cuatro bestias
+Dn 8:1|susa|D|La visión del carnero y el chivo
+Dn 9:1|babilonia|I|La oración de Daniel
+Dn 10:1|tigris|D|La visión junto al Tigris
+Dn 11:1||X|Las guerras de los reyes
+Dn 12:1||X|El final de los tiempos y la resurrección
+Esd 1:1|babilonia|D|Ciro deja volver a los judíos
+Esd 2:1|jer|D|La lista de los que volvieron
+Esd 3:1|jer|D|Vuelven a levantar el altar
+Esd 3:8|templo|D|Los cimientos del nuevo Templo
+Esd 4:1|jer|D|Los vecinos frenan las obras
+Esd 5:1|jer|D|Siguen las obras del Templo
+Esd 6:1|b-ecbatana|D|Encuentran la orden de Ciro
+Esd 6:13|templo|D|Terminan el Templo y celebran la Pascua
+Esd 7:1|jer|D|Esdras llega a Jerusalén
+Esd 8:1|babilonia|D|Los compañeros de Esdras
+Esd 8:15|b-ahava|D|Los preparativos del viaje
+Esd 8:31|jer|D|Esdras y los suyos llegan a Jerusalén
+Esd 9:1|templo|D|La oración de Esdras
+Esd 10:1|templo|D|El problema de los matrimonios
+Neh 1:1|susa|D|La oración de Nehemías
+Neh 2:1|susa|I|El rey deja viajar a Nehemías
+Neh 2:11|jer|D|Nehemías mira las murallas
+Neh 3:1|jer|D|Reconstruyen las murallas
+Neh 3:33|jer|D|Trabajan y se defienden
+Neh 5:1|jer|I|Nehemías defiende a los pobres
+Neh 6:1|jer|D|Terminan la muralla
+Neh 7:4|jer|I|La lista de los que volvieron
+Neh 8:1|jer|D|Esdras lee la Ley al pueblo
+Neh 9:1|jer|I|El pueblo pide perdón
+Neh 10:1|jer|I|El compromiso del pueblo
+Neh 11:1|jer|D|Los habitantes de Jerusalén
+Neh 12:27|jer|D|La bendición de las murallas
+Neh 13:1|jer|D|Las reformas de Nehemías
+1Cr 1:1||X|De Adán a Israel
+1Cr 2:1||X|Los descendientes de Judá
+1Cr 4:24||X|Las otras tribus de Israel
+1Cr 9:1|jer|D|Los habitantes de Jerusalén
+1Cr 10:1|gelboe|D|La muerte de Saúl
+1Cr 11:1|hebron|D|David, rey de Israel
+1Cr 11:4|jer|D|David conquista Jerusalén
+1Cr 11:10||X|Los valientes de David
+1Cr 13:1|quiriat|D|David va a buscar el Arca
+1Cr 14:1|jer|D|David en Jerusalén
+1Cr 14:8|b-valley-of-rephaim|D|David vence a los filisteos
+1Cr 15:1|jer|D|El Arca entra en Jerusalén
+1Cr 17:1|jer|I|La promesa de Dios a David
+1Cr 18:1||X|Las victorias de David
+1Cr 21:1|jer|D|David hace el censo
+1Cr 22:2|jer|I|David prepara la construcción del Templo
+1Cr 23:1|jer|D|Los levitas y los sacerdotes
+1Cr 27:1||X|Los jefes del reino
+1Cr 28:1|jer|D|David le encarga el Templo a Salomón
+1Cr 29:26|jer|D|La muerte de David
+2Cr 1:1|gabaon|D|Salomón pide sabiduría
+2Cr 1:13|jer|D|Las riquezas de Salomón
+2Cr 1:18|jer|D|El acuerdo con el rey de Tiro
+2Cr 3:1|templo|D|Salomón construye el Templo
+2Cr 5:2|templo|D|La dedicación del Templo
+2Cr 8:1||X|Las obras de Salomón
+2Cr 9:1|jer|D|La visita de la reina de Sabá
+2Cr 10:1|siquem|D|El reino se divide
+2Cr 11:1|jer|D|Roboám, rey de Judá
+2Cr 12:1|jer|D|El rey de Egipto ataca Jerusalén
+2Cr 13:1||X|Abías, rey de Judá
+2Cr 14:1|jer|I|Asá, rey de Judá
+2Cr 14:8|b-mareshah|D|La victoria de Asá contra los cusitas
+2Cr 15:1|jer|D|Asá renueva la Alianza
+2Cr 16:1|jer|I|Los últimos años de Asá
+2Cr 17:1|jer|D|Josafat, rey de Judá
+2Cr 18:1|samciudad|D|El profeta Miqueas y el rey Ajab
+2Cr 18:28|b-ramoth-3|D|La muerte de Ajab
+2Cr 19:1|jer|D|Josafat nombra jueces
+2Cr 20:1|templo|D|La oración de Josafat
+2Cr 20:20|b-valley-of-beracah|D|La victoria de Josafat
+2Cr 21:1|jer|D|Jorám y Ocozías, reyes de Judá
+2Cr 22:10|templo|D|Atalía y el rey Joás
+2Cr 24:1|templo|D|Joás repara el Templo
+2Cr 25:1|jer|D|Amasías, rey de Judá
+2Cr 26:1|jer|D|Ozías, rey de Judá
+2Cr 27:1|jer|D|Jotám, rey de Judá
+2Cr 28:1|jer|D|Ajaz, rey de Judá
+2Cr 29:1|templo|D|Ezequías purifica el Templo
+2Cr 30:1|jer|D|La Pascua de Ezequías
+2Cr 31:1|jer|I|Las reformas de Ezequías
+2Cr 32:1|jer|D|Los asirios amenazan Jerusalén
+2Cr 32:24|jer|D|Los últimos años de Ezequías
+2Cr 33:1|jer|D|Manasés y Amón, reyes de Judá
+2Cr 34:1|jer|D|Josías, rey de Judá
+2Cr 34:8|templo|D|Encuentran el libro de la Ley
+2Cr 35:1|jer|D|La Pascua de Josías
+2Cr 35:20|meguido|D|La muerte de Josías
+2Cr 36:1|jer|D|Los últimos reyes de Judá
+2Cr 36:17|babilonia|D|El destierro a Babilonia
+2Cr 36:22|persia|D|Ciro deja volver a los judíos
+EstG 1:1|susa|D|El sueño de Mardoqueo
+EstG 1:12|susa|I|Mardoqueo descubre un complot contra el rey
+EstG 3:1|susa|I|La carta del rey contra los judíos
+EstG 4:1|susa|I|La oración de Mardoqueo
+EstG 4:12|susa|I|La oración de Ester
+EstG 5:1|susa|I|Ester ante el rey
+EstG 8:1|susa|D|La carta del rey a favor de los judíos
+EstG 10:1|susa|I|Mardoqueo entiende su sueño
+EstG 10:11|egi|I|La carta sobre los Purím llega a Egipto
+DnG 3:24|b-dura|I|El canto de los tres jóvenes en el horno
+DnG 13:1|babilonia|D|La historia de Susana
+DnG 14:1|babilonia|D|Daniel y los sacerdotes de Bel
+DnG 14:23|babilonia|D|El dragón y el foso de los leones
+Jdt 1:1|b-ecbatana|D|La guerra de Nabucodonosor
+Jdt 2:1|ninive|I|Holofernes sale a conquistar
+Jdt 4:1|jer|D|Los israelitas se preparan
+Jdt 5:1|o-betulia|I|Ajior habla de Israel
+Jdt 6:10|o-betulia|D|Ajior es entregado en Betulia
+Jdt 7:1|o-betulia|D|El sitio de Betulia
+Jdt 8:1|o-betulia|I|Judit habla con los jefes
+Jdt 9:1|o-betulia|I|La oración de Judit
+Jdt 10:1|o-betulia|D|Judit va al campamento enemigo
+Jdt 12:10|o-betulia|I|Judit corta la cabeza de Holofernes
+Jdt 13:11|o-betulia|I|Judit vuelve a Betulia
+Jdt 14:11|o-betulia|I|La derrota de los asirios
+Jdt 15:8|o-betulia|I|El pueblo honra a Judit
+Jdt 16:1||X|El canto de Judit
+Jdt 16:18|jer|D|La fiesta en Jerusalén y los últimos años de Judit
+Tob 1:1|ninive|D|Tobit, desterrado en Nínive
+Tob 2:1|ninive|I|Tobit queda ciego
+Tob 3:1|ninive|I|La oración de Tobit
+Tob 3:7|b-ecbatana|D|La oración de Sara
+Tob 4:1|ninive|I|Los consejos de Tobit a su hijo
+Tob 5:1|ninive|I|Rafael acompaña a Tobías
+Tob 6:1|tigris|D|El pez del río Tigris
+Tob 7:1|b-ecbatana|D|Tobías se casa con Sara
+Tob 8:1|b-ecbatana|I|La oración de Tobías y Sara
+Tob 9:1|o-ragues|D|Rafael va a Ragués
+Tob 10:1|ninive|I|Los padres esperan a Tobías
+Tob 10:8|b-ecbatana|I|Tobías y Sara se despiden
+Tob 11:1|ninive|D|Tobit recupera la vista
+Tob 12:1|ninive|I|Rafael dice quién es
+Tob 13:1|jer|D|El canto de Tobit
+Tob 14:1|ninive|D|La muerte de Tobit
+1Mac 1:1||X|Alejandro Magno y sus sucesores
+1Mac 1:16|jer|D|Antíoco saquea el Templo
+1Mac 1:41|jer|D|La persecución contra los judíos
+1Mac 2:1|o-modin|D|Matatías se rebela
+1Mac 2:49|o-modin|D|La muerte de Matatías
+1Mac 3:1||X|Judas Macabeo
+1Mac 3:13|b-beth-horon|D|La victoria de Bet Jorón
+1Mac 3:27|antioquia|D|Los planes de Antíoco
+1Mac 3:46|mispa|D|El pueblo se reúne en Mispá
+1Mac 4:1|nicop|D|La batalla de Emaús
+1Mac 4:26|b-beth-zur|D|La victoria de Betsur
+1Mac 4:36|templo|D|Judas purifica el Templo
+1Mac 5:1||X|Las guerras contra los pueblos vecinos
+1Mac 5:21|gal|D|Simón en Galilea
+1Mac 5:24|galaad|D|Judas en Galaad
+1Mac 6:1|persia|D|La muerte de Antíoco
+1Mac 6:18|jer|I|El sitio de la Ciudadela
+1Mac 6:32|o-betzacaria|D|La batalla de los elefantes
+1Mac 6:48|jer|D|El sitio de Jerusalén
+1Mac 7:1|jer|D|Los enviados del rey Demetrio
+1Mac 7:26|jer|D|Nicanor amenaza el Templo
+1Mac 7:39|o-adasa|D|La derrota de Nicanor
+1Mac 8:1|roma|D|El acuerdo con Roma
+1Mac 9:1|o-elasa|D|La muerte de Judas Macabeo
+1Mac 9:23||X|Jonatán, nuevo jefe
+1Mac 9:32|tecoa|D|Jonatán en el desierto
+1Mac 9:43|jordan|D|La batalla junto al Jordán
+1Mac 9:62|o-betbasi|D|El sitio de Bet Basí
+1Mac 9:73|b-michmash|D|Jonatán en Micmás
+1Mac 10:1|jer|D|Jonatán, sumo sacerdote
+1Mac 10:51|b-acco|D|Jonatán con los reyes en Tolemaida
+1Mac 10:67|asdod|D|La victoria de Jonatán en Azoto
+1Mac 11:1|antioquia|I|Las luchas por el trono
+1Mac 11:20|jer|D|Jonatán y el rey Demetrio
+1Mac 11:41|antioquia|D|Los judíos ayudan al rey en Antioquía
+1Mac 11:60|jasor|D|La batalla de Jasor
+1Mac 12:1|roma|D|Los acuerdos con Roma y Esparta
+1Mac 12:24|jer|D|Jonatán fortifica Jerusalén
+1Mac 12:39|b-acco|D|Jonatán cae prisionero
+1Mac 13:1|jer|D|Simón, nuevo jefe
+1Mac 13:12|o-modin|D|La muerte y la tumba de Jonatán
+1Mac 13:41|jer|I|Simón consigue la libertad
+1Mac 14:1||X|La paz en tiempos de Simón
+1Mac 14:16|jer|D|El pueblo agradece a Simón
+1Mac 15:1|b-dor|D|Antíoco sitia a Trifón
+1Mac 15:25|jer|I|El rey se vuelve contra Simón
+1Mac 16:1|o-modin|D|La victoria de los hijos de Simón
+1Mac 16:11|o-doc|D|El asesinato de Simón
+2Mac 1:1|jer|D|Las cartas a los judíos de Egipto
+2Mac 2:19||X|El prólogo del autor
+2Mac 3:1|templo|D|Heliodoro quiere robar el Templo
+2Mac 4:1|jer|I|Las peleas por ser sumo sacerdote
+2Mac 5:1|jer|D|Antíoco saquea Jerusalén
+2Mac 6:1|jer|D|La persecución contra los judíos
+2Mac 6:18||X|El martirio de Eleazar
+2Mac 7:1||X|Los siete hermanos y su madre
+2Mac 8:1||X|Judas Macabeo vence a Nicanor
+2Mac 9:1|persia|D|La muerte de Antíoco
+2Mac 10:1|templo|I|Judas purifica el Templo
+2Mac 10:10||X|Las guerras de Judas
+2Mac 11:1|b-beth-zur|D|La derrota de Lisias
+2Mac 12:1||X|Judas defiende a los judíos
+2Mac 12:38|adulam|D|La oración por los muertos
+2Mac 13:1|o-modin|D|El ataque de Antíoco Eupátor
+2Mac 14:1|jer|I|Nicanor amenaza el Templo
+2Mac 15:1|jer|D|La derrota de Nicanor
+Sab 1:1||X|La vida de los justos y de los malos
+Sab 6:1||X|Hay que buscar la Sabiduría
+Sab 9:1||X|La oración para pedir la Sabiduría
+Sab 10:1||X|La Sabiduría en la historia
+Sab 11:1|egi|I|Dios ayuda a Israel en el desierto
+Sab 13:1||X|Contra los ídolos
+Sab 16:1|egi|I|Las plagas de Egipto
+Sab 19:1|marrojo|I|El cruce del mar
+Eclo 1:1||X|La sabiduría viene de Dios
+Eclo 2:1||X|Consejos para la vida
+Eclo 24:1|jer|D|La Sabiduría vive en Israel
+Eclo 25:1||X|Más consejos para la vida
+Eclo 42:15||X|Las maravillas de la creación
+Eclo 44:1||X|El elogio de los antepasados
+Eclo 50:1|templo|I|El sumo sacerdote Simón
+Eclo 51:1||X|La oración de Jesús, hijo de Sirá
+Bar 1:1|babilonia|D|El libro de Baruc
+Bar 1:15||X|El pueblo pide perdón
+Bar 3:9||X|El elogio de la Sabiduría
+Bar 4:5|jer|I|Consuelo para Jerusalén
+CJr 1:1|babilonia|D|La carta de Jeremías contra los ídolos

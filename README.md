@@ -1,12 +1,12 @@
-# Mapa de los Evangelios
+# Mapa de la Biblia
 
-App web en español que muestra dónde pasa cada pasaje de los cuatro Evangelios, en el mapa de entonces y en el de hoy, con ocho viajes. También tiene un buscador con los lugares de toda la Biblia (más de mil), "Mis lugares" para guardar los que interesan, y una comparación de los hechos que los Evangelios cuentan en lugares o momentos distintos. Es estática (`web/`), sin dependencias, y funciona sin conexión después de la primera visita.
+App web en español que muestra dónde pasa cada pasaje de la Biblia, del Génesis al Apocalipsis, en el mapa de entonces y en el de hoy, con ocho viajes. También tiene un buscador con los lugares de toda la Biblia (más de mil), "Mis lugares" para guardar los que interesan, y una comparación de los hechos que los Evangelios cuentan en lugares o momentos distintos. Es estática (`web/`), sin dependencias, y funciona sin conexión después de la primera visita.
 
 ## Verla
 `python -m http.server 8099 --directory web`
 
 ## Datos
-- `data/escenas.txt`: cada escena, su lugar y cómo se sabe (D lo dice el texto, I se deduce, T tradición, X sin lugar).
+- `data/escenas.txt` (Evangelios), `escenas-at1.txt` a `-at4.txt`, `escenas-sal.txt` y `escenas-nt.txt` (el resto, en el orden de El Libro del Pueblo de Dios): cada escena, su lugar y cómo se sabe (D lo dice el texto, I se deduce, T tradición, X sin lugar).
 - `data/lugares.txt`: coordenadas, certeza (s segura, d discutida, m muy dudosa, r región) y dónde queda hoy. Incluye lugares que solo se nombran o que sirven para ubicarse.
 - `data/sobre.txt`: otros nombres y descripción de cada lugar. Tiene que haber una línea por cada lugar de `lugares.txt`.
 - `data/biblia.txt`: lugares de los otros libros, con pasajes. Las líneas con `+` agregan pasajes a un lugar de `lugares.txt`. El paso 3 avisa (`revisar`) si OpenBible no tiene el lugar cerca de ese versículo; no siempre es un error.
@@ -17,7 +17,7 @@ App web en español que muestra dónde pasa cada pasaje de los cuatro Evangelios
 - `data/citas.txt`: dónde se nombra cada lugar, con la numeración de El Libro del Pueblo de Dios. Sale de `tools/citas.py`; no se edita a mano. `data/citas-no.txt` saca las coincidencias falsas (personas y palabras comunes).
 - `data/lecturas.txt`: el Evangelio de cada día, según el calendario litúrgico de la Conferencia Episcopal Argentina. Sale de `tools/lecturas.py`; no se edita a mano. Si una memoria solo sugiere lecturas propias ("optativas"), va primero la de la feria. Las otras lecturas que se pueden elegir ese día van después, con su nombre, y aparecen como botones en el inicio.
 - `data/lecturas-propias.json`: las otras misas de Navidad.
-- `data/anclas.txt`: la marca de cada versículo en las páginas de vatican.va, para que "Leer" abra justo ahí. Sale de `tools/anclas.py`; no se edita a mano.
+- `data/anclas.txt`: de cada capítulo, su página en vatican.va, cuántos versículos tiene y la marca de cada uno, para que "Leer" abra justo ahí. Sale de `tools/anclas.py`; no se edita a mano.
 - `data/viajes.json`, `data/menciones.txt`.
 
 Para cambiar un título, un lugar o una nota: editar `data/` y volver a correr `tools/build_data.py`.

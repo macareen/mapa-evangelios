@@ -1,0 +1,222 @@
+# Hechos, cartas y Apocalipsis. Mismo formato que escenas.txt. Las cartas muestran a quién van dirigidas.
+Hch 1:1|jer|D|Las últimas instrucciones de Jesús
+Hch 1:6|olivos|D|Jesús sube al cielo
+Hch 1:12|jer|D|Los apóstoles eligen a Matías
+Hch 2:1|jer|D|La venida del Espíritu Santo
+Hch 2:14|jer|D|Pedro le habla al pueblo
+Hch 2:42|jer|I|La vida de los primeros cristianos
+Hch 3:1|b-beautiful-gate|D|Pedro y Juan curan a un paralítico
+Hch 3:11|b-solomons-portico|D|Pedro habla en el Templo
+Hch 4:1|jer|D|Pedro y Juan ante el Sanedrín
+Hch 4:32|jer|I|Los creyentes comparten todo
+Hch 5:1|jer|I|Ananías y Safira
+Hch 5:12|b-solomons-portico|D|Los milagros de los apóstoles
+Hch 5:17|templo|D|Los apóstoles son encarcelados y liberados
+Hch 6:1|jer|D|La elección de los siete
+Hch 6:8|jer|I|La detención de Esteban
+Hch 7:1|jer|I|El discurso de Esteban
+Hch 7:54|jer|I|La muerte de Esteban
+Hch 8:1|jer|D|La persecución de la Iglesia
+Hch 8:4|samciudad|I|Felipe en Samaría
+Hch 8:26|gaza|D|Felipe y el funcionario etíope
+Hch 8:40|asdod|D|Felipe sigue hasta Cesarea
+Hch 9:1|damasco|D|La conversión de Pablo
+Hch 9:10|b-straight-street|D|Ananías bautiza a Pablo
+Hch 9:19|damasco|D|Pablo predica y escapa de Damasco
+Hch 9:26|jer|D|Pablo en Jerusalén
+Hch 9:32|lidda|D|Pedro cura a Eneas
+Hch 9:36|jope|D|Pedro resucita a Tabitá
+Hch 10:1|cesmar|D|La visión de Cornelio
+Hch 10:9|jope|D|La visión de Pedro
+Hch 10:24|cesmar|D|Pedro en la casa de Cornelio
+Hch 11:1|jer|D|Pedro explica lo que pasó
+Hch 11:19|antioquia|D|La Iglesia de Antioquía
+Hch 12:1|jer|I|Pedro sale de la cárcel
+Hch 12:20|cesmar|I|La muerte de Herodes Agripa
+Hch 13:1|antioquia|D|Bernabé y Pablo son enviados
+Hch 13:4|salamina|D|Pablo en Chipre
+Hch 13:6|pafos|D|Pablo en Pafos
+Hch 13:13|antpisidia|D|Pablo en Antioquía de Pisidia
+Hch 14:1|iconio|D|Pablo en Iconio
+Hch 14:8|listra|D|Pablo en Listra
+Hch 14:21|derbe|I|Pablo y Bernabé vuelven
+Hch 14:26|antioquia|D|El final del primer viaje de Pablo
+Hch 15:1|antioquia|I|La discusión sobre la Ley
+Hch 15:4|jer|D|La reunión de los apóstoles en Jerusalén
+Hch 15:30|antioquia|D|La carta llega a Antioquía
+Hch 15:36|antioquia|I|Pablo empieza su segundo viaje
+Hch 16:1|listra|D|Timoteo se une a Pablo
+Hch 16:6|troade|D|Pablo sueña con un macedonio
+Hch 16:11|filipos|D|Lidia y Pablo en Filipos
+Hch 16:16|filipos|I|Pablo y Silas en la cárcel
+Hch 17:1|tesalonica|D|Pablo en Tesalónica
+Hch 17:10|berea|D|Pablo en Berea
+Hch 17:16|atenas|D|Pablo en Atenas
+Hch 17:19|b-areopagus|D|Pablo habla en el Areópago
+Hch 18:1|corinto|D|Pablo en Corinto
+Hch 18:18|efeso|D|Pablo vuelve a Antioquía
+Hch 18:23|galacia|D|Empieza el tercer viaje de Pablo
+Hch 18:24|efeso|D|Apolo en Éfeso
+Hch 19:1|efeso|D|Pablo en Éfeso
+Hch 19:23|efeso|D|El alboroto de los plateros
+Hch 20:1|macedonia|D|Pablo en Macedonia y Grecia
+Hch 20:7|troade|I|Pablo resucita a Eutico
+Hch 20:13|mileto|D|Pablo navega hasta Mileto
+Hch 20:17|mileto|D|Pablo se despide de los de Éfeso
+Hch 21:1|tiro|D|Pablo en Tiro
+Hch 21:7|cesmar|D|Pablo en Cesarea
+Hch 21:15|jer|D|Pablo llega a Jerusalén
+Hch 21:27|templo|D|Pablo es detenido en el Templo
+Hch 22:1|jer|D|Pablo cuenta su conversión
+Hch 22:30|jer|I|Pablo ante el Sanedrín
+Hch 23:12|jer|I|El plan para matar a Pablo
+Hch 23:23|cesmar|D|Llevan a Pablo a Cesarea
+Hch 24:1|cesmar|I|Pablo ante el gobernador Félix
+Hch 25:1|cesmar|D|Pablo apela al emperador
+Hch 25:13|cesmar|D|Pablo ante el rey Agripa
+Hch 27:1|sidon|D|Pablo se embarca hacia Roma
+Hch 27:7|b-fair-havens|D|El barco llega a Creta
+Hch 27:13|mgrande|I|La tormenta y el naufragio
+Hch 28:1|malta|D|Pablo en Malta
+Hch 28:11|puteoli|D|El viaje de Malta a Roma
+Hch 28:16|roma|D|Pablo en Roma
+Rom 1:1|roma|D|Pablo saluda a los cristianos de Roma
+Rom 1:18||X|Todos necesitamos la salvación
+Rom 3:21||X|La fe nos hace justos
+Rom 5:1||X|La paz con Dios
+Rom 6:1||X|El Bautismo y la vida nueva
+Rom 8:1||X|La vida en el Espíritu
+Rom 9:1||X|Dios y el pueblo de Israel
+Rom 12:1||X|Cómo vivir como cristianos
+Rom 14:1||X|Respetar a los demás
+Rom 15:14|roma|I|Los planes de viaje de Pablo
+Rom 16:1|b-cenchreae|D|Los saludos de Pablo
+1Cor 1:1|corinto|D|Pablo saluda a los de Corinto
+1Cor 1:10|corinto|I|Las divisiones entre los cristianos
+1Cor 5:1|corinto|I|Los problemas de la comunidad
+1Cor 7:1|corinto|I|El matrimonio y la vida de soltero
+1Cor 8:1|corinto|I|La carne ofrecida a los ídolos
+1Cor 9:1||X|Pablo habla de su trabajo
+1Cor 10:1||X|El ejemplo de Israel en el desierto
+1Cor 11:2|corinto|I|La Cena del Señor
+1Cor 12:1||X|Un solo cuerpo con muchos miembros
+1Cor 13:1||X|El himno al amor
+1Cor 14:1|corinto|I|Los dones en las reuniones
+1Cor 15:1||X|La resurrección de los muertos
+1Cor 16:1|efeso|D|La colecta y los planes de Pablo
+2Cor 1:1|corinto|D|Pablo saluda y da gracias
+2Cor 1:12|corinto|D|Por qué Pablo cambió su viaje
+2Cor 2:12|troade|D|Pablo en Tróade
+2Cor 2:14||X|La misión de los apóstoles
+2Cor 5:11||X|Reconciliarse con Dios
+2Cor 7:5|macedonia|D|Las buenas noticias de Tito
+2Cor 8:1|macedonia|D|La colecta para los hermanos
+2Cor 10:1|corinto|I|Pablo se defiende
+2Cor 11:16|damasco|D|Los sufrimientos de Pablo
+2Cor 12:1||X|Mi gracia te basta
+2Cor 12:11|corinto|I|Pablo anuncia su visita
+Gal 1:1|galacia|D|Pablo saluda a los gálatas
+Gal 1:11|damasco|D|Pablo cuenta su conversión
+Gal 1:18|jer|D|Pablo en Jerusalén
+Gal 2:11|antioquia|D|Pablo y Pedro en Antioquía
+Gal 3:1|galacia|D|La Ley y la fe
+Gal 4:1||X|Hijos de Dios
+Gal 5:1||X|La libertad y los frutos del Espíritu
+Gal 6:1||X|Ayudarse unos a otros
+Ef 1:1|efeso|T|Pablo saluda y alaba a Dios
+Ef 2:1||X|Salvados por gracia
+Ef 3:1||X|El misterio de Cristo
+Ef 4:1||X|La unidad de los cristianos
+Ef 5:21||X|La familia cristiana
+Ef 6:10||X|Las armas de Dios
+Flp 1:1|filipos|D|Pablo saluda a los de Filipos
+Flp 1:12||X|Pablo escribe desde la cárcel
+Flp 2:1||X|La humildad de Cristo
+Flp 2:19|filipos|I|Timoteo y Epafrodito
+Flp 3:1||X|Correr hacia la meta
+Flp 4:1|filipos|I|Alégrense siempre en el Señor
+Col 1:1|colosas|D|Pablo saluda a los de Colosas
+Col 1:15||X|Cristo, principio de todo
+Col 2:1|laodicea|D|Firmes en la fe
+Col 3:1||X|La vida nueva en Cristo
+Col 4:2|colosas|I|Los saludos de Pablo
+1Tes 1:1|tesalonica|D|Pablo saluda a los de Tesalónica
+1Tes 2:1|tesalonica|I|Pablo recuerda su visita
+1Tes 3:1|atenas|D|Pablo manda a Timoteo
+1Tes 4:1||X|Cómo agradar a Dios
+1Tes 4:13||X|La venida del Señor
+2Tes 1:1|tesalonica|D|Pablo saluda y da ánimo
+2Tes 2:1||X|Lo que pasará antes de la venida del Señor
+2Tes 3:1||X|El deber de trabajar
+1Tim 1:1|efeso|D|Pablo le escribe a Timoteo
+1Tim 2:1||X|La oración y las reuniones
+1Tim 3:1||X|Los que dirigen la comunidad
+1Tim 4:1||X|Consejos para Timoteo
+1Tim 6:3||X|El amor al dinero
+2Tim 1:1||X|Pablo da ánimo a Timoteo
+2Tim 2:1||X|Un buen soldado de Cristo
+2Tim 3:1||X|Los tiempos difíciles
+2Tim 4:1||X|He peleado hasta el fin el buen combate
+2Tim 4:9|troade|D|Los últimos encargos de Pablo
+Tit 1:1|creta|D|Pablo le escribe a Tito, que está en Creta
+Tit 2:1||X|Los deberes de cada uno
+Tit 3:1||X|Hacer el bien
+Tit 3:12|b-nicopolis|D|Los planes de Pablo
+Flm 1:1|colosas|I|Pablo le pide a Filemón que reciba a Onésimo
+Heb 1:1||X|Dios nos habló por su Hijo
+Heb 3:1||X|Jesús, más grande que Moisés
+Heb 4:14||X|Jesús, sumo sacerdote
+Heb 7:1||X|Melquisedec y Jesús
+Heb 8:1||X|La nueva Alianza
+Heb 11:1||X|El ejemplo de fe de los antepasados
+Heb 12:1||X|Los ojos puestos en Jesús
+Heb 13:1||X|Los últimos consejos
+Sant 1:1||X|Fuertes en las pruebas
+Sant 2:1||X|La fe sin obras está muerta
+Sant 3:1||X|El cuidado al hablar
+Sant 4:1||X|Las peleas y el orgullo
+Sant 5:1||X|La paciencia y la oración
+1Pe 1:1|asia|D|Pedro saluda a los cristianos dispersos
+1Pe 1:3||X|Una esperanza viva
+1Pe 2:11||X|El ejemplo de los cristianos
+1Pe 4:1||X|Sufrir con Cristo
+1Pe 5:1||X|Consejos a los que guían
+1Pe 5:12|roma|T|Los saludos desde “Babilonia”
+2Pe 1:1||X|Crecer en la fe
+2Pe 2:1||X|Los falsos maestros
+2Pe 3:1||X|El Día del Señor
+1Jn 1:1||X|Dios es luz
+1Jn 2:18||X|Permanecer en la verdad
+1Jn 3:1||X|Somos hijos de Dios
+1Jn 4:7||X|Dios es amor
+1Jn 5:1||X|La fe vence al mundo
+2Jn 1:1||X|Vivir en la verdad y en el amor
+3Jn 1:1||X|La carta a Gayo
+Jds 1:1||X|Contra los falsos maestros
+Ap 1:1|asia|D|Juan saluda a las siete Iglesias
+Ap 1:9|patmos|D|La visión de Juan en Patmos
+Ap 2:1|efeso|D|La carta a Éfeso
+Ap 2:8|esmirna|D|La carta a Esmirna
+Ap 2:12|pergamo|D|La carta a Pérgamo
+Ap 2:18|tiatira|D|La carta a Tiatira
+Ap 3:1|sardes|D|La carta a Sardes
+Ap 3:7|filadelfia|D|La carta a Filadelfia
+Ap 3:14|laodicea|D|La carta a Laodicea
+Ap 4:1||X|El trono de Dios en el cielo
+Ap 5:1||X|El Cordero y el libro sellado
+Ap 6:1||X|Los siete sellos
+Ap 7:1||X|La multitud de los salvados
+Ap 8:1||X|Las siete trompetas
+Ap 10:1||X|El librito
+Ap 11:1|jer|I|Los dos testigos
+Ap 11:15||X|La séptima trompeta
+Ap 12:1||X|La Mujer y el Dragón
+Ap 13:1||X|Las dos Bestias
+Ap 14:1||X|El Cordero y los suyos
+Ap 15:1||X|Las siete copas
+Ap 17:1|roma|T|La caída de la gran “Babilonia”
+Ap 19:1||X|La victoria de Cristo
+Ap 20:1||X|El juicio final
+Ap 21:1||X|Un cielo nuevo y una tierra nueva
+Ap 21:9||X|La Jerusalén del cielo
+Ap 22:6||X|Ven, Señor Jesús

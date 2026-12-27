@@ -1,0 +1,256 @@
+# Pentateuco y Josué, Jueces. Mismo formato que escenas.txt
+Gn 1:1||X|La creación del mundo
+Gn 2:4|b-eden-1|D|El jardín de Edén
+Gn 3:1|b-eden-1|D|La caída de Adán y Eva
+Gn 4:1||X|Caín y Abel
+Gn 4:16|b-nod|D|Caín se va al país de Nod
+Gn 5:1||X|De Adán a Noé
+Gn 6:1||X|Noé construye el arca
+Gn 7:1||X|El diluvio
+Gn 8:1|ararat|D|El arca se detiene en el Ararat
+Gn 9:1|ararat|I|La alianza de Dios con Noé
+Gn 9:18||X|Los hijos de Noé
+Gn 10:1||X|Los pueblos de la tierra
+Gn 11:1|babilonia|D|La torre de Babel
+Gn 11:10||X|De Sem a Abrám
+Gn 11:27|ur|D|La familia de Abrám sale de Ur
+Gn 12:1|jaran|D|Dios llama a Abrám
+Gn 12:5|canaan|D|Abrám llega a Canaán
+Gn 12:6|siquem|D|Dios le promete la tierra a Abrám
+Gn 12:8|betel|D|Abrám levanta un altar cerca de Betel
+Gn 12:10|egi|D|Abrám y Sarai en Egipto
+Gn 13:1|betel|D|Abrám y Lot se separan
+Gn 13:14|b-mamre|D|Abrám se instala en Mamré
+Gn 14:1|sodoma|D|La guerra de los reyes y el rescate de Lot
+Gn 14:17|jer|T|Melquisedec bendice a Abrám
+Gn 15:1|b-mamre|I|La alianza de Dios con Abrám
+Gn 16:1|b-mamre|I|Agar y Sarai
+Gn 16:7|b-beer-lahai-roi|D|El ángel encuentra a Agar en el desierto
+Gn 17:1|b-mamre|I|Abrám pasa a llamarse Abraham
+Gn 18:1|b-mamre|D|Los tres visitantes de Mamré
+Gn 18:16|b-mamre|I|Abraham intercede por Sodoma
+Gn 19:1|sodoma|D|La destrucción de Sodoma y Gomorra
+Gn 19:30|b-zoar|D|Lot y sus hijas
+Gn 20:1|guerar|D|Abraham y Sara en Guerar
+Gn 21:1|guerar|I|El nacimiento de Isaac
+Gn 21:14|berseba|D|Agar e Ismael en el desierto
+Gn 21:22|berseba|D|El pacto de Abraham y Abimélec
+Gn 22:1|b-moriah|D|El sacrificio de Isaac
+Gn 22:20||X|La familia de Najor
+Gn 23:1|hebron|D|La muerte y la sepultura de Sara
+Gn 24:1|hebron|I|Abraham busca una esposa para Isaac
+Gn 24:10|jaran|I|Rebeca junto al pozo
+Gn 24:62|neguev|D|Isaac recibe a Rebeca
+Gn 25:1||X|Los otros hijos de Abraham
+Gn 25:7|b-machpelah|D|La muerte de Abraham
+Gn 25:12||X|Los hijos de Ismael
+Gn 25:19|b-beer-lahai-roi|I|Esaú vende su primogenitura
+Gn 26:1|guerar|D|Isaac en Guerar
+Gn 26:23|berseba|D|Isaac en Berseba
+Gn 27:1|berseba|I|Jacob recibe la bendición de Isaac
+Gn 28:10|betel|D|El sueño de Jacob
+Gn 29:1|jaran|D|Jacob encuentra a Raquel
+Gn 29:31|jaran|I|Los hijos de Jacob
+Gn 30:25|jaran|I|Los rebaños de Jacob
+Gn 31:1|jaran|I|Jacob huye de Labán
+Gn 31:22|galaad|D|El pacto de Jacob y Labán
+Gn 32:2|b-mahanaim|D|Jacob se prepara para ver a Esaú
+Gn 32:23|penuel|D|Jacob lucha con Dios
+Gn 33:1|penuel|I|Jacob y Esaú se reconcilian
+Gn 33:17|b-succoth-1|D|Jacob en Sucot
+Gn 33:18|siquem|D|Jacob llega a Siquem
+Gn 34:1|siquem|I|Dina y la venganza de sus hermanos
+Gn 35:1|betel|D|Jacob vuelve a Betel
+Gn 35:16|bel|D|La muerte de Raquel
+Gn 35:27|b-mamre|D|La muerte de Isaac
+Gn 36:1|edom|D|Los descendientes de Esaú
+Gn 37:1|hebron|I|Los sueños de José
+Gn 37:12|b-dothan|D|José es vendido por sus hermanos
+Gn 37:36|egi|D|José llega a Egipto
+Gn 38:1|adulam|D|Los hijos de Judá
+Gn 38:12|b-timnah-2|D|Judá y Tamar
+Gn 39:1|egi|D|José en la casa de Putifar
+Gn 40:1|egi|D|José en la cárcel
+Gn 41:1|egi|D|José interpreta los sueños del Faraón
+Gn 42:1|egi|D|Los hermanos de José van a Egipto
+Gn 42:29|canaan|D|Los hermanos vuelven con su padre
+Gn 43:15|egi|D|Los hermanos vuelven con Benjamín
+Gn 44:1|egi|I|La copa de José
+Gn 45:1|egi|D|José se da a conocer
+Gn 45:25|canaan|D|Jacob se entera de que José vive
+Gn 46:1|berseba|D|Dios le habla a Jacob en Berseba
+Gn 46:28|gosen|D|Jacob se encuentra con José
+Gn 47:1|egi|D|Jacob ante el Faraón
+Gn 47:13|egi|D|José administra Egipto
+Gn 47:27|gosen|D|Los últimos años de Jacob
+Gn 48:1|gosen|I|Jacob bendice a Efraím y Manasés
+Gn 49:1|gosen|I|Jacob bendice a sus hijos
+Gn 50:1|egi|D|El duelo por Jacob
+Gn 50:7|b-machpelah|D|La sepultura de Jacob
+Gn 50:14|egi|D|La muerte de José
+Ex 1:1|egi|D|La esclavitud en Egipto
+Ex 2:1|egi|I|Moisés salvado de las aguas
+Ex 2:15|madian|D|Moisés en Madián
+Ex 3:1|sinai|D|La zarza que arde
+Ex 4:18|madian|D|Moisés vuelve a Egipto
+Ex 4:27|sinai|D|Moisés se encuentra con Aarón
+Ex 4:29|egi|I|Moisés y Aarón reúnen al pueblo
+Ex 5:1|egi|D|Moisés ante el Faraón
+Ex 6:2|egi|D|Dios renueva su promesa
+Ex 7:8|egi|D|Las primeras plagas de Egipto
+Ex 9:1|egi|D|Las plagas de Egipto
+Ex 11:1|egi|D|El anuncio de la última plaga
+Ex 12:1|egi|D|La primera Pascua
+Ex 12:37|ramses|D|La salida de Egipto
+Ex 13:1|b-succoth-2|I|La consagración de los primogénitos
+Ex 13:17|b-etham|D|La nube y la columna de fuego
+Ex 14:1|marrojo|D|El cruce del mar
+Ex 15:1|marrojo|D|El canto de Moisés
+Ex 15:22|b-marah|D|El agua amarga de Mará
+Ex 15:27|b-elim|D|Las doce fuentes de Elim
+Ex 16:1|b-sin|D|El maná y las codornices
+Ex 17:1|b-rephidim|D|El agua de la roca
+Ex 17:8|b-rephidim|D|La batalla contra Amalec
+Ex 18:1|sinai|D|Jetró visita a Moisés
+Ex 19:1|sinai|D|Israel llega al Sinaí
+Ex 20:1|sinai|I|Los diez mandamientos
+Ex 20:22|sinai|I|Las leyes de la Alianza
+Ex 24:1|sinai|D|La Alianza en el Sinaí
+Ex 25:1|sinai|D|Las instrucciones para el Santuario
+Ex 32:1|sinai|D|El ternero de oro
+Ex 33:1|sinai|D|Moisés le pide a Dios ver su gloria
+Ex 34:1|sinai|D|Dios renueva la Alianza
+Ex 35:1|sinai|I|La construcción del Santuario
+Ex 40:34|sinai|I|La gloria de Dios llena la Morada
+Lv 1:1|sinai|I|Las leyes sobre los sacrificios
+Lv 8:1|sinai|I|La consagración de Aarón y sus hijos
+Lv 10:1|sinai|I|La muerte de Nadab y Abihú
+Lv 11:1|sinai|I|Las leyes sobre la pureza
+Lv 16:1|sinai|I|El Día de la Expiación
+Lv 17:1|sinai|I|La Ley de santidad
+Lv 19:1|sinai|I|Amarás a tu prójimo como a ti mismo
+Lv 23:1|sinai|I|Las fiestas de Israel
+Lv 25:1|sinai|D|El año jubilar
+Lv 26:1|sinai|D|Bendiciones y maldiciones
+Lv 27:1|sinai|D|Los votos y las ofrendas
+Nm 1:1|sinai|D|El censo de las tribus
+Nm 3:1|sinai|D|Los levitas
+Nm 5:1|sinai|I|Distintas leyes para el campamento
+Nm 6:22|sinai|I|La bendición de Aarón
+Nm 7:1|sinai|I|Las ofrendas de los jefes
+Nm 9:1|sinai|D|La Pascua en el desierto
+Nm 10:11|sinai|D|Israel deja el Sinaí
+Nm 11:1|b-taberah|D|El pueblo se queja
+Nm 11:35|b-hazeroth|D|Miriam y Aarón critican a Moisés
+Nm 13:1|b-paran|D|Los exploradores de la tierra prometida
+Nm 13:21|hebron|D|Los exploradores recorren Canaán
+Nm 13:25|cades|D|Los exploradores vuelven a Cades
+Nm 14:1|cades|I|El pueblo se rebela
+Nm 15:1|cades|I|Leyes sobre las ofrendas
+Nm 16:1|cades|I|La rebelión de Coré
+Nm 17:16|cades|I|La vara florecida de Aarón
+Nm 18:1|cades|I|Los deberes de los sacerdotes y levitas
+Nm 20:1|cades|D|La muerte de Miriam y el agua de Meribá
+Nm 20:14|cades|D|Edóm no deja pasar a Israel
+Nm 20:22|edom|D|La muerte de Aarón
+Nm 21:1|b-hormah|D|La victoria de Jormá
+Nm 21:4|b-punon|I|La serpiente de bronce
+Nm 21:10|b-arnon|D|Las etapas hacia Moab
+Nm 21:21|jesbon|D|La victoria contra Sijón
+Nm 21:33|b-edrei-1|D|La victoria contra Og
+Nm 22:1|moab|D|Balac manda buscar a Balaam
+Nm 22:22|moab|I|La burra de Balaam
+Nm 23:1|moab|D|Balaam bendice a Israel
+Nm 25:1|b-shittim|D|La infidelidad de Israel en Sitím
+Nm 26:1|moab|D|El segundo censo
+Nm 27:12|moab|I|Josué, sucesor de Moisés
+Nm 28:1|moab|I|Leyes sobre las fiestas y los votos
+Nm 31:1|madian|D|La guerra contra Madián
+Nm 32:1|galaad|D|Las tribus al este del Jordán
+Nm 33:1|moab|D|El camino desde Egipto, etapa por etapa
+Nm 34:1|moab|I|Los límites de la tierra prometida
+Nm 35:1|moab|D|Las ciudades de refugio
+Dt 1:1|moab|D|Moisés recuerda el camino por el desierto
+Dt 4:1|moab|I|Moisés pide fidelidad a la Ley
+Dt 4:44|b-beth-peor|D|Moisés vuelve a enseñar la Ley
+Dt 5:1|b-beth-peor|I|Los diez mandamientos
+Dt 6:4|b-beth-peor|I|Escucha, Israel
+Dt 7:1|b-beth-peor|I|Moisés recuerda el amor de Dios
+Dt 9:7|b-beth-peor|I|Moisés recuerda el ternero de oro
+Dt 10:12|b-beth-peor|I|Lo que Dios pide a su pueblo
+Dt 12:1|b-beth-peor|I|Las leyes para la nueva tierra
+Dt 27:1|b-beth-peor|I|Las órdenes para los montes Ebal y Garizím
+Dt 28:1|b-beth-peor|I|Bendiciones y maldiciones
+Dt 28:69|moab|D|La Alianza en Moab
+Dt 30:15|moab|I|Elige la vida
+Dt 31:1|moab|I|Moisés nombra a Josué
+Dt 32:1|moab|I|El canto de Moisés
+Dt 32:48|nebo|D|Dios manda a Moisés al monte Nebo
+Dt 33:1|moab|I|Moisés bendice a las tribus
+Dt 34:1|nebo|D|La muerte de Moisés
+Jos 1:1|b-shittim|I|Dios le habla a Josué
+Jos 2:1|jerico|D|Rajab esconde a los espías
+Jos 3:1|jordan|D|Israel cruza el Jordán
+Jos 4:19|guilgal|D|Las doce piedras y la primera Pascua en Canaán
+Jos 5:13|jerico|D|El jefe del ejército de Dios
+Jos 6:1|jerico|D|Caen los muros de Jericó
+Jos 7:1|ai|D|La derrota en Ai
+Jos 7:10|jerico|I|El castigo de Acán
+Jos 8:1|ai|D|La toma de Ai
+Jos 8:30|ebal|D|El altar en el monte Ebal
+Jos 9:1|guilgal|D|El engaño de los gabaonitas
+Jos 10:1|gabaon|D|El sol se detiene en Gabaón
+Jos 10:16|b-makkedah|D|Los cinco reyes en la cueva
+Jos 10:28|laquis|D|Josué conquista el sur
+Jos 11:1|jasor|D|Josué conquista el norte
+Jos 12:1||X|Los reyes vencidos
+Jos 13:1||X|La tierra que falta conquistar
+Jos 13:8|galaad|D|El reparto al este del Jordán
+Jos 14:1|guilgal|D|Caleb pide Hebrón
+Jos 15:1|judea|D|El territorio de Judá
+Jos 16:1|sam|I|El territorio de Efraím y Manasés
+Jos 18:1|silo|D|El reparto en Silo
+Jos 20:1|silo|I|Las ciudades de refugio
+Jos 21:1|silo|D|Las ciudades de los levitas
+Jos 22:1|silo|D|Las tribus del este vuelven a su tierra
+Jos 22:10|jordan|D|El altar junto al Jordán
+Jos 23:1||X|La despedida de Josué
+Jos 24:1|siquem|D|Josué renueva la Alianza
+Jos 24:29|sam|I|La muerte de Josué
+Jue 1:1|judea|I|Judá sigue la conquista
+Jue 1:22|betel|D|La toma de Betel
+Jue 2:1|b-bochim|D|El ángel reprende a Israel
+Jue 2:6||X|Israel se aleja de Dios
+Jue 3:7||X|Otniel
+Jue 3:12|jerico|I|Ehúd y el rey de Moab
+Jue 4:1|sam|I|Débora, jueza de Israel
+Jue 4:6|tabor|D|Débora y Barac vencen a Sísara
+Jue 4:17|b-kedesh-1|I|Jael mata a Sísara
+Jue 5:1||X|El canto de Débora
+Jue 6:1|b-ophrah-2|D|Dios llama a Gedeón
+Jue 7:1|b-harod-1|D|Los trescientos de Gedeón
+Jue 7:23|jordan|D|Gedeón persigue a los madianitas
+Jue 8:22|b-ophrah-2|D|Los últimos años de Gedeón
+Jue 9:1|siquem|D|Abimélec se hace rey
+Jue 9:50|b-thebez|D|La muerte de Abimélec
+Jue 10:1||X|Tolá y Jaír
+Jue 10:6|galaad|D|Los amonitas atacan
+Jue 11:1|b-mizpah-2|D|Jefté y su hija
+Jue 12:1|jordan|D|La guerra contra Efraím
+Jue 12:8||X|Otros jueces de Israel
+Jue 13:1|b-zorah|D|El anuncio del nacimiento de Sansón
+Jue 14:1|b-timnah-1|D|La boda de Sansón
+Jue 15:1|b-timnah-1|I|Sansón quema los campos de los filisteos
+Jue 15:9|b-lehi|D|Sansón vence en Lejí
+Jue 16:1|gaza|D|Sansón se lleva las puertas de Gaza
+Jue 16:4|b-valley-of-sorek|D|Sansón y Dalila
+Jue 16:21|gaza|D|La muerte de Sansón
+Jue 17:1|sam|I|El santuario de Micá
+Jue 18:1|sam|I|Los danitas buscan tierra
+Jue 18:27|dan|D|La fundación de Dan
+Jue 19:1|bel|D|El levita busca a su mujer
+Jue 19:11|guibea|D|El crimen de Guibeá
+Jue 20:1|mispa|D|Israel se reúne en Mispá
+Jue 20:18|guibea|D|La guerra contra Benjamín
+Jue 21:1|mispa|D|Las mujeres para Benjamín
+Jue 21:19|silo|D|Las jóvenes de Silo

@@ -1,0 +1,215 @@
+# Samuel y Reyes. Mismo formato que escenas.txt
+1Sm 1:1|silo|D|Ana le pide un hijo a Dios
+1Sm 1:19|b-ramathaim-zophim|D|El nacimiento de Samuel
+1Sm 1:24|silo|D|Ana entrega a Samuel a Dios
+1Sm 2:12|silo|D|Los hijos de Elí
+1Sm 3:1|silo|D|Dios llama a Samuel
+1Sm 4:1|b-ebenezer-1|D|Los filisteos capturan el Arca
+1Sm 4:12|silo|D|La muerte de Elí
+1Sm 5:1|asdod|D|El Arca en Asdod
+1Sm 6:1|filistea|D|Los filisteos devuelven el Arca
+1Sm 6:13|betsemes|D|El Arca llega a Bet Semes
+1Sm 7:1|quiriat|D|El Arca en Quiriat Iearím
+1Sm 7:5|mispa|D|Samuel reza por Israel en Mispá
+1Sm 7:15|b-ramathaim-zophim|D|Samuel, juez de Israel
+1Sm 8:1|b-ramathaim-zophim|D|Israel pide un rey
+1Sm 9:1||X|Saúl busca las asnas de su padre
+1Sm 9:15|b-ramathaim-zophim|I|Samuel unge a Saúl
+1Sm 10:2|guibea|I|Saúl entre los profetas
+1Sm 10:17|mispa|D|Saúl es elegido rey
+1Sm 11:1|iabes|D|Saúl salva a Iabés de Galaad
+1Sm 11:14|guilgal|D|Saúl es proclamado rey
+1Sm 12:1|guilgal|I|La despedida de Samuel
+1Sm 13:1|b-michmash|D|La guerra contra los filisteos
+1Sm 13:7|guilgal|D|Samuel reprende a Saúl
+1Sm 13:15|b-geba-1|D|Israel, sin armas
+1Sm 14:1|b-michmash|D|La hazaña de Jonatán
+1Sm 14:47||X|El reinado de Saúl
+1Sm 15:1||X|La guerra contra Amalec
+1Sm 15:12|guilgal|D|Dios rechaza a Saúl como rey
+1Sm 16:1|bel|D|Samuel unge a David
+1Sm 16:14|guibea|I|David toca para Saúl
+1Sm 17:1|ela|D|David y Goliat
+1Sm 18:1|guibea|I|La amistad de David y Jonatán
+1Sm 18:6|guibea|I|Saúl tiene celos de David
+1Sm 19:1|guibea|I|Mical ayuda a escapar a David
+1Sm 19:18|b-ramathaim-zophim|D|David con Samuel
+1Sm 20:1|guibea|I|David y Jonatán se despiden
+1Sm 21:2|b-nob|D|David y el pan consagrado
+1Sm 21:11|gat|D|David en Gat
+1Sm 22:1|adulam|D|David en la cueva de Adulam
+1Sm 22:3|b-mizpeh-3|D|David lleva a sus padres a Moab
+1Sm 22:6|guibea|D|Saúl manda matar a los sacerdotes de Nob
+1Sm 23:1|b-keilah|D|David libera Queilá
+1Sm 23:14|b-ziph-1|D|David en el desierto de Zif
+1Sm 23:24|b-maon|D|Saúl persigue a David en Maón
+1Sm 24:1|engadi|D|David le perdona la vida a Saúl
+1Sm 25:1|b-ramathaim-zophim|D|La muerte de Samuel
+1Sm 25:2|b-carmel-1|D|David y Abigail
+1Sm 26:1|b-ziph-1|D|David vuelve a perdonar a Saúl
+1Sm 27:1|gat|D|David entre los filisteos
+1Sm 27:5|siquelag|D|David en Siquelag
+1Sm 28:3|gelboe|D|Los filisteos y Saúl se preparan
+1Sm 28:7|b-en-dor|D|Saúl consulta a la mujer de Endor
+1Sm 29:1|b-aphek-2|D|Los filisteos desconfían de David
+1Sm 30:1|siquelag|D|David rescata a los cautivos de Siquelag
+1Sm 31:1|gelboe|D|La muerte de Saúl
+1Sm 31:8|escit|D|Los de Iabés rescatan el cuerpo de Saúl
+2Sm 1:1|siquelag|D|David llora a Saúl y a Jonatán
+2Sm 2:1|hebron|D|David, rey de Judá
+2Sm 2:8|b-mahanaim|D|Isbaal, rey de Israel
+2Sm 2:12|gabaon|D|La batalla de Gabaón
+2Sm 3:1|hebron|D|Los hijos de David
+2Sm 3:6|hebron|I|Abner se pasa al lado de David
+2Sm 3:22|hebron|D|La muerte de Abner
+2Sm 4:1|b-mahanaim|I|La muerte de Isbaal
+2Sm 5:1|hebron|D|David, rey de todo Israel
+2Sm 5:6|jer|D|David conquista Jerusalén
+2Sm 5:17|b-valley-of-rephaim|D|David vence a los filisteos
+2Sm 6:1|quiriat|D|David va a buscar el Arca
+2Sm 6:12|jer|D|El Arca entra en Jerusalén
+2Sm 7:1|jer|I|La promesa de Dios a David
+2Sm 8:1||X|Las victorias de David
+2Sm 9:1|jer|D|David recibe al hijo de Jonatán
+2Sm 10:1|filad|I|La guerra contra los amonitas
+2Sm 11:1|jer|D|David y Betsabé
+2Sm 11:14|filad|I|La muerte de Urías
+2Sm 12:1|jer|I|Natán reprende a David
+2Sm 12:26|filad|D|David toma Rabá
+2Sm 13:1|jer|I|Amnón y Tamar
+2Sm 13:23|b-baal-hazor|D|Absalón mata a Amnón
+2Sm 13:37|b-geshur|D|Absalón huye a Guesur
+2Sm 14:1|jer|D|Absalón vuelve a Jerusalén
+2Sm 15:1|jer|I|Absalón se gana al pueblo
+2Sm 15:7|hebron|D|Absalón se rebela
+2Sm 15:13|jer|D|David huye de Jerusalén
+2Sm 15:30|olivos|D|David sube llorando al monte de los Olivos
+2Sm 16:5|b-bahurim|D|Semei maldice a David
+2Sm 16:15|jer|D|Absalón en Jerusalén
+2Sm 17:15|b-en-rogel|D|Los mensajeros de David
+2Sm 17:24|b-mahanaim|D|David en Majanaim
+2Sm 18:1|b-ephraim-3|D|La muerte de Absalón
+2Sm 18:19|b-mahanaim|I|David llora a Absalón
+2Sm 19:10|jordan|D|David vuelve al Jordán
+2Sm 20:1|jer|D|La rebelión de Seba
+2Sm 20:14|b-abel-beth-maacah|D|El final de la rebelión de Seba
+2Sm 21:1|gabaon|D|Los gabaonitas y la casa de Saúl
+2Sm 21:15|filistea|I|Las batallas contra los filisteos
+2Sm 22:1||X|El canto de David
+2Sm 23:1||X|Las últimas palabras de David
+2Sm 23:8||X|Los valientes de David
+2Sm 24:1|jer|D|David hace el censo
+2Sm 24:18|jer|I|David compra el campo de Arauná
+1Re 1:1|jer|I|La vejez de David
+1Re 1:5|b-en-rogel|D|Adonías quiere ser rey
+1Re 1:11|jer|I|David elige a Salomón
+1Re 1:38|guejon|D|Salomón es ungido rey
+1Re 2:1|jer|D|La muerte de David
+1Re 2:12|jer|D|Salomón afirma su reinado
+1Re 3:1|jer|D|Salomón se casa con la hija del Faraón
+1Re 3:4|gabaon|D|Salomón pide sabiduría
+1Re 3:15|jer|D|El juicio de Salomón
+1Re 4:1||X|El gobierno de Salomón
+1Re 5:15|tiro|D|El acuerdo con Jirám de Tiro
+1Re 6:1|templo|D|Salomón construye el Templo
+1Re 7:1|jer|I|El palacio de Salomón
+1Re 7:13|templo|D|Los adornos del Templo
+1Re 8:1|templo|D|La dedicación del Templo
+1Re 9:1|jer|I|Dios se aparece otra vez a Salomón
+1Re 9:10||X|Las obras de Salomón
+1Re 9:26|asiongaber|D|Los barcos de Salomón
+1Re 10:1|jer|D|La visita de la reina de Sabá
+1Re 10:14|jer|I|Las riquezas de Salomón
+1Re 11:1|jer|D|Salomón se aparta de Dios
+1Re 11:26|jer|D|Ajías le anuncia el reino a Jeroboám
+1Re 11:41|jer|D|La muerte de Salomón
+1Re 12:1|siquem|D|El reino se divide
+1Re 12:20|jer|D|Roboám prepara la guerra
+1Re 12:25|siquem|D|Jeroboám, rey de Israel
+1Re 12:29|betel|D|Los terneros de oro de Jeroboám
+1Re 13:1|betel|D|El hombre de Dios en Betel
+1Re 14:1|silo|D|La mujer de Jeroboám consulta a Ajías
+1Re 14:17|b-tirzah|D|La muerte del hijo de Jeroboám
+1Re 14:21|jer|D|Roboám, rey de Judá
+1Re 15:1|jer|D|Abías y Asá, reyes de Judá
+1Re 15:25||X|Nadab, rey de Israel
+1Re 15:33|b-tirzah|D|Basá, rey de Israel
+1Re 16:8|b-tirzah|D|Elá y Zimrí, reyes de Israel
+1Re 16:23|samciudad|D|Omrí funda Samaría
+1Re 16:29|samciudad|D|Ajab, rey de Israel
+1Re 17:1|b-cherith|D|Elías anuncia la sequía
+1Re 17:8|sarepta|D|Elías y la viuda de Sarepta
+1Re 18:1|samciudad|D|Elías se encuentra con Abdías
+1Re 18:20|carmelo|D|Elías y los profetas de Baal
+1Re 18:41|carmelo|D|Vuelve la lluvia
+1Re 19:1|izreel|I|Jezabel amenaza a Elías
+1Re 19:3|berseba|D|Elías huye al desierto
+1Re 19:8|sinai|D|Elías encuentra a Dios en el Horeb
+1Re 19:19|b-abel-meholah|I|Elías llama a Eliseo
+1Re 20:1|samciudad|D|El rey de Arám ataca Samaría
+1Re 20:22|b-aphek-3|D|La victoria de Afec
+1Re 20:35|samciudad|D|Un profeta reprende a Ajab
+1Re 21:1|izreel|D|La viña de Nabot
+1Re 22:1|samciudad|D|El profeta Miqueas y el rey Ajab
+1Re 22:29|b-ramoth-3|D|La muerte de Ajab
+1Re 22:41|jer|D|Josafat, rey de Judá
+1Re 22:52|samciudad|D|Ocozías, rey de Israel
+2Re 1:1|samciudad|D|Elías y el rey Ocozías
+2Re 2:1|betel|D|El último viaje de Elías
+2Re 2:4|jerico|D|Elías y Eliseo en Jericó
+2Re 2:6|jordan|D|Elías es llevado al cielo
+2Re 2:15|jerico|D|Eliseo purifica el agua de Jericó
+2Re 2:23|betel|D|Eliseo camino a Betel
+2Re 3:1|moab|D|La guerra contra Moab
+2Re 4:1||X|Eliseo y el aceite de la viuda
+2Re 4:8|sunam|D|Eliseo y la mujer de Sunám
+2Re 4:38|guilgal|D|Eliseo da de comer a la gente
+2Re 5:1|damasco|I|Naamán, enfermo de lepra
+2Re 5:8|samciudad|I|Naamán va a ver a Eliseo
+2Re 5:14|jordan|D|Naamán se cura en el Jordán
+2Re 6:1|jordan|D|El hacha que flota
+2Re 6:8|b-dothan|D|Eliseo y los soldados arameos
+2Re 6:24|samciudad|D|El hambre en Samaría
+2Re 7:3|samciudad|D|El fin del sitio de Samaría
+2Re 8:1||X|La mujer de Sunám recupera su tierra
+2Re 8:7|damasco|D|Eliseo en Damasco
+2Re 8:16|jer|D|Jorám y Ocozías, reyes de Judá
+2Re 8:28|b-ramoth-3|D|La batalla de Ramot de Galaad
+2Re 9:1|b-ramoth-3|D|Jehú es ungido rey
+2Re 9:14|izreel|D|Jehú mata a los reyes y a Jezabel
+2Re 10:1|samciudad|D|Jehú termina con la familia de Ajab
+2Re 11:1|templo|D|Atalía y el rey Joás
+2Re 12:1|templo|D|Joás repara el Templo
+2Re 13:1|samciudad|D|Joacaz y Joás, reyes de Israel
+2Re 13:14|samciudad|I|La muerte de Eliseo
+2Re 14:1|jer|D|Amasías, rey de Judá
+2Re 14:8|betsemes|D|Amasías pelea contra Israel
+2Re 14:13|jer|D|El rey de Israel entra en Jerusalén
+2Re 14:23|samciudad|D|Jeroboám II, rey de Israel
+2Re 15:1|jer|D|Azarías, rey de Judá
+2Re 15:8|samciudad|D|Los últimos reyes de Israel
+2Re 15:32|jer|D|Jotám, rey de Judá
+2Re 16:1|jer|D|Ajaz, rey de Judá
+2Re 16:10|damasco|D|El altar de Damasco
+2Re 17:1|samciudad|D|La caída de Samaría
+2Re 17:24|samciudad|D|El origen de los samaritanos
+2Re 18:1|jer|D|Ezequías, rey de Judá
+2Re 18:13|jer|D|Los asirios amenazan Jerusalén
+2Re 19:1|templo|D|Ezequías reza e Isaías le responde
+2Re 19:35|ninive|D|Los asirios se retiran
+2Re 20:1|jer|I|La enfermedad de Ezequías
+2Re 20:12|jer|I|Los enviados de Babilonia
+2Re 21:1|jer|D|Manasés y Amón, reyes de Judá
+2Re 22:1|jer|D|Josías, rey de Judá
+2Re 22:3|templo|D|Encuentran el libro de la Ley
+2Re 23:1|templo|D|Josías renueva la Alianza
+2Re 23:15|betel|D|Josías destruye el altar de Betel
+2Re 23:21|jer|D|La Pascua de Josías
+2Re 23:28|meguido|D|La muerte de Josías
+2Re 23:31|jer|D|Los últimos reyes de Judá
+2Re 24:10|jer|D|El primer destierro a Babilonia
+2Re 24:18|jer|D|Sedecías, último rey de Judá
+2Re 25:1|jer|D|La caída de Jerusalén
+2Re 25:8|templo|D|La destrucción del Templo
+2Re 25:22|mispa|D|Godolías, gobernador de Judá
+2Re 25:27|babilonia|D|El rey Joaquín sale de la cárcel

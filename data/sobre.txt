@@ -1,8 +1,8 @@
 # id | otros nombres para buscar, separados por ; | qué es
 naz||Pueblo de María y José, donde creció Jesús. En esa época era una aldea chica de Galilea, en las sierras.
 bel||Pueblo donde nace Jesús, a unos 8 km de Jerusalén. También era el pueblo del rey David.
-jer|Sión|La ciudad santa de los judíos, a unos 750 m de altura. Ahí estaba el Templo, y ahí Jesús muere y resucita.
-templo||El centro de la vida religiosa judía. Jesús va de chico y después enseña ahí. Los romanos lo destruyeron en el año 70.
+jer|Sión|La ciudad santa de los judíos, a unos 750 m de altura. David la hizo capital y Salomón levantó ahí el Templo. Ahí Jesús muere y resucita.
+templo||El centro de la vida religiosa judía. Lo construyó Salomón, lo destruyeron los babilonios y se volvió a levantar. Jesús va de chico y después enseña ahí. Los romanos lo destruyeron en el año 70.
 caf||Pueblo de pescadores a orillas del mar de Galilea. Jesús se instala ahí, y es el centro de su vida pública.
 lago|Mar de Tiberíades;Lago de Genesaret|Es un lago de agua dulce de unos 21 km de largo, unos 210 m bajo el nivel del mar. Ahí pescaban Pedro, Andrés, Santiago y Juan.
 gal||Región del norte, verde y con muchos pueblos. Jesús crece ahí y ahí pasa la mayor parte de su vida pública.
@@ -11,9 +11,9 @@ judea||Región del sur, con Jerusalén en el centro. En tiempos de Jesús la gob
 perea|Perea|Región al este del río Jordán, gobernada por Herodes Antipas. Muchos galileos pasaban por ahí para ir a Jerusalén.
 cam||No es un lugar, sino el viaje de Jesús hacia Jerusalén.
 desierto||Zona seca y de barrancos entre Jerusalén y el mar Muerto. Jesús pasa cuarenta días en el desierto antes de empezar a predicar.
-jordan|Jordán|Nace al pie del monte Hermón, cruza el mar de Galilea y termina en el mar Muerto. Ahí Juan bautiza a Jesús.
+jordan|Jordán|Nace al pie del monte Hermón, cruza el mar de Galilea y termina en el mar Muerto. El pueblo lo cruzó con Josué para entrar en la tierra prometida. Ahí Juan bautiza a Jesús.
 betj|Al-Maghtas|Lugar donde Juan bautizaba, en la orilla este del Jordán. No es la Betania de Marta, María y Lázaro.
-egi||Provincia romana con muchas comunidades judías. María, José y el Niño se refugian ahí, lejos de Herodes.
+egi||El gran país del Nilo. Acá vivieron José y sus hermanos, y de acá salió el pueblo con Moisés. Siglos después, María, José y el Niño se refugian ahí, lejos de Herodes.
 bien|Sermón de la montaña|Colina con vista al mar de Galilea donde se recuerda el sermón de la montaña.
 gad|Kursi|Orilla este del lago, tierra de no judíos. Jesús libera ahí a un endemoniado, y los cerdos se tiran al agua.
 maq|Mukawir|Fortaleza de Herodes sobre el mar Muerto. Según Flavio Josefo, ahí mataron a Juan el Bautista.
@@ -24,7 +24,7 @@ sidon||Puerto fenicio al norte de Tiro. De esa zona venía gente a escuchar a Je
 mag|Magadán;Dalmanuta;Magdala|Lugar en la orilla oeste del lago. Si es Magdala, de ahí venía María Magdalena.
 ces|Banias|Ciudad al pie del monte Hermón, junto a una de las fuentes del Jordán. En esa zona Pedro reconoce a Jesús como el Mesías.
 tabor|Transfiguración|Monte aislado en la llanura de Galilea. La tradición recuerda ahí la Transfiguración.
-jerico||Oasis en el valle del Jordán, unos 250 m bajo el nivel del mar. Ahí Jesús encuentra a Zaqueo y cura a Bartimeo.
+jerico||Oasis en el valle del Jordán, unos 250 m bajo el nivel del mar. Fue la primera ciudad que tomó Josué. Ahí Jesús encuentra a Zaqueo y cura a Bartimeo.
 betf||Aldea junto al monte de los Olivos. Desde ahí Jesús manda a buscar el burrito para entrar en Jerusalén.
 betania||Pueblo de Marta, María y Lázaro, a unos 3 km de Jerusalén. Ahí Jesús resucita a Lázaro.
 olivos||Colina frente a Jerusalén, del otro lado del torrente Cedrón. Jesús iba seguido con sus discípulos.
@@ -74,7 +74,7 @@ cesmar||Puerto construido por Herodes el Grande, donde vivía el gobernador roma
 gaza||Ciudad en el camino de la costa hacia Egipto. No aparece en los Evangelios.
 berseba|Beerseba|Ciudad al borde del desierto, ligada a Abraham. No aparece en los Evangelios.
 ginea|Yenín|Pueblo entre Galilea y Samaría, en el camino de las sierras. Algunos ubican cerca la curación de los diez leprosos.
-nicop||Uno de los lugares posibles de Emaús, a unos 23 km de Jerusalén en línea recta.
+nicop||Uno de los lugares posibles de Emaús, a unos 23 km de Jerusalén en línea recta. Cerca de ahí Judas Macabeo venció a Gorgias.
 qubeiba||Uno de los lugares posibles de Emaús, a unos 11 km de Jerusalén en línea recta.
 filad|Ammán;Rabá;Rabat;Rabbá|Ciudad de la Decápolis. En el Antiguo Testamento se llama Rabá y es la capital de los amonitas.
 damasco|Damascena|Ciudad muy antigua. Camino a Damasco se convierte san Pablo, según los Hechos. No aparece en los Evangelios.
