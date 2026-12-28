@@ -301,12 +301,20 @@ function inicio() {
 <a class="b" href="#calendario">Elegir otro día</a>${seguir}${pie}${LOCAL}`, 'inicio');
   enfocar(escenaDeDia(iso).l);
 }
+// The day's Gospel opens in Vatican News because it reads well on a phone; vatican.va does not.
+// Its pages appear about three months ahead, so later days get no link.
+// DISTINTO: days on which it carries another Gospel than the Argentine calendar.
+const DISTINTO = ['2026-12-25', '2027-01-26', '2027-02-05', '2027-03-27'];
+let diaVisto = '';
+const enNoticias = (iso) => !DISTINTO.includes(iso) && fechaDe(iso) - Date.now() < 60 * 864e5 ? `https://www.vaticannews.va/es/evangelio-de-hoy/${iso.replaceAll('-', '/')}.html` : '';
 const LOCAL = '<p class="s">La lectura puede cambiar por una fiesta local.</p>';
 function escenaDeDia(iso) { const p = deRef(D.lecturas[iso]); return escenaDe(p.b, p.c, p.v); }
 function evangelio(iso) {
-  const ref = D.lecturas[iso], otras = [...D.otras[iso] || [], ...D.propias[iso.slice(5)] || []];
+  diaVisto = iso;
+  const ref = D.lecturas[iso], vn = enNoticias(iso), otras = [...D.otras[iso] || [], ...D.propias[iso.slice(5)] || []];
   return `<h1 tabindex="-1">${esc(larga(ref))}</h1><p>${esc(escenaDeDia(iso).t)}</p>
 <a class="b r" href="${enlace(deRef(ref))}">Ver dónde pasa</a>
+${vn ? `<a class="b" href="${vn}" target="_blank" rel="noopener">Leer en Vatican News</a>` : ''}
 ${otras.map(([n, r]) => `<a class="b" href="${enlace(deRef(r))}">${esc(n)}: ${esc(larga(r))}</a>`).join('')}`;
 }
 /* ---------- Calendario ---------- */
@@ -353,12 +361,13 @@ function lectura(r) {
   if (!m || !hay(m[1], +m[2], +m[3])) return buscar();
   const b = m[1], c = +m[2], v = +m[3], e = escenaDe(b, c, v), L = D.lugares[e.l], t = viajeDe(e), an = ESC[e.i - 1], si = ESC[e.i + 1];
   guardar('ultimo', `${b}.${c}.${v}`);
+  const dia = [diaVisto, hoyISO()].find((d) => { const p = D.lecturas[d] && deRef(D.lecturas[d]); return p && p.b === b && p.c === c && p.v === v; }), vn = dia && enNoticias(dia);
   const men = menciones(e), nav = (x, s) => x ? `<a class="b" href="${enlace(x)}">${s}</a>` : '<span class="b" aria-disabled="true"></span>';
   const donde = L ? `<h2>${esc(L.n)}</h2>${L.txt ? `<p>${esc(L.txt)}</p>` : ''}<p><b>Hoy:</b> ${esc(L.hoy)}.</p>${L.ll ? '' : '<div class="cert d"><i></i><span>No lo marco en el mapa porque no se sabe dónde quedaba.</span></div>'}
 ${e.l === 'cam' ? '' : `<div class="acciones"><a href="#lugar/${e.l}">Más sobre este lugar</a></div>`}`
     : '<div class="cert x"><i></i><span>Este pasaje no pasa en un lugar concreto.</span></div>';
   mostrar(`<p class="s">${cita(b, c, v)}</p><h1 tabindex="-1">${esc(e.t)}</h1>
-<a class="b" href="${enTexto(b, c, v)}" target="_blank" rel="noopener">Leer ${cita(b, c, v)} en vatican.va</a>
+<a class="b" href="${vn || enTexto(b, c, v)}" target="_blank" rel="noopener">${vn ? 'Leer en Vatican News' : `Leer ${cita(b, c, v)} en vatican.va`}</a>
 ${donde}
 ${t ? `<a class="b r" href="#viaje/${t.id}">Ver el viaje</a>` : ''}
 ${men.length ? `<p><b>${L ? 'También se nombra' : 'Se nombra'}:</b> ${men.slice(0, 12).map(nombrado).join('; ')}${men.length > 12 ? `; y ${men.length - 12} más` : ''}.</p>` : ''}
