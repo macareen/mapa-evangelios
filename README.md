@@ -52,7 +52,7 @@ El ícono sale de `python tools/icono.py > icono.svg`; los PNG de `web/` son cap
 © 2026 macareen. Se puede usar, copiar y adaptar, nombrando a quien la hizo: el código con licencia MIT (`LICENSE`), los textos y dibujos propios con CC BY 4.0 (`LICENSE-TEXTOS.md`). Los datos de las fuentes conservan sus licencias.
 
 ## Fuentes
-OpenBible.info Bible Geocoding (CC BY 4.0, con datos de OpenStreetMap, ODbL); Itiner-e (CC BY 4.0, zenodo.org/records/17122148); Natural Earth; Terrain Tiles de Mapzen; Calendario litúrgico de la Conferencia Episcopal Argentina (solo las citas); Alegreya Sans (OFL). El texto bíblico no se incluye: se enlaza a vatican.va.
+OpenBible.info Bible Geocoding (CC BY 4.0, con datos de OpenStreetMap, ODbL); Itiner-e (CC BY 4.0, zenodo.org/records/17122148); Natural Earth; Terrain Tiles de Mapzen; Calendario litúrgico de la Conferencia Episcopal Argentina (solo las citas); Alegreya Sans (OFL). El texto bíblico no se incluye: se enlaza a vatican.va y, para el Evangelio del día, a Vatican News.
 
 ## Publicar
 La página está en https://macareen.github.io/mapa-evangelios/ (rama `gh-pages`, que es una copia de `web/`). Después de un commit en `main`:

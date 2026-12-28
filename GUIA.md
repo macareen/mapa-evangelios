@@ -33,7 +33,7 @@ Si no te sale, no importa: podés entrar siempre desde el enlace.
 📅 *Ver dónde pasa:* te muestra en el mapa el Evangelio de hoy.
 🗓️ *Elegir otro día:* abre un calendario para ver el Evangelio de otra fecha.
 🔎 *Buscar versículo:* elegís el libro, el capítulo y el versículo que estás leyendo.
-📖 *Leer:* en cada pasaje, abre el texto en la página del Vaticano, justo en ese versículo.
+📖 *Leer:* en cada pasaje, abre el texto en la página del Vaticano, justo en ese versículo. El Evangelio del día se abre en Vatican News, que se lee mejor en el celular.
 📍 *Buscar lugar:* escribís un nombre, por ejemplo Belén, y te cuenta qué es y qué pasó ahí.
 También podés escribir una persona o algo que pasó, por ejemplo *Moisés* o *dónde nació Jesús*. No importa si te falta un acento.
 ⭐ *Guardar:* cuando un lugar te gusta, tocá *Guardar*. Después lo encontrás en *Mis lugares*.
