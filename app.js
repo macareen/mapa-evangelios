@@ -7,7 +7,6 @@ const primero = (b, c) => D.desde[`${b} ${c}`] || 1;
 const hay = (b, c, v) => !!NOMBRE[b] && v >= primero(b, c) && v <= (D.versiculos[b][c - 1] || 0);
 const unico = (b) => D.versiculos[b].length === 1;
 const cita = (b, c, v) => `${b === 'Sal' ? 'Salmo' : NOMBRE[b]}${c && !(unico(b) && v) ? ` ${c}` : ''}${v ? unico(b) ? ` ${v}` : `, ${v}` : ''}`;
-const TEXTO = 'https://www.vatican.va/archive/ESL0506/_INDEX.HTM';
 const pagina = (b, c) => `https://www.vatican.va/archive/ESL0506/_${D.paginas[b].split(' ')[c - 1]}.HTM`;
 // The mark of a verse opens the page on it; the few verses without one open on the verse before.
 const enTexto = (b, c, v) => { const m = D.anclas[`${b} ${c}`].split(' ').slice(0, v - primero(b, c) + 1).findLast((x) => x !== '-'); return pagina(b, c) + (m ? `#${m}` : ''); };
@@ -292,7 +291,7 @@ function inicio() {
   const f = new Date(), iso = hoyISO(f), ref = D.lecturas[iso], ult = leer('ultimo');
   const fecha = f.toLocaleDateString('es-AR', { weekday: 'long', day: 'numeric', month: 'long' }), u = ult && ult.match(/^(\w+)\.(\d+)\.(\d+)$/);
   const seguir = u && hay(u[1], +u[2], +u[3]) ? `<a class="b" href="#leer/${ult}">Volver a ${cita(u[1], u[2], u[3])}</a>` : '';
-  const pie = `<div class="dos"><a class="b m" href="#buscar">${icono('libro')}<span>Buscar versículo</span></a><a class="b m" href="#lugares">${icono('pin')}<span>Buscar lugar</span></a><a class="b m" href="#viajes">${icono('camino')}<span>Ver viajes</span></a><a class="b m guarda" href="#mis"><svg aria-hidden="true" viewBox="0 0 24 24"><polygon points="${estrella(12, 12.6, 10.5)}"/></svg><span>Mis lugares</span></a></div><p class="s">También podés tocar un lugar en el mapa.</p><div class="acciones"><a href="#comparar">Comparar los Evangelios</a><a href="#distancia">Medir distancia</a><a href="${TEXTO}" target="_blank" rel="noopener">Leer la Biblia en vatican.va</a><a href="#acerca">Acerca de este mapa</a></div>${eligeLetra()}<p class="s">${AUTORIA}</p>`;
+  const pie = `<div class="dos"><a class="b m" href="#buscar">${icono('libro')}<span>Buscar versículo</span></a><a class="b m" href="#lugares">${icono('pin')}<span>Buscar lugar</span></a><a class="b m" href="#viajes">${icono('camino')}<span>Ver viajes</span></a><a class="b m guarda" href="#mis"><svg aria-hidden="true" viewBox="0 0 24 24"><polygon points="${estrella(12, 12.6, 10.5)}"/></svg><span>Mis lugares</span></a></div><p class="s">También podés tocar un lugar en el mapa.</p><div class="acciones"><a href="#comparar">Comparar los Evangelios</a><a href="#distancia">Medir distancia</a><a href="#acerca">Acerca de este mapa</a></div>${eligeLetra()}<p class="s">${AUTORIA}</p>`;
   if (!ref) {
     mostrar(`<h1 tabindex="-1">¿Qué estás leyendo?</h1><p>No tengo la lectura de hoy. Buscá el pasaje en tu Biblia y te muestro dónde pasa.</p><a class="b" href="#calendario">Elegir otro día</a>${seguir}${pie}`, 'inicio');
     return enfocar('');
